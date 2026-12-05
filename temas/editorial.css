@@ -86,3 +86,8 @@ body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; colo
 .rodape { color: var(--tinta-3); border-top: 1px solid var(--borda); }
 
 :focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+.seletor-po .po-titulo { color: var(--tinta-2); }
+.po-vaga { background: #fff; border: 1px solid var(--borda); color: var(--tinta); }
+.po-vaga:hover { border-color: var(--acento); }
+.po-vaga select { color: var(--tinta); }
+.po-mais { color: var(--tinta-2); }

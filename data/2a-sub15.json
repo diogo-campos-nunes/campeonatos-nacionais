@@ -24,7 +24,7 @@
       "latitude": 41.562564,
       "equipaB": true,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15_imgbank_1779291357.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15_imgbank_1795432086.png"
     },
     {
       "nome": "Mirandela",
@@ -80,7 +80,7 @@
       "latitude": 41.229513,
       "equipaB": false,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3615_imgbank.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3615_imgbank_1789990801.png"
     },
     {
       "nome": "Leixões",
@@ -88,7 +88,7 @@
       "latitude": 41.180946,
       "equipaB": false,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1727_imgbank_1755598738.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1727_imgbank_1792424469.png"
     },
     {
       "nome": "Boavista",
@@ -224,7 +224,7 @@
       "latitude": 39.4432894,
       "equipaB": false,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3944_imgbank.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3944_imgbank_1790604246.png"
     },
     {
       "nome": "Caldas SC",
@@ -280,7 +280,7 @@
       "latitude": 38.7622,
       "equipaB": true,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/16_imgbank_1741687081.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/16_imgbank_1783931463.png"
     },
     {
       "nome": "Real SC",
@@ -368,7 +368,7 @@
       "latitude": 38.012025,
       "equipaB": false,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/8139_imgbank.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/8139_imgbank_1789980990.png"
     },
     {
       "nome": "Odiáxere",
@@ -386,5 +386,76 @@
       "ilhas": false,
       "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2172_imgbank_1683211227.png"
     }
-  ]
+  ],
+  "fases": {
+    "nota": "Resultados da 1.ª fase a 05/12/2026 (zerozero) e decisão da FPF sobre as equipas B (leitura «lugar primeiro»).",
+    "apurados": [
+      {
+        "nome": "Varzim",
+        "origem": "1.º Série A · 29 pts"
+      },
+      {
+        "nome": "Boavista",
+        "origem": "3.º Série A · 22 pts · entra pela regra das equipas B"
+      },
+      {
+        "nome": "Académica Coimbra",
+        "origem": "1.º Série B · 28 pts"
+      },
+      {
+        "nome": "FC Porto B",
+        "origem": "2.º Série B · 25 pts"
+      },
+      {
+        "nome": "Sporting B",
+        "origem": "1.º Série C · 24 pts"
+      },
+      {
+        "nome": "Sacavenense",
+        "origem": "2.º Série C · 20 pts"
+      },
+      {
+        "nome": "Benfica B",
+        "origem": "1.º Série D · 29 pts"
+      },
+      {
+        "nome": "AF Col. Atlântico",
+        "origem": "2.º Série D · 29 pts"
+      }
+    ],
+    "foraDoApuramento": [
+      {
+        "nome": "SC Braga B",
+        "origem": "2.º Série A · 24 pts · fica de fora pelo limite de 3 equipas B"
+      }
+    ],
+    "playoffContinente": [
+      {
+        "nome": "Casa Pia",
+        "origem": "3.º Série D · 26 pts"
+      },
+      {
+        "nome": "Salgueiros",
+        "origem": "3.º Série B · 25 pts"
+      }
+    ],
+    "playoffIlhas": [
+      {
+        "nome": "Nacional",
+        "localizacao": "Funchal (Madeira)",
+        "origem": "Representante da Madeira",
+        "ilhas": true,
+        "latitude": null,
+        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/27_imgbank_1682588574.png"
+      },
+      {
+        "nome": "Santa Clara",
+        "localizacao": "Ponta Delgada (Açores)",
+        "origem": "Representante dos Açores",
+        "ilhas": true,
+        "latitude": null,
+        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/32_imgbank_1720775732.png"
+      }
+    ]
+  }
 }

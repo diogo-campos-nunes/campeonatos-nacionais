@@ -54,6 +54,8 @@ body {
 .grupo-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
 .tab { font: inherit; font-size: .92rem; font-weight: 600; padding: 9px 20px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
 @media (max-width: 640px) {
+  /* no telemóvel a barra é alta (até 4 filas): não fica presa ao topo */
+  .barra-nav { position: static; }
   .campo-tabs { flex-direction: column; align-items: stretch; gap: 5px; }
   .grupo-tabs { display: grid; grid-template-columns: repeat(3, 1fr); }
   .tab { padding: 10px 6px; text-align: center; }
@@ -129,3 +131,18 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+
+/* ---- Fases (play-off / manutenção / apuramento) ---- */
+.seletor-po { display: flex; align-items: center; gap: 10px; }
+.seletor-po .crest { width: 22px; height: 22px; }
+.po-linha { display: flex; align-items: center; gap: 7px; }
+.po-titulo { display: block; font-size: .62rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 4px; }
+.po-vaga { display: block; padding: 7px 12px; border-radius: 10px; min-width: 210px; cursor: pointer; }
+.po-vaga select { font: inherit; font-weight: 600; font-size: .9rem; border: 0; background: transparent; flex: 1; cursor: pointer; }
+.po-mais { font-weight: 700; }
+@media (max-width: 640px) {
+  #tabsFase { grid-template-columns: repeat(2, 1fr); }
+  .seletor-po { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .po-vaga { min-width: 0; padding: 7px 9px; }
+  .po-mais { display: none; }
+}

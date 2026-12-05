@@ -9,8 +9,17 @@
 
   const state = {
     compId: C.competicoes[0].id,
-    dados: {},        // compId -> { escalao, epoca, equipas: [] }
+    dados: {},        // compId -> { escalao, epoca, equipas: [], fases? }
+    fase: "regular",  // regular | playoff | manutencao | apuramento
+    vencedores: null, // play-off: os 2 clubes que passam (escolhidos no site)
   };
+
+  const FASES = [
+    { id: "regular", nome: "Fase regular" },
+    { id: "playoff", nome: "Play-off" },
+    { id: "manutencao", nome: "Manutenção" },
+    { id: "apuramento", nome: "Apuramento" },
+  ];
 
   const comp = (id = state.compId) => C.competicoes.find((c) => c.id === id);
   const unico = (arr) => arr.filter((v, i) => arr.indexOf(v) === i);
@@ -118,6 +127,9 @@
     const avisos = $("#avisos");
     avisos.innerHTML = "";
     vista.innerHTML = "";
+    $("#campoPlayoff").hidden = true;
+
+    if (c.fases && d.fases && state.fase !== "regular") { renderFase(c, d); return; }
 
     const exp = $("#explicacao");
     if (c.formato.tipo === "geografico") {
@@ -169,14 +181,110 @@
     }
   }
 
-  function linhaHTML(e) {
+  // ---------------------------------------------------------
+  // Fases seguintes (play-off, manutenção, apuramento) — só onde há dados
+  // ---------------------------------------------------------
+  function renderFase(c, d) {
+    const F = d.fases;
+    const vista = $("#vista"), exp = $("#explicacao"), avisos = $("#avisos");
+    const porNome = {};
+    d.equipas.forEach((e) => { porNome[e.nome] = e; });
+    const juntar = (x) => Object.assign({}, porNome[x.nome] || {}, x);
+
+    const todos = F.playoffContinente.concat(F.playoffIlhas);
+    if (state.passaUrl) {
+      const v = todos.map((x) => x.nome).filter((n) => state.passaUrl.includes(n));
+      if (v.length === 2) state.vencedores = v;
+      state.passaUrl = null;
+    }
+    if (!state.vencedores) state.vencedores = F.playoffContinente.map((x) => x.nome).slice(0, 2);
+    const ganha = (x) => state.vencedores.includes(x.nome);
+    const passam = F.playoffContinente.filter(ganha);       // do continente, vão ao apuramento
+    const ilhasPassam = F.playoffIlhas.filter(ganha);
+
+    // seletor "quem passa no play-off": na barra de cima, só na manutenção e no apuramento
+    if (state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar)); $("#campoPlayoff").hidden = false; }
+
+    const secao = (titulo, idx, linhas) => {
+      const sec = document.createElement("section");
+      sec.className = "serie";
+      sec.innerHTML = `<h2 style="background:${PALETA[idx % PALETA.length]}">${titulo}</h2>` + linhas;
+      vista.appendChild(sec);
+    };
+    if (state.fase === "playoff") {
+      exp.innerHTML = `Os <strong>2 melhores 3.º classificados</strong> jogam com os representantes da <strong>Madeira</strong> e dos
+        <strong>Açores</strong>, numa só volta, em fase concentrada no continente. <strong>Passam 2</strong> ao Apuramento de Campeão.
+        Os do continente que não passam vão à manutenção; as ilhas que não passam descem aos regionais.`;
+      const linhas = F.playoffContinente.map((x) => linhaHTML(juntar(x), x.origem)).join("") +
+        F.playoffIlhas.map((x) => linhaHTML(x, x.origem)).join("");
+      secao("PLAY-OFF · 4 clubes, passam 2", 0, linhas);
+      return;
+    }
+
+    if (state.fase === "apuramento") {
+      exp.innerHTML = `<strong>10 clubes</strong> numa só série, a duas voltas: os 8 apurados da fase regular e os 2 que passam
+        no play-off. <strong>Os 3 primeiros sobem à I Divisão</strong> (as equipas B não podem subir).`;
+      let linhas = F.apurados.map((x) => linhaHTML(juntar(x), x.origem)).join("");
+      linhas += passam.map((x) => linhaHTML(juntar(x), "pelo play-off · " + x.origem)).join("");
+      linhas += ilhasPassam.map((x) => linhaHTML(x, "pelo play-off · " + x.origem)).join("");
+      secao("APURAMENTO DE CAMPEÃO · 10 clubes", 1, linhas);
+      if (F.foraDoApuramento && F.foraDoApuramento.length) {
+        avisos.innerHTML = `<div class="aviso info">` + F.foraDoApuramento.map((x) =>
+          `<strong>${escapar(x.nome)}</strong> (${escapar(x.origem)}) vai à manutenção.`).join("<br>") + `</div>`;
+      }
+      return;
+    }
+
+    // Manutenção e Descida
+    const fora = new Set(F.apurados.map((x) => x.nome).concat(passam.map((x) => x.nome)));
+    const pool = d.equipas.filter((e) => !fora.has(e.nome));
+    const f = c.fases.manutencao;
+    const { out, nomes } = calcularSeries(pool, f);
+    const tamanhos = nomes.map((n) => out[n].length).join(" + ");
+    exp.innerHTML = `Os <strong>${pool.length} clubes</strong> que não foram ao apuramento são ordenados de <strong>Norte para Sul</strong>
+      pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}). Se faltarem clubes, a série com 7 ou 6 é a mais a sul.
+      Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais.
+      Jogam a duas voltas. <strong>Descem 18 clubes:</strong> os 3 últimos de cada série e os 3 piores 5.º classificados.`;
+    avisos.innerHTML = `<div class="aviso info">Por cada clube das ilhas que suba à I Divisão no Apuramento, desce mais um
+      (o pior 5.º classificado seguinte).</div>`;
+    nomes.forEach((n, idx) => {
+      if (!out[n].length) return;
+      secao(`SÉRIE ${n} · ${out[n].length} clubes`, idx, out[n].map((e) => linhaHTML(e)).join(""));
+    });
+  }
+
+  // Seletor dos 2 que passam no play-off: duas vagas, cada uma com uma lista dos 4 clubes
+  // (sem o que já está na outra vaga).
+  function desenharSeletorPlayoff(clubes) {
+    const grupo = $("#tabsPlayoff");
+    grupo.innerHTML = "";
+    grupo.className = "grupo-tabs seletor-po";
+    [0, 1].forEach((k) => {
+      if (k === 1) { const m = document.createElement("span"); m.className = "po-mais"; m.textContent = "+"; grupo.appendChild(m); }
+      const atual = clubes.find((x) => x.nome === state.vencedores[k]);
+      const outro = state.vencedores[1 - k];
+      const v = document.createElement("label");
+      v.className = "po-vaga";
+      v.innerHTML = `<span class="po-titulo">${k + 1}.ª vaga do play-off</span><span class="po-linha">${crestHTML(atual)}` +
+        `<select aria-label="${k + 1}.ª vaga do play-off">${clubes.filter((x) => x.nome !== outro).map((x) =>
+          `<option${x.nome === atual.nome ? " selected" : ""}>${escapar(x.nome)}</option>`).join("")}</select></span>`;
+      v.querySelector("select").addEventListener("change", (ev) => {
+        const nv = state.vencedores.slice(); nv[k] = ev.target.value;
+        state.vencedores = nv; renderVista(); atualizarContador();
+      });
+      grupo.appendChild(v);
+    });
+  }
+
+  function linhaHTML(e, metaTexto, extra) {
     const cls = e.equipaB ? "linha eqB" : e.ilhas ? "linha eqIlha" : "linha";
     const nomeMostrar = e.equipaB ? e.nome.replace(/\s+B$/, "") : e.nome;
     const tag = e.equipaB ? `<small class="tag">B</small>` : e.ilhas ? `<small class="tag">•</small>` : "";
     return `<div class="${cls}">
       ${crestHTML(e)}
-      <span class="nome-wrap"><span class="nome">${escapar(nomeMostrar)}</span>${tag}</span>
-      <span class="meta">${escapar(e.localizacao)} &nbsp;·&nbsp; <span class="lat">${Number(e.latitude).toFixed(4)}</span></span>
+      <span class="nome-wrap"><span class="nome">${escapar(nomeMostrar)}</span>${tag}${extra || ""}</span>
+      <span class="meta">${metaTexto != null ? escapar(metaTexto)
+        : `${escapar(e.localizacao)} &nbsp;·&nbsp; <span class="lat">${Number(e.latitude).toFixed(4)}</span>`}</span>
     </div>`;
   }
 
@@ -206,7 +314,8 @@
   function atualizarContador() {
     const c = comp();
     const d = state.dados[state.compId];
-    $("#contador").textContent = `${c.divisao} · ${c.escalao} ${d.epoca || ""} · ${d.equipas.length} equipas`;
+    const nomeFase = c.fases && d.fases && state.fase !== "regular" ? " · " + FASES.find((f) => f.id === state.fase).nome : "";
+    $("#contador").textContent = `${c.divisao} · ${c.escalao} ${d.epoca || ""}${nomeFase} · ${d.equipas.length} equipas na fase regular`;
   }
 
   // ---------------------------------------------------------
@@ -246,6 +355,15 @@
   function init() {
     $("#titulo").textContent = C.titulo;
 
+    // Links diretos: ?comp=2a-sub15&fase=manutencao&passa=Casa Pia,Nacional (os 2 que passam no play-off)
+    const q = new URLSearchParams(location.search);
+    if (q.get("comp") && C.competicoes.some((c) => c.id === q.get("comp"))) state.compId = q.get("comp");
+    if (FASES.some((f) => f.id === q.get("fase"))) state.fase = q.get("fase");
+    if (q.has("passa")) {
+      const lista = q.get("passa").split(",").map((x) => x.trim()).filter(Boolean);
+      state.passaUrl = lista;
+    }
+
     const inicial = comp();
     state.escalao = inicial.escalao;
     state.divisao = inicial.divisao;
@@ -261,6 +379,13 @@
     function desenharTabs() {
       montarTabs($("#tabsEscalao"), escaloes, state.escalao, (v) => { state.escalao = v; aplicar(); });
       montarTabs($("#tabsDivisao"), divisoes, state.divisao, (v) => { state.divisao = v; aplicar(); });
+      const temFases = !!comp().fases;
+      $("#campoFase").hidden = !temFases;
+      if (!temFases) state.fase = "regular";
+      const faseAtiva = FASES.find((f) => f.id === state.fase).nome;
+      montarTabs($("#tabsFase"), temFases ? FASES.map((f) => f.nome) : [], faseAtiva, (v) => {
+        state.fase = FASES.find((f) => f.nome === v).id; desenharTabs(); renderVista(); atualizarContador();
+      });
     }
 
     desenharTabs();

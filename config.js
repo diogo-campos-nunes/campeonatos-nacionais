@@ -35,7 +35,11 @@ window.CONFIG = {
     // ---- 2ª Divisão (4 séries de 12) ----
     // Sub-15 e Sub-17: equipas B com mín. 1 / máx. 3 por série (ponto 7 do formato).
     { id: "2a-sub15", divisao: "2ª Divisão", escalao: "Sub-15", ficheiro: "data/2a-sub15.json",
-      formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12, regraB: { min: 1, max: 3 } } },
+      formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12, regraB: { min: 1, max: 3 } },
+      // Fases seguintes (formato 26/27): play-off (4 clubes), Apuramento de Campeão (10)
+      // e Manutenção e Descida (38-40 clubes -> 5 séries de 8, geográfico puro;
+      // a série mais a sul fica com 7 ou 6). Quem foi apurado está em data/2a-sub15.json -> fases.
+      fases: { manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } },
     { id: "2a-sub17", divisao: "2ª Divisão", escalao: "Sub-17", ficheiro: "data/2a-sub17.json",
       formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12, regraB: { min: 1, max: 3 } } },
     // Sub-19: o formato não tem cláusula de equipas B -> geográfico puro.
