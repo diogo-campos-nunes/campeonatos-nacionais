@@ -146,3 +146,5 @@ body {
   .po-vaga { min-width: 0; padding: 7px 9px; }
   .po-mais { display: none; }
 }
+/* filas escondidas (ex.: Fase/Play-off fora do Sub-15 2ª): o display:flex não pode vencer o [hidden] */
+.campo-tabs[hidden] { display: none !important; }
