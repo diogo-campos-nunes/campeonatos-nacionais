@@ -226,12 +226,17 @@
     }
 
     // aviso grande quando as fases são uma projeção ("se acabasse hoje")
+    // Sub-15 II: o play-off ainda não se jogou, por isso Apuramento e Manutenção dependem dele
+    if (temPlayoff && state.fase !== "playoff") {
+      $("#faixaProvisorio").innerHTML = `<div class="provisorio menor"><strong>Depende do play-off</strong>
+        <span>Escolhe em cima quem passa; as séries ajustam-se.</span></div>`;
+    }
     if (F.provisorio) {
       $("#faixaProvisorio").innerHTML = `<div class="provisorio"><strong>Provisório</strong>
         <span>Se a 1.ª fase acabasse hoje. Classificação de ${escapar(F.provisorio)}. Muda a cada jornada.</span></div>`;
     }
     const cl = F.classificacao || {};
-    if (F.notaExtra) avisos.innerHTML += `<div class="aviso info">${escapar(F.notaExtra)}</div>`;
+    (F.notas || []).forEach((n) => { avisos.innerHTML += `<div class="aviso info">${escapar(n)}</div>`; });
 
     if (state.fase === "apuramento") {
       exp.innerHTML = F.textoApuramento || (temPlayoff

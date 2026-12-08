@@ -364,6 +364,8 @@
     "textoApuramento": "<strong>8 clubes</strong> numa só série, a duas voltas: os 4 primeiros de cada série. Todos asseguram a manutenção; o 1.º é campeão.",
     "textoManutencao": "<strong>12 clubes</strong> (do 5.º ao 10.º de cada série) divididos por latitude em <strong>2 séries de 6</strong>, a duas voltas. Cada clube entra com <strong>metade dos pontos</strong> da 1.ª fase (arredondado para cima). <strong>Descem os 2 últimos de cada série.</strong>",
     "meiosPontos": true,
-    "notaExtra": "Vitória SC e Feirense estão empatados com 21 pontos no 4.º e 5.º lugar do Norte, a linha de corte. A ordem é a do zerozero; o desempate faz-se pelo confronto direto."
+    "notas": [
+      "Vitória SC e Feirense estão empatados com 21 pontos no 4.º e 5.º lugar do Norte, a linha de corte. O desempate é pelo confronto direto: para já vale ao Vitória SC (ganhou 1-0), mas falta o jogo da 2.ª volta."
+    ]
   }
 }

@@ -808,7 +808,10 @@
         "motivo": "não está a jogar a prova"
       }
     ],
-    "notaExtra": "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo) e o Algés não entrou na prova: a manutenção fica com 39 clubes. A FPF ainda não confirmou qual é a série que fica com 7; o site põe a mais a sul, como mandam os formatos do Sub-15 e do Sub-17.",
+    "notas": [
+      "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo) e o Algés não entrou na prova: a manutenção fica com 39 clubes. A FPF ainda não confirmou qual é a série que fica com 7; o site põe a mais a sul, como mandam os formatos do Sub-15 e do Sub-17.",
+      "Olímpico Montijo e Belenenses estão empatados com 20 pontos no 2.º e 3.º lugar da Série D, a linha de corte, e ainda não jogaram entre si. A ordem é a do zerozero; o desempate é pelo confronto direto."
+    ],
     "ilhasDiretas": [
       {
         "nome": "Representante da Madeira",
