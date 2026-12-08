@@ -191,19 +191,22 @@
     d.equipas.forEach((e) => { porNome[e.nome] = e; });
     const juntar = (x) => Object.assign({}, porNome[x.nome] || {}, x);
 
-    const todos = F.playoffContinente.concat(F.playoffIlhas);
-    if (state.passaUrl) {
+    const temPlayoff = !!(c.fases.playoff && F.playoffContinente);
+    const todos = temPlayoff ? F.playoffContinente.concat(F.playoffIlhas) : [];
+    if (temPlayoff && state.passaUrl) {
       const v = todos.map((x) => x.nome).filter((n) => state.passaUrl.includes(n));
       if (v.length === 2) state.vencedores = v;
       state.passaUrl = null;
     }
-    if (!state.vencedores) state.vencedores = F.playoffContinente.map((x) => x.nome).slice(0, 2);
-    const ganha = (x) => state.vencedores.includes(x.nome);
-    const passam = F.playoffContinente.filter(ganha);       // do continente, vão ao apuramento
-    const ilhasPassam = F.playoffIlhas.filter(ganha);
+    if (temPlayoff && !(state.vencedores && state.vencedores.every((n) => todos.some((x) => x.nome === n))))
+      state.vencedores = F.playoffContinente.map((x) => x.nome).slice(0, 2);
+    const ganha = (x) => temPlayoff && state.vencedores.includes(x.nome);
+    const passam = temPlayoff ? F.playoffContinente.filter(ganha) : [];   // do continente, vão ao apuramento
+    // ilhas: pelo play-off (Sub-15) ou diretamente para o apuramento (Sub-17/19)
+    const ilhasPassam = temPlayoff ? F.playoffIlhas.filter(ganha) : (F.ilhasDiretas || []);
 
     // seletor "quem passa no play-off": na barra de cima, só na manutenção e no apuramento
-    if (state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar)); $("#campoPlayoff").hidden = false; }
+    if (temPlayoff && state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar)); $("#campoPlayoff").hidden = false; }
 
     const secao = (titulo, idx, linhas) => {
       const sec = document.createElement("section");
@@ -222,11 +225,14 @@
     }
 
     if (state.fase === "apuramento") {
-      exp.innerHTML = `<strong>10 clubes</strong> numa só série, a duas voltas: os 8 apurados da fase regular e os 2 que passam
-        no play-off. <strong>Os 3 primeiros sobem à I Divisão</strong> (as equipas B não podem subir).`;
+      exp.innerHTML = temPlayoff
+        ? `<strong>10 clubes</strong> numa só série, a duas voltas: os 8 apurados da fase regular e os 2 que passam
+        no play-off. <strong>Os 3 primeiros sobem à I Divisão</strong> (as equipas B não podem subir).`
+        : `<strong>10 clubes</strong> numa só série, a duas voltas: os 8 apurados da fase regular e os representantes da
+        <strong>Madeira</strong> e dos <strong>Açores</strong>. <strong>Os ${F.sobem || 3} primeiros sobem à I Divisão</strong> (as equipas B não podem subir).`;
       let linhas = F.apurados.map((x) => linhaHTML(juntar(x), x.origem)).join("");
       linhas += passam.map((x) => linhaHTML(juntar(x), "pelo play-off · " + x.origem)).join("");
-      linhas += ilhasPassam.map((x) => linhaHTML(x, "pelo play-off · " + x.origem)).join("");
+      linhas += ilhasPassam.map((x) => linhaHTML(x, (temPlayoff ? "pelo play-off · " : "") + x.origem)).join("");
       secao("APURAMENTO DE CAMPEÃO · 10 clubes", 1, linhas);
       if (F.foraDoApuramento && F.foraDoApuramento.length) {
         avisos.innerHTML = `<div class="aviso info">` + F.foraDoApuramento.map((x) =>
@@ -243,7 +249,7 @@
     const tamanhos = nomes.map((n) => out[n].length).join(" + ");
     exp.innerHTML = `Os <strong>${pool.length} clubes</strong> que não foram ao apuramento são ordenados de <strong>Norte para Sul</strong>
       pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}). Se faltarem clubes, a série com 7 ou 6 é a mais a sul.
-      Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais.
+      ${temPlayoff ? "Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais." : ""}
       Jogam a duas voltas. <strong>Descem 18 clubes:</strong> os 3 últimos de cada série e os 3 piores 5.º classificados.`;
     avisos.innerHTML = `<div class="aviso info">Por cada clube das ilhas que suba à I Divisão no Apuramento, desce mais um
       (o pior 5.º classificado seguinte).</div>`;
@@ -380,10 +386,11 @@
       montarTabs($("#tabsEscalao"), escaloes, state.escalao, (v) => { state.escalao = v; aplicar(); });
       montarTabs($("#tabsDivisao"), divisoes, state.divisao, (v) => { state.divisao = v; aplicar(); });
       const temFases = !!comp().fases;
+      const fasesComp = temFases ? FASES.filter((f) => f.id !== "playoff" || comp().fases.playoff) : [];
       $("#campoFase").hidden = !temFases;
-      if (!temFases) state.fase = "regular";
+      if (!fasesComp.some((f) => f.id === state.fase)) state.fase = "regular";
       const faseAtiva = FASES.find((f) => f.id === state.fase).nome;
-      montarTabs($("#tabsFase"), temFases ? FASES.map((f) => f.nome) : [], faseAtiva, (v) => {
+      montarTabs($("#tabsFase"), fasesComp.map((f) => f.nome), faseAtiva, (v) => {
         state.fase = FASES.find((f) => f.nome === v).id; desenharTabs(); renderVista(); atualizarContador();
       });
     }

@@ -32,7 +32,7 @@
       "latitude": 38.752736,
       "equipaB": true,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4_imgbank_1683238034.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4_imgbank_1793643843.png"
     },
     {
       "nome": "FC Famalicão B",
@@ -386,5 +386,67 @@
       "ilhas": false,
       "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15911_imgbank.png"
     }
-  ]
+  ],
+  "fases": {
+    "nota": "Resultados da 1.ª fase a 06/12/2026 (zerozero). 4 equipas B em 1.º lugar: só passam 3, sai a que tem menos pontos (Sporting B) e entra o seguinte da mesma série, como a FPF fez no Sub-15.",
+    "sobem": 3,
+    "apurados": [
+      {
+        "nome": "SC Braga B",
+        "origem": "1.º Série A · 30 pts"
+      },
+      {
+        "nome": "Gil Vicente",
+        "origem": "2.º Série A · 27 pts"
+      },
+      {
+        "nome": "FC Porto B",
+        "origem": "1.º Série B · 31 pts"
+      },
+      {
+        "nome": "CD Tondela",
+        "origem": "2.º Série B · 25 pts"
+      },
+      {
+        "nome": "UD Leiria",
+        "origem": "2.º Série C · 25 pts"
+      },
+      {
+        "nome": "Ac. Santarém",
+        "origem": "3.º Série C · 23 pts · entra pela regra das equipas B"
+      },
+      {
+        "nome": "Benfica B",
+        "origem": "1.º Série D · 30 pts"
+      },
+      {
+        "nome": "Belenenses",
+        "origem": "2.º Série D · 25 pts"
+      }
+    ],
+    "foraDoApuramento": [
+      {
+        "nome": "Sporting B",
+        "origem": "1.º Série C · 29 pts · fica de fora: 4 equipas B em 1.º, só passam 3 e é a que tem menos pontos"
+      }
+    ],
+    "ilhasDiretas": [
+      {
+        "nome": "CF Andorinha",
+        "localizacao": "Funchal (Madeira)",
+        "origem": "Madeira · campeão regional",
+        "ilhas": true,
+        "latitude": null,
+        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/11394_imgbank.png"
+      },
+      {
+        "nome": "Santa Clara",
+        "localizacao": "Ponta Delgada (Açores)",
+        "origem": "Açores · campeão de Ponta Delgada",
+        "ilhas": true,
+        "latitude": null,
+        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/32_imgbank_1720775732.png"
+      }
+    ]
+  }
 }
