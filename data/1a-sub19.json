@@ -162,5 +162,208 @@
       "ilhas": false,
       "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10_imgbank_1682585361.png"
     }
-  ]
+  ],
+  "fases": {
+    "provisorio": "08/12/2026 · 14.ª jornada de 18",
+    "apurados": [
+      {
+        "nome": "FC Porto",
+        "origem": "1.º Norte · 28 pts"
+      },
+      {
+        "nome": "Rio Ave",
+        "origem": "2.º Norte · 26 pts"
+      },
+      {
+        "nome": "SC Braga",
+        "origem": "3.º Norte · 22 pts"
+      },
+      {
+        "nome": "Vitória SC",
+        "origem": "4.º Norte · 21 pts"
+      },
+      {
+        "nome": "Sporting",
+        "origem": "1.º Sul · 29 pts"
+      },
+      {
+        "nome": "Benfica",
+        "origem": "2.º Sul · 25 pts"
+      },
+      {
+        "nome": "Torreense",
+        "origem": "3.º Sul · 24 pts"
+      },
+      {
+        "nome": "Santa Clara",
+        "origem": "4.º Sul · 21 pts"
+      }
+    ],
+    "classificacao": {
+      "FC Porto": {
+        "texto": "1.º Norte · 28 pts",
+        "pts": 28,
+        "ordem": [
+          0,
+          1
+        ]
+      },
+      "Rio Ave": {
+        "texto": "2.º Norte · 26 pts",
+        "pts": 26,
+        "ordem": [
+          0,
+          2
+        ]
+      },
+      "SC Braga": {
+        "texto": "3.º Norte · 22 pts",
+        "pts": 22,
+        "ordem": [
+          0,
+          3
+        ]
+      },
+      "Vitória SC": {
+        "texto": "4.º Norte · 21 pts",
+        "pts": 21,
+        "ordem": [
+          0,
+          4
+        ]
+      },
+      "Feirense": {
+        "texto": "5.º Norte · 21 pts",
+        "pts": 21,
+        "ordem": [
+          0,
+          5
+        ]
+      },
+      "Gil Vicente": {
+        "texto": "6.º Norte · 17 pts",
+        "pts": 17,
+        "ordem": [
+          0,
+          6
+        ]
+      },
+      "Académico Viseu": {
+        "texto": "7.º Norte · 17 pts",
+        "pts": 17,
+        "ordem": [
+          0,
+          7
+        ]
+      },
+      "FC Famalicão": {
+        "texto": "8.º Norte · 15 pts",
+        "pts": 15,
+        "ordem": [
+          0,
+          8
+        ]
+      },
+      "Moreirense": {
+        "texto": "9.º Norte · 13 pts",
+        "pts": 13,
+        "ordem": [
+          0,
+          9
+        ]
+      },
+      "FC Vizela": {
+        "texto": "10.º Norte · 12 pts",
+        "pts": 12,
+        "ordem": [
+          0,
+          10
+        ]
+      },
+      "Sporting": {
+        "texto": "1.º Sul · 29 pts",
+        "pts": 29,
+        "ordem": [
+          1,
+          1
+        ]
+      },
+      "Benfica": {
+        "texto": "2.º Sul · 25 pts",
+        "pts": 25,
+        "ordem": [
+          1,
+          2
+        ]
+      },
+      "Torreense": {
+        "texto": "3.º Sul · 24 pts",
+        "pts": 24,
+        "ordem": [
+          1,
+          3
+        ]
+      },
+      "Santa Clara": {
+        "texto": "4.º Sul · 21 pts",
+        "pts": 21,
+        "ordem": [
+          1,
+          4
+        ]
+      },
+      "Oriental": {
+        "texto": "5.º Sul · 19 pts",
+        "pts": 19,
+        "ordem": [
+          1,
+          5
+        ]
+      },
+      "Casa Pia AC": {
+        "texto": "6.º Sul · 16 pts",
+        "pts": 16,
+        "ordem": [
+          1,
+          6
+        ]
+      },
+      "FC Alverca": {
+        "texto": "7.º Sul · 15 pts",
+        "pts": 15,
+        "ordem": [
+          1,
+          7
+        ]
+      },
+      "CD Mafra": {
+        "texto": "8.º Sul · 15 pts",
+        "pts": 15,
+        "ordem": [
+          1,
+          8
+        ]
+      },
+      "UD Leiria": {
+        "texto": "9.º Sul · 13 pts",
+        "pts": 13,
+        "ordem": [
+          1,
+          9
+        ]
+      },
+      "Farense": {
+        "texto": "10.º Sul · 12 pts",
+        "pts": 12,
+        "ordem": [
+          1,
+          10
+        ]
+      }
+    },
+    "textoApuramento": "<strong>8 clubes</strong> numa só série, a duas voltas: os 4 primeiros de cada série. Todos asseguram a manutenção; o 1.º é campeão.",
+    "textoManutencao": "<strong>12 clubes</strong> (do 5.º ao 10.º de cada série) divididos por latitude em <strong>2 séries de 6</strong>, a duas voltas. Cada clube entra com <strong>metade dos pontos</strong> da 1.ª fase (arredondado para cima). <strong>Descem os 2 últimos de cada série.</strong>",
+    "meiosPontos": true,
+    "notaExtra": "Vitória SC e Feirense estão empatados com 21 pontos no 4.º e 5.º lugar do Norte, a linha de corte. A ordem é a do zerozero; o desempate faz-se pelo confronto direto."
+  }
 }

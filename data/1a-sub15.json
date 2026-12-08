@@ -162,5 +162,214 @@
       "ilhas": false,
       "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10_imgbank_1682585361.png"
     }
-  ]
+  ],
+  "fases": {
+    "provisorio": "08/12/2026 · 15.ª jornada de 18",
+    "apurados": [
+      {
+        "nome": "FC Porto",
+        "origem": "1.º Norte · 38 pts"
+      },
+      {
+        "nome": "SC Braga",
+        "origem": "2.º Norte · 34 pts"
+      },
+      {
+        "nome": "Feirense",
+        "origem": "3.º Norte · 26 pts"
+      },
+      {
+        "nome": "CD Tondela",
+        "origem": "4.º Norte · 25 pts"
+      },
+      {
+        "nome": "FC Famalicão",
+        "origem": "5.º Norte · 23 pts"
+      },
+      {
+        "nome": "Benfica",
+        "origem": "1.º Sul · 42 pts"
+      },
+      {
+        "nome": "Sporting",
+        "origem": "2.º Sul · 35 pts"
+      },
+      {
+        "nome": "Belenenses",
+        "origem": "3.º Sul · 29 pts"
+      },
+      {
+        "nome": "Ac. Santarém",
+        "origem": "4.º Sul · 22 pts"
+      },
+      {
+        "nome": "FC Alverca",
+        "origem": "5.º Sul · 21 pts"
+      }
+    ],
+    "classificacao": {
+      "FC Porto": {
+        "texto": "1.º Norte · 38 pts",
+        "pts": 38,
+        "ordem": [
+          0,
+          1
+        ]
+      },
+      "SC Braga": {
+        "texto": "2.º Norte · 34 pts",
+        "pts": 34,
+        "ordem": [
+          0,
+          2
+        ]
+      },
+      "Feirense": {
+        "texto": "3.º Norte · 26 pts",
+        "pts": 26,
+        "ordem": [
+          0,
+          3
+        ]
+      },
+      "CD Tondela": {
+        "texto": "4.º Norte · 25 pts",
+        "pts": 25,
+        "ordem": [
+          0,
+          4
+        ]
+      },
+      "FC Famalicão": {
+        "texto": "5.º Norte · 23 pts",
+        "pts": 23,
+        "ordem": [
+          0,
+          5
+        ]
+      },
+      "Vitória SC": {
+        "texto": "6.º Norte · 21 pts",
+        "pts": 21,
+        "ordem": [
+          0,
+          6
+        ]
+      },
+      "Gil Vicente": {
+        "texto": "7.º Norte · 17 pts",
+        "pts": 17,
+        "ordem": [
+          0,
+          7
+        ]
+      },
+      "Paços de Ferreira": {
+        "texto": "8.º Norte · 13 pts",
+        "pts": 13,
+        "ordem": [
+          0,
+          8
+        ]
+      },
+      "Rio Ave": {
+        "texto": "9.º Norte · 10 pts",
+        "pts": 10,
+        "ordem": [
+          0,
+          9
+        ]
+      },
+      "Taboeira": {
+        "texto": "10.º Norte · 1 pts",
+        "pts": 1,
+        "ordem": [
+          0,
+          10
+        ]
+      },
+      "Benfica": {
+        "texto": "1.º Sul · 42 pts",
+        "pts": 42,
+        "ordem": [
+          1,
+          1
+        ]
+      },
+      "Sporting": {
+        "texto": "2.º Sul · 35 pts",
+        "pts": 35,
+        "ordem": [
+          1,
+          2
+        ]
+      },
+      "Belenenses": {
+        "texto": "3.º Sul · 29 pts",
+        "pts": 29,
+        "ordem": [
+          1,
+          3
+        ]
+      },
+      "Ac. Santarém": {
+        "texto": "4.º Sul · 22 pts",
+        "pts": 22,
+        "ordem": [
+          1,
+          4
+        ]
+      },
+      "FC Alverca": {
+        "texto": "5.º Sul · 21 pts",
+        "pts": 21,
+        "ordem": [
+          1,
+          5
+        ]
+      },
+      "Estoril Praia": {
+        "texto": "6.º Sul · 17 pts",
+        "pts": 17,
+        "ordem": [
+          1,
+          6
+        ]
+      },
+      "Vitória FC": {
+        "texto": "7.º Sul · 14 pts",
+        "pts": 14,
+        "ordem": [
+          1,
+          7
+        ]
+      },
+      "Farense": {
+        "texto": "8.º Sul · 13 pts",
+        "pts": 13,
+        "ordem": [
+          1,
+          8
+        ]
+      },
+      "Portimonense": {
+        "texto": "9.º Sul · 12 pts",
+        "pts": 12,
+        "ordem": [
+          1,
+          9
+        ]
+      },
+      "Ançã": {
+        "texto": "10.º Sul · 4 pts",
+        "pts": 4,
+        "ordem": [
+          1,
+          10
+        ]
+      }
+    },
+    "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 5 primeiros do Norte e os 5 primeiros do Sul. Todos asseguram a manutenção; o 1.º é campeão.",
+    "textoManutencao": "<strong>10 clubes</strong> numa só série, a duas voltas: do 6.º ao 10.º de cada série. <strong>Descem os 3 últimos</strong> à II Divisão."
+  }
 }

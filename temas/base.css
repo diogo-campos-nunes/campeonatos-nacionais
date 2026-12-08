@@ -148,3 +148,8 @@ body {
 }
 /* filas escondidas (ex.: Fase/Play-off fora do Sub-15 2ª): o display:flex não pode vencer o [hidden] */
 .campo-tabs[hidden] { display: none !important; }
+
+/* aviso grande das fases provisórias ("se acabasse hoje") */
+.provisorio { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 14px 18px; border-radius: 12px; margin: 0 0 14px; }
+.provisorio strong { font-size: 1.5rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.provisorio span { font-size: .95rem; font-weight: 600; }

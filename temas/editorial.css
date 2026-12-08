@@ -91,3 +91,4 @@ body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; colo
 .po-vaga:hover { border-color: var(--acento); }
 .po-vaga select { color: var(--tinta); }
 .po-mais { color: var(--tinta-2); }
+.provisorio { background: #fdf0d5; border: 2px solid #d99a2b; color: #7a4b07; }

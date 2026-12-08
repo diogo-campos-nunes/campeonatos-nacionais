@@ -26,11 +26,14 @@ window.CONFIG = {
   competicoes: [
     // ---- 1ª Divisão (20 clubes -> 2 séries Norte/Sul de 10; sem equipas B) ----
     { id: "1a-sub15", divisao: "1ª Divisão", escalao: "Sub-15", ficheiro: "data/1a-sub15.json",
-      formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] } },
+      formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] },
+      fases: { playoff: false, manutencao: { tipo: "unica" } } },
     { id: "1a-sub17", divisao: "1ª Divisão", escalao: "Sub-17", ficheiro: "data/1a-sub17.json",
-      formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] } },
+      formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] },
+      fases: { playoff: false, manutencao: { tipo: "unica" } } },
     { id: "1a-sub19", divisao: "1ª Divisão", escalao: "Sub-19", ficheiro: "data/1a-sub19.json",
-      formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] } },
+      formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] },
+      fases: { playoff: false, manutencao: { tipo: "geografico", numSeries: 2, tamanhoSerie: 6, nomesSeries: ["Norte", "Sul"] } } },
 
     // ---- 2ª Divisão (4 séries de 12) ----
     // Sub-15 e Sub-17: equipas B com mín. 1 / máx. 3 por série (ponto 7 do formato).
@@ -46,7 +49,8 @@ window.CONFIG = {
       fases: { playoff: false, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } },
     // Sub-19: o formato não tem cláusula de equipas B -> geográfico puro.
     { id: "2a-sub19", divisao: "2ª Divisão", escalao: "Sub-19", ficheiro: "data/2a-sub19.json",
-      formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12 } }
+      formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12 },
+      fases: { playoff: false, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } }
   ],
 
   // Tema visual único: Editorial (definido no <link> do index.html: temas/editorial.css).
