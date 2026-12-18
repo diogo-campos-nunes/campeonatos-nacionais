@@ -171,43 +171,53 @@
     "apurados": [
       {
         "nome": "SC Braga",
-        "origem": "1.º Norte · 43 pts"
+        "origem": "1.º Norte · 43 pts",
+        "certo": true
       },
       {
         "nome": "FC Porto",
-        "origem": "2.º Norte · 40 pts"
+        "origem": "2.º Norte · 40 pts",
+        "certo": true
       },
       {
         "nome": "Vitória SC",
-        "origem": "3.º Norte · 36 pts"
+        "origem": "3.º Norte · 36 pts",
+        "certo": true
       },
       {
         "nome": "Rio Ave",
-        "origem": "4.º Norte · 36 pts"
+        "origem": "4.º Norte · 36 pts",
+        "certo": true
       },
       {
         "nome": "FC Famalicão",
-        "origem": "5.º Norte · 28 pts"
+        "origem": "5.º Norte · 28 pts",
+        "certo": true
       },
       {
         "nome": "Benfica",
-        "origem": "1.º Sul · 44 pts"
+        "origem": "1.º Sul · 44 pts",
+        "certo": true
       },
       {
         "nome": "Casa Pia AC",
-        "origem": "2.º Sul · 34 pts"
+        "origem": "2.º Sul · 34 pts",
+        "certo": true
       },
       {
         "nome": "Sporting",
-        "origem": "3.º Sul · 29 pts"
+        "origem": "3.º Sul · 29 pts",
+        "certo": true
       },
       {
         "nome": "Real SC",
-        "origem": "4.º Sul · 26 pts"
+        "origem": "4.º Sul · 26 pts",
+        "certo": false
       },
       {
         "nome": "Torreense",
-        "origem": "5.º Sul · 25 pts"
+        "origem": "5.º Sul · 25 pts",
+        "certo": false
       }
     ],
     "classificacao": {
@@ -217,7 +227,8 @@
         "ordem": [
           0,
           1
-        ]
+        ],
+        "certo": true
       },
       "FC Porto": {
         "texto": "2.º Norte · 40 pts",
@@ -225,7 +236,8 @@
         "ordem": [
           0,
           2
-        ]
+        ],
+        "certo": true
       },
       "Vitória SC": {
         "texto": "3.º Norte · 36 pts",
@@ -233,7 +245,8 @@
         "ordem": [
           0,
           3
-        ]
+        ],
+        "certo": true
       },
       "Rio Ave": {
         "texto": "4.º Norte · 36 pts",
@@ -241,7 +254,8 @@
         "ordem": [
           0,
           4
-        ]
+        ],
+        "certo": true
       },
       "FC Famalicão": {
         "texto": "5.º Norte · 28 pts",
@@ -249,7 +263,8 @@
         "ordem": [
           0,
           5
-        ]
+        ],
+        "certo": true
       },
       "Académica OAF": {
         "texto": "6.º Norte · 16 pts",
@@ -257,7 +272,8 @@
         "ordem": [
           0,
           6
-        ]
+        ],
+        "certo": true
       },
       "Paços de Ferreira": {
         "texto": "7.º Norte · 14 pts",
@@ -265,7 +281,8 @@
         "ordem": [
           0,
           7
-        ]
+        ],
+        "certo": true
       },
       "Feirense": {
         "texto": "8.º Norte · 14 pts",
@@ -273,7 +290,8 @@
         "ordem": [
           0,
           8
-        ]
+        ],
+        "certo": true
       },
       "Beira-Mar": {
         "texto": "9.º Norte · 13 pts",
@@ -281,7 +299,8 @@
         "ordem": [
           0,
           9
-        ]
+        ],
+        "certo": true
       },
       "Leixões": {
         "texto": "10.º Norte · 8 pts",
@@ -289,7 +308,8 @@
         "ordem": [
           0,
           10
-        ]
+        ],
+        "certo": true
       },
       "Benfica": {
         "texto": "1.º Sul · 44 pts",
@@ -297,7 +317,8 @@
         "ordem": [
           1,
           1
-        ]
+        ],
+        "certo": true
       },
       "Casa Pia AC": {
         "texto": "2.º Sul · 34 pts",
@@ -305,7 +326,8 @@
         "ordem": [
           1,
           2
-        ]
+        ],
+        "certo": true
       },
       "Sporting": {
         "texto": "3.º Sul · 29 pts",
@@ -313,7 +335,8 @@
         "ordem": [
           1,
           3
-        ]
+        ],
+        "certo": true
       },
       "Real SC": {
         "texto": "4.º Sul · 26 pts",
@@ -321,7 +344,8 @@
         "ordem": [
           1,
           4
-        ]
+        ],
+        "certo": false
       },
       "Torreense": {
         "texto": "5.º Sul · 25 pts",
@@ -329,7 +353,8 @@
         "ordem": [
           1,
           5
-        ]
+        ],
+        "certo": false
       },
       "Estoril Praia": {
         "texto": "6.º Sul · 25 pts",
@@ -337,7 +362,9 @@
         "ordem": [
           1,
           6
-        ]
+        ],
+        "certo": false,
+        "motivoLuta": "Ainda se pode apurar: está empatado com o 5.º lugar."
       },
       "Vitória FC": {
         "texto": "7.º Sul · 22 pts",
@@ -345,7 +372,9 @@
         "ordem": [
           1,
           7
-        ]
+        ],
+        "certo": false,
+        "motivoLuta": "Ainda se pode apurar: está a 3 pontos do 5.º lugar."
       },
       "FC Alverca": {
         "texto": "8.º Sul · 16 pts",
@@ -353,7 +382,8 @@
         "ordem": [
           1,
           8
-        ]
+        ],
+        "certo": true
       },
       "Amora FC": {
         "texto": "9.º Sul · 14 pts",
@@ -361,7 +391,8 @@
         "ordem": [
           1,
           9
-        ]
+        ],
+        "certo": true
       },
       "Nacional": {
         "texto": "10.º Sul · 6 pts",
@@ -369,7 +400,8 @@
         "ordem": [
           1,
           10
-        ]
+        ],
+        "certo": true
       }
     },
     "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 5 primeiros do Norte e os 5 primeiros do Sul. Todos asseguram a manutenção; o 1.º é campeão.",

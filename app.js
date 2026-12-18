@@ -256,9 +256,19 @@
     }
     if (F.provisorio) {
       $("#faixaProvisorio").innerHTML = `<div class="provisorio"><strong>Provisório</strong>
-        <span>Se a 1.ª fase acabasse hoje. Classificação de ${escapar(F.provisorio)}. Muda a cada jornada.</span></div>`;
+        <span>Se a 1.ª fase acabasse hoje. Classificação de ${escapar(F.provisorio)}. Muda a cada jornada.</span>
+        <span class="legenda-certo">${state.fase === "apuramento"
+          ? `«Já apurados»: já não saem, aconteça o que acontecer. «Ainda em jogo»: estão lá hoje, mas ainda podem perder o lugar.`
+          : `<i class="sinal sinal-luta"></i> ainda na luta pelo apuramento &nbsp;·&nbsp; <i class="sinal sinal-serie">⇄</i> pode mudar de série. Os outros já estão certos aqui.`}</span></div>`;
     }
     const cl = F.classificacao || {};
+    // selo "✓ Certo" / "Em aberto" nas fases provisórias
+    // Manutenção (provisória): sinais discretos, sem mexer na ordem Norte -> Sul
+    const seloManut = (k) => !F.provisorio || !k ? ""
+      : !k.certo ? `<i class="sinal sinal-luta" title="Ainda na luta pelo apuramento" aria-label="ainda na luta pelo apuramento"></i>` +
+        `<span class="motivo">${escapar(k.motivoLuta || "Ainda se pode apurar.")}</span>`
+      : k.podeMudarSerie ? `<i class="sinal sinal-serie" title="Pode mudar de série" aria-label="pode mudar de série">⇄</i>` +
+        (k.motivoSerie ? `<span class="motivo">${escapar(k.motivoSerie)}</span>` : "") : "";
     (F.notas || []).forEach((n) => { avisos.innerHTML += `<div class="aviso info">${escapar(n)}</div>`; });
 
     if (state.fase === "apuramento") {
@@ -267,7 +277,18 @@
         no play-off. <strong>Os 3 primeiros sobem à I Divisão</strong> (as equipas B não podem subir).`
         : `<strong>10 clubes</strong> numa só série, a duas voltas: os 8 apurados da fase regular e os representantes da
         <strong>Madeira</strong> e dos <strong>Açores</strong>. <strong>Os ${F.sobem || 3} primeiros sobem à I Divisão</strong> (as equipas B não podem subir).`);
-      let linhas = F.apurados.map((x) => linhaHTML(juntar(x), x.origem)).join("");
+      // Apuramento provisório: dois grupos, «Já apurados» e «Ainda em jogo»
+      const sub = (t, cls) => `<div class="subgrupo ${cls || ""}">${t}</div>`;
+      let linhas;
+      if (F.provisorio) {
+        const certos = F.apurados.filter((x) => x.certo), jogo = F.apurados.filter((x) => !x.certo);
+        linhas = (certos.length ? sub(`Já apurados · ${certos.length}`, "sg-ok") + certos.map((x) => linhaHTML(juntar(x), x.origem)).join("") : "") +
+          (jogo.length ? sub(`Ainda em jogo · ${jogo.length} ${jogo.length === 1 ? "lugar" : "lugares"}`, "sg-jogo") +
+            jogo.map((x) => linhaHTML(juntar(x), x.origem).replace('class="meta"', 'class="meta meta-jogo"')).join("") : "") +
+          (ilhasPassam.length && !temPlayoff ? sub("Madeira e Açores", "") : "");
+      } else {
+        linhas = F.apurados.map((x) => linhaHTML(juntar(x), x.origem)).join("");
+      }
       linhas += passam.map((x) => linhaHTML(juntar(x), "pelo play-off · " + x.origem)).join("");
       linhas += ilhasPassam.map((x) => linhaHTML(x, (temPlayoff ? "pelo play-off · " : "") + x.origem)).join("");
       const total = F.apurados.length + passam.length + ilhasPassam.length;
@@ -297,7 +318,7 @@
       const ord = (e) => (cl[e.nome] ? cl[e.nome].ordem : [9, 99]);
       pool.sort((a, b) => ord(a)[0] - ord(b)[0] || ord(a)[1] - ord(b)[1]);
       exp.innerHTML = F.textoManutencao || "";
-      secao(`MANUTENÇÃO E DESCIDA · ${pool.length} clubes`, 3, pool.map((e) => linhaHTML(e, metaManut(e))).join(""));
+      secao(`MANUTENÇÃO E DESCIDA · ${pool.length} clubes`, 3, pool.map((e) => linhaHTML(e, metaManut(e), seloManut(cl[e.nome]))).join(""));
       return;
     }
 
@@ -314,7 +335,7 @@
     nomes.forEach((n, idx) => {
       if (!out[n].length) return;
       const titulo = n.length <= 2 ? `SÉRIE ${n}` : n.toUpperCase();
-      secao(`${titulo} · ${out[n].length} clubes`, idx, out[n].map((e) => linhaHTML(e, metaManut(e))).join(""));
+      secao(`${titulo} · ${out[n].length} clubes`, idx, out[n].map((e) => linhaHTML(e, metaManut(e), seloManut(cl[e.nome]))).join(""));
     });
   }
 

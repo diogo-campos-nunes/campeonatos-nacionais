@@ -395,35 +395,43 @@
     "apurados": [
       {
         "nome": "Moreirense B",
-        "origem": "1.º Série A · 28 pts"
+        "origem": "1.º Série A · 28 pts",
+        "certo": true
       },
       {
         "nome": "Paços de Ferreira",
-        "origem": "2.º Série A · 25 pts"
+        "origem": "2.º Série A · 25 pts",
+        "certo": true
       },
       {
         "nome": "CD Tondela",
-        "origem": "1.º Série B · 27 pts"
+        "origem": "1.º Série B · 27 pts",
+        "certo": true
       },
       {
         "nome": "Lusitânia de Lourosa",
-        "origem": "2.º Série B · 17 pts"
+        "origem": "2.º Série B · 17 pts",
+        "certo": false
       },
       {
         "nome": "Estoril Praia",
-        "origem": "1.º Série C · 28 pts"
+        "origem": "1.º Série C · 28 pts",
+        "certo": true
       },
       {
         "nome": "Est. Amadora",
-        "origem": "2.º Série C · 24 pts"
+        "origem": "2.º Série C · 24 pts",
+        "certo": false
       },
       {
         "nome": "Atlético CP",
-        "origem": "1.º Série D · 30 pts"
+        "origem": "1.º Série D · 30 pts",
+        "certo": true
       },
       {
         "nome": "Belenenses",
-        "origem": "2.º Série D · 23 pts"
+        "origem": "2.º Série D · 23 pts",
+        "certo": false
       }
     ],
     "classificacao": {
@@ -433,7 +441,8 @@
         "ordem": [
           0,
           1
-        ]
+        ],
+        "certo": true
       },
       "Paços de Ferreira": {
         "texto": "2.º Série A · 25 pts",
@@ -441,7 +450,8 @@
         "ordem": [
           0,
           2
-        ]
+        ],
+        "certo": true
       },
       "Varzim": {
         "texto": "3.º Série A · 22 pts",
@@ -449,7 +459,8 @@
         "ordem": [
           0,
           3
-        ]
+        ],
+        "certo": true
       },
       "Santa Maria FC": {
         "texto": "4.º Série A · 18 pts",
@@ -457,7 +468,8 @@
         "ordem": [
           0,
           4
-        ]
+        ],
+        "certo": true
       },
       "Marinhas": {
         "texto": "5.º Série A · 16 pts",
@@ -465,7 +477,8 @@
         "ordem": [
           0,
           5
-        ]
+        ],
+        "certo": true
       },
       "Freamunde": {
         "texto": "6.º Série A · 16 pts",
@@ -473,7 +486,8 @@
         "ordem": [
           0,
           6
-        ]
+        ],
+        "certo": true
       },
       "AVS": {
         "texto": "7.º Série A · 13 pts",
@@ -481,7 +495,8 @@
         "ordem": [
           0,
           7
-        ]
+        ],
+        "certo": true
       },
       "GD Chaves": {
         "texto": "8.º Série A · 10 pts",
@@ -489,7 +504,8 @@
         "ordem": [
           0,
           8
-        ]
+        ],
+        "certo": true
       },
       "AD Limianos": {
         "texto": "9.º Série A · 10 pts",
@@ -497,7 +513,8 @@
         "ordem": [
           0,
           9
-        ]
+        ],
+        "certo": true
       },
       "FC Lagares": {
         "texto": "10.º Série A · 6 pts",
@@ -505,7 +522,8 @@
         "ordem": [
           0,
           10
-        ]
+        ],
+        "certo": true
       },
       "SC Mirandela": {
         "texto": "11.º Série A · 6 pts",
@@ -513,7 +531,8 @@
         "ordem": [
           0,
           11
-        ]
+        ],
+        "certo": true
       },
       "ADC Constantim": {
         "texto": "12.º Série A · 4 pts",
@@ -521,7 +540,8 @@
         "ordem": [
           0,
           12
-        ]
+        ],
+        "certo": true
       },
       "CD Tondela": {
         "texto": "1.º Série B · 27 pts",
@@ -529,7 +549,8 @@
         "ordem": [
           1,
           1
-        ]
+        ],
+        "certo": true
       },
       "Lusitânia de Lourosa": {
         "texto": "2.º Série B · 17 pts",
@@ -537,7 +558,8 @@
         "ordem": [
           1,
           2
-        ]
+        ],
+        "certo": false
       },
       "AD Sanjoanense": {
         "texto": "3.º Série B · 16 pts",
@@ -545,7 +567,9 @@
         "ordem": [
           1,
           3
-        ]
+        ],
+        "certo": false,
+        "motivoLuta": "Ainda se pode apurar: está a 1 ponto do 2.º lugar."
       },
       "Leixões": {
         "texto": "4.º Série B · 15 pts",
@@ -553,7 +577,8 @@
         "ordem": [
           1,
           4
-        ]
+        ],
+        "certo": true
       },
       "CD Arrifanense": {
         "texto": "5.º Série B · 13 pts",
@@ -561,7 +586,8 @@
         "ordem": [
           1,
           5
-        ]
+        ],
+        "certo": true
       },
       "Beira-Mar": {
         "texto": "6.º Série B · 12 pts",
@@ -569,7 +595,8 @@
         "ordem": [
           1,
           6
-        ]
+        ],
+        "certo": true
       },
       "Nogueirense FC": {
         "texto": "7.º Série B · 12 pts",
@@ -577,7 +604,8 @@
         "ordem": [
           1,
           7
-        ]
+        ],
+        "certo": true
       },
       "Gondomar SC": {
         "texto": "8.º Série B · 11 pts",
@@ -585,7 +613,8 @@
         "ordem": [
           1,
           8
-        ]
+        ],
+        "certo": true
       },
       "Académico Viseu B": {
         "texto": "9.º Série B · 10 pts",
@@ -593,7 +622,8 @@
         "ordem": [
           1,
           9
-        ]
+        ],
+        "certo": true
       },
       "Nacional": {
         "texto": "10.º Série B · 8 pts",
@@ -601,7 +631,8 @@
         "ordem": [
           1,
           10
-        ]
+        ],
+        "certo": true
       },
       "GD Trancoso": {
         "texto": "11.º Série B · 1 pts",
@@ -609,7 +640,8 @@
         "ordem": [
           1,
           11
-        ]
+        ],
+        "certo": true
       },
       "Estoril Praia": {
         "texto": "1.º Série C · 28 pts",
@@ -617,7 +649,8 @@
         "ordem": [
           2,
           1
-        ]
+        ],
+        "certo": true
       },
       "Est. Amadora": {
         "texto": "2.º Série C · 24 pts",
@@ -625,7 +658,8 @@
         "ordem": [
           2,
           2
-        ]
+        ],
+        "certo": false
       },
       "Académica OAF": {
         "texto": "3.º Série C · 22 pts",
@@ -633,7 +667,9 @@
         "ordem": [
           2,
           3
-        ]
+        ],
+        "certo": false,
+        "motivoLuta": "Ainda se pode apurar: está a 2 pontos do 2.º lugar."
       },
       "Ac. Santarém": {
         "texto": "4.º Série C · 21 pts",
@@ -641,7 +677,8 @@
         "ordem": [
           2,
           4
-        ]
+        ],
+        "certo": true
       },
       "Marialvas": {
         "texto": "5.º Série C · 15 pts",
@@ -649,7 +686,8 @@
         "ordem": [
           2,
           5
-        ]
+        ],
+        "certo": true
       },
       "Alcanenense": {
         "texto": "6.º Série C · 15 pts",
@@ -657,7 +695,10 @@
         "ordem": [
           2,
           6
-        ]
+        ],
+        "certo": true,
+        "podeMudarSerie": true,
+        "motivoSerie": "Passa para a Série C se a Académica OAF for ao apuramento."
       },
       "CD Gouveia": {
         "texto": "7.º Série C · 13 pts",
@@ -665,7 +706,8 @@
         "ordem": [
           2,
           7
-        ]
+        ],
+        "certo": true
       },
       "Caldas SC": {
         "texto": "8.º Série C · 13 pts",
@@ -673,7 +715,8 @@
         "ordem": [
           2,
           8
-        ]
+        ],
+        "certo": true
       },
       "União 1919": {
         "texto": "9.º Série C · 10 pts",
@@ -681,7 +724,8 @@
         "ordem": [
           2,
           9
-        ]
+        ],
+        "certo": true
       },
       "SC Lusitânia": {
         "texto": "10.º Série C · 6 pts",
@@ -689,7 +733,8 @@
         "ordem": [
           2,
           10
-        ]
+        ],
+        "certo": true
       },
       "O Elvas": {
         "texto": "11.º Série C · 6 pts",
@@ -697,7 +742,8 @@
         "ordem": [
           2,
           11
-        ]
+        ],
+        "certo": true
       },
       "Sertanense": {
         "texto": "12.º Série C · 2 pts",
@@ -705,7 +751,8 @@
         "ordem": [
           2,
           12
-        ]
+        ],
+        "certo": true
       },
       "Atlético CP": {
         "texto": "1.º Série D · 30 pts",
@@ -713,7 +760,8 @@
         "ordem": [
           3,
           1
-        ]
+        ],
+        "certo": true
       },
       "Belenenses": {
         "texto": "2.º Série D · 23 pts",
@@ -721,7 +769,8 @@
         "ordem": [
           3,
           2
-        ]
+        ],
+        "certo": false
       },
       "Vitória FC": {
         "texto": "3.º Série D · 22 pts",
@@ -729,7 +778,9 @@
         "ordem": [
           3,
           3
-        ]
+        ],
+        "certo": false,
+        "motivoLuta": "Ainda se pode apurar: está a 1 ponto do 2.º lugar."
       },
       "Olímpico Montijo": {
         "texto": "4.º Série D · 21 pts",
@@ -737,7 +788,9 @@
         "ordem": [
           3,
           4
-        ]
+        ],
+        "certo": false,
+        "motivoLuta": "Ainda se pode apurar: está a 2 pontos do 2.º lugar."
       },
       "Amora FC": {
         "texto": "5.º Série D · 14 pts",
@@ -745,7 +798,8 @@
         "ordem": [
           3,
           5
-        ]
+        ],
+        "certo": true
       },
       "Louletano": {
         "texto": "6.º Série D · 13 pts",
@@ -753,7 +807,8 @@
         "ordem": [
           3,
           6
-        ]
+        ],
+        "certo": true
       },
       "Comércio e Indústria": {
         "texto": "7.º Série D · 10 pts",
@@ -761,7 +816,8 @@
         "ordem": [
           3,
           7
-        ]
+        ],
+        "certo": true
       },
       "CDR Quarteirense": {
         "texto": "8.º Série D · 10 pts",
@@ -769,7 +825,8 @@
         "ordem": [
           3,
           8
-        ]
+        ],
+        "certo": true
       },
       "Juventude Évora": {
         "texto": "9.º Série D · 7 pts",
@@ -777,7 +834,8 @@
         "ordem": [
           3,
           9
-        ]
+        ],
+        "certo": true
       },
       "Lusitano GC": {
         "texto": "10.º Série D · 7 pts",
@@ -785,7 +843,10 @@
         "ordem": [
           3,
           10
-        ]
+        ],
+        "certo": true,
+        "podeMudarSerie": true,
+        "motivoSerie": "Passa para a Série E se o Vitória FC for ao apuramento."
       },
       "Moura AC": {
         "texto": "11.º Série D · 5 pts",
@@ -793,7 +854,8 @@
         "ordem": [
           3,
           11
-        ]
+        ],
+        "certo": true
       },
       "Portimonense": {
         "texto": "12.º Série D · 5 pts",
@@ -801,7 +863,8 @@
         "ordem": [
           3,
           12
-        ]
+        ],
+        "certo": true
       }
     },
     "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 2 primeiros de cada série e os representantes da <strong>Madeira</strong> e dos <strong>Açores</strong>. <strong>Sobem os 4 primeiros</strong> à I Divisão; se um deles for equipa B, sobe o seguinte.",
