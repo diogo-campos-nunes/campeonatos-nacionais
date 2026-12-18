@@ -201,13 +201,21 @@
     }
     if (temPlayoff && !(state.vencedores && state.vencedores.every((n) => todos.some((x) => x.nome === n))))
       state.vencedores = F.playoffContinente.map((x) => x.nome).slice(0, 2);
+    // play-off já em curso: clubes que já passaram (fixos) e que já não podem passar
+    const PE = temPlayoff ? F.playoffEstado : null;
+    const fixos = PE ? PE.passa : [];
+    const candidatos = PE ? todos.map((x) => x.nome).filter((n) => !PE.fora.includes(n) && !fixos.includes(n)) : [];
+    if (PE) {
+      const escolhido = state.vencedores.find((n) => candidatos.includes(n)) || candidatos[0];
+      state.vencedores = fixos.concat([escolhido]).slice(0, 2);
+    }
     const ganha = (x) => temPlayoff && state.vencedores.includes(x.nome);
     const passam = temPlayoff ? F.playoffContinente.filter(ganha) : [];   // do continente, vão ao apuramento
     // ilhas: pelo play-off (Sub-15) ou diretamente para o apuramento (Sub-17/19)
     const ilhasPassam = temPlayoff ? F.playoffIlhas.filter(ganha) : (F.ilhasDiretas || []);
 
     // seletor "quem passa no play-off": na barra de cima, só na manutenção e no apuramento
-    if (temPlayoff && state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar)); $("#campoPlayoff").hidden = false; }
+    if (temPlayoff && state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar), fixos, PE ? candidatos : null); $("#campoPlayoff").hidden = false; }
 
     const secao = (titulo, idx, linhas) => {
       const sec = document.createElement("section");
@@ -219,6 +227,18 @@
       exp.innerHTML = `Os <strong>2 melhores 3.º classificados</strong> jogam com os representantes da <strong>Madeira</strong> e dos
         <strong>Açores</strong>, numa só volta, em fase concentrada no continente. <strong>Passam 2</strong> ao Apuramento de Campeão.
         Os do continente que não passam vão à manutenção; as ilhas que não passam descem aos regionais.`;
+      if (PE) {
+        exp.innerHTML += `<br><br><strong>Ponto de situação a ${escapar(PE.data)}:</strong> ${escapar(PE.explica)}
+          <br>Jogos feitos: ${escapar(PE.resultados)}. Falta: ${escapar(PE.falta)}`;
+        const ordem = Object.keys(PE.tabela);
+        const selo = (n) => PE.passa.includes(n) ? `<small class="selo selo-passou">✓ Passou</small>`
+          : PE.fora.includes(n) ? `<small class="selo selo-fora">✕ Eliminado</small>` : `<small class="selo selo-joga">Joga dia 20</small>`;
+        const linhas = ordem.map((n) => { const x = todos.find((t) => t.nome === n);
+          const h = linhaHTML(juntar(x), PE.tabela[n], selo(n));
+          return PE.passa.includes(n) ? h.replace('class="linha', 'class="linha po-passou') : PE.fora.includes(n) ? h.replace('class="linha', 'class="linha po-fora') : h; }).join("");
+        secao("PLAY-OFF · classificação", 0, linhas);
+        return;
+      }
       const linhas = F.playoffContinente.map((x) => linhaHTML(juntar(x), x.origem)).join("") +
         F.playoffIlhas.map((x) => linhaHTML(x, x.origem)).join("");
       secao("PLAY-OFF · 4 clubes, passam 2", 0, linhas);
@@ -228,7 +248,10 @@
     // aviso grande quando as fases são uma projeção ("se acabasse hoje")
     // Sub-15 II: o play-off ainda não se jogou, por isso Apuramento e Manutenção dependem dele
     if (temPlayoff && state.fase !== "playoff") {
-      $("#faixaProvisorio").innerHTML = `<div class="provisorio menor"><strong>Depende do play-off</strong>
+      $("#faixaProvisorio").innerHTML = PE
+        ? `<div class="provisorio menor"><strong>Falta 1 jornada do play-off</strong>
+        <span>O Salgueiros já passou. A 2.ª vaga é do Casa Pia ou do Santa Clara (${escapar(PE.falta.replace(/\.$/, ""))}). Escolhe em cima; as séries ajustam-se.</span></div>`
+        : `<div class="provisorio menor"><strong>Depende do play-off</strong>
         <span>Escolhe em cima quem passa; as séries ajustam-se.</span></div>`;
     }
     if (F.provisorio) {
@@ -297,7 +320,8 @@
 
   // Seletor dos 2 que passam no play-off: duas vagas, cada uma com uma lista dos 4 clubes
   // (sem o que já está na outra vaga).
-  function desenharSeletorPlayoff(clubes) {
+  function desenharSeletorPlayoff(clubes, fixos, candidatos) {
+    fixos = fixos || [];
     const grupo = $("#tabsPlayoff");
     grupo.innerHTML = "";
     grupo.className = "grupo-tabs seletor-po";
@@ -307,8 +331,16 @@
       const outro = state.vencedores[1 - k];
       const v = document.createElement("label");
       v.className = "po-vaga";
+      if (fixos.includes(atual.nome)) {         // vaga já decidida: sem lista
+        v.classList.add("po-fixa");
+        v.innerHTML = `<span class="po-titulo">${k + 1}.ª vaga · <b class="po-ok">✓ já passou</b></span><span class="po-linha">${crestHTML(atual)}` +
+          `<span class="po-nome">${escapar(atual.nome)}</span></span>`;
+        grupo.appendChild(v);
+        return;
+      }
+      const opcoes = clubes.filter((x) => x.nome !== outro && (!candidatos || candidatos.includes(x.nome)));
       v.innerHTML = `<span class="po-titulo">${k + 1}.ª vaga do play-off</span><span class="po-linha">${crestHTML(atual)}` +
-        `<select aria-label="${k + 1}.ª vaga do play-off">${clubes.filter((x) => x.nome !== outro).map((x) =>
+        `<select aria-label="${k + 1}.ª vaga do play-off">${opcoes.map((x) =>
           `<option${x.nome === atual.nome ? " selected" : ""}>${escapar(x.nome)}</option>`).join("")}</select></span>`;
       v.querySelector("select").addEventListener("change", (ev) => {
         const nv = state.vencedores.slice(); nv[k] = ev.target.value;

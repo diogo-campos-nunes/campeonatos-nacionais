@@ -164,117 +164,120 @@
     }
   ],
   "fases": {
-    "provisorio": "08/12/2026 · 15.ª jornada de 18",
+    "notas": [
+      "Torreense e Estoril Praia estão empatados com 25 pontos no 5.º e 6.º lugar (Sul), a linha de corte. A ordem é a do zerozero; o desempate é pelo confronto direto."
+    ],
+    "provisorio": "18/12/2026 · 17.ª jornada de 18",
     "apurados": [
       {
-        "nome": "FC Porto",
-        "origem": "1.º Norte · 40 pts"
-      },
-      {
         "nome": "SC Braga",
-        "origem": "2.º Norte · 34 pts"
+        "origem": "1.º Norte · 43 pts"
       },
       {
-        "nome": "Rio Ave",
-        "origem": "3.º Norte · 33 pts"
+        "nome": "FC Porto",
+        "origem": "2.º Norte · 40 pts"
       },
       {
         "nome": "Vitória SC",
-        "origem": "4.º Norte · 30 pts"
+        "origem": "3.º Norte · 36 pts"
+      },
+      {
+        "nome": "Rio Ave",
+        "origem": "4.º Norte · 36 pts"
       },
       {
         "nome": "FC Famalicão",
-        "origem": "5.º Norte · 22 pts"
+        "origem": "5.º Norte · 28 pts"
       },
       {
         "nome": "Benfica",
-        "origem": "1.º Sul · 40 pts"
+        "origem": "1.º Sul · 44 pts"
       },
       {
         "nome": "Casa Pia AC",
-        "origem": "2.º Sul · 33 pts"
+        "origem": "2.º Sul · 34 pts"
       },
       {
         "nome": "Sporting",
-        "origem": "3.º Sul · 25 pts"
+        "origem": "3.º Sul · 29 pts"
       },
       {
-        "nome": "Vitória FC",
-        "origem": "4.º Sul · 22 pts"
+        "nome": "Real SC",
+        "origem": "4.º Sul · 26 pts"
       },
       {
-        "nome": "Estoril Praia",
-        "origem": "5.º Sul · 22 pts"
+        "nome": "Torreense",
+        "origem": "5.º Sul · 25 pts"
       }
     ],
     "classificacao": {
-      "FC Porto": {
-        "texto": "1.º Norte · 40 pts",
-        "pts": 40,
+      "SC Braga": {
+        "texto": "1.º Norte · 43 pts",
+        "pts": 43,
         "ordem": [
           0,
           1
         ]
       },
-      "SC Braga": {
-        "texto": "2.º Norte · 34 pts",
-        "pts": 34,
+      "FC Porto": {
+        "texto": "2.º Norte · 40 pts",
+        "pts": 40,
         "ordem": [
           0,
           2
         ]
       },
-      "Rio Ave": {
-        "texto": "3.º Norte · 33 pts",
-        "pts": 33,
+      "Vitória SC": {
+        "texto": "3.º Norte · 36 pts",
+        "pts": 36,
         "ordem": [
           0,
           3
         ]
       },
-      "Vitória SC": {
-        "texto": "4.º Norte · 30 pts",
-        "pts": 30,
+      "Rio Ave": {
+        "texto": "4.º Norte · 36 pts",
+        "pts": 36,
         "ordem": [
           0,
           4
         ]
       },
       "FC Famalicão": {
-        "texto": "5.º Norte · 22 pts",
-        "pts": 22,
+        "texto": "5.º Norte · 28 pts",
+        "pts": 28,
         "ordem": [
           0,
           5
         ]
       },
-      "Paços de Ferreira": {
-        "texto": "6.º Norte · 14 pts",
-        "pts": 14,
+      "Académica OAF": {
+        "texto": "6.º Norte · 16 pts",
+        "pts": 16,
         "ordem": [
           0,
           6
         ]
       },
-      "Beira-Mar": {
-        "texto": "7.º Norte · 13 pts",
-        "pts": 13,
+      "Paços de Ferreira": {
+        "texto": "7.º Norte · 14 pts",
+        "pts": 14,
         "ordem": [
           0,
           7
         ]
       },
-      "Académica OAF": {
-        "texto": "8.º Norte · 13 pts",
-        "pts": 13,
+      "Feirense": {
+        "texto": "8.º Norte · 14 pts",
+        "pts": 14,
         "ordem": [
           0,
           8
         ]
       },
-      "Feirense": {
-        "texto": "9.º Norte · 11 pts",
-        "pts": 11,
+      "Beira-Mar": {
+        "texto": "9.º Norte · 13 pts",
+        "pts": 13,
         "ordem": [
           0,
           9
@@ -289,64 +292,64 @@
         ]
       },
       "Benfica": {
-        "texto": "1.º Sul · 40 pts",
-        "pts": 40,
+        "texto": "1.º Sul · 44 pts",
+        "pts": 44,
         "ordem": [
           1,
           1
         ]
       },
       "Casa Pia AC": {
-        "texto": "2.º Sul · 33 pts",
-        "pts": 33,
+        "texto": "2.º Sul · 34 pts",
+        "pts": 34,
         "ordem": [
           1,
           2
         ]
       },
       "Sporting": {
-        "texto": "3.º Sul · 25 pts",
-        "pts": 25,
+        "texto": "3.º Sul · 29 pts",
+        "pts": 29,
         "ordem": [
           1,
           3
         ]
       },
-      "Vitória FC": {
-        "texto": "4.º Sul · 22 pts",
-        "pts": 22,
+      "Real SC": {
+        "texto": "4.º Sul · 26 pts",
+        "pts": 26,
         "ordem": [
           1,
           4
         ]
       },
-      "Estoril Praia": {
-        "texto": "5.º Sul · 22 pts",
-        "pts": 22,
+      "Torreense": {
+        "texto": "5.º Sul · 25 pts",
+        "pts": 25,
         "ordem": [
           1,
           5
         ]
       },
-      "Real SC": {
-        "texto": "6.º Sul · 20 pts",
-        "pts": 20,
+      "Estoril Praia": {
+        "texto": "6.º Sul · 25 pts",
+        "pts": 25,
         "ordem": [
           1,
           6
         ]
       },
-      "Torreense": {
-        "texto": "7.º Sul · 19 pts",
-        "pts": 19,
+      "Vitória FC": {
+        "texto": "7.º Sul · 22 pts",
+        "pts": 22,
         "ordem": [
           1,
           7
         ]
       },
       "FC Alverca": {
-        "texto": "8.º Sul · 15 pts",
-        "pts": 15,
+        "texto": "8.º Sul · 16 pts",
+        "pts": 16,
         "ordem": [
           1,
           8

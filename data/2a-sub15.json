@@ -456,6 +456,24 @@
         "latitude": null,
         "logo": "https://cdn-img.staticzz.com/img/logos/equipas/32_imgbank_1720775732.png"
       }
-    ]
+    ],
+    "playoffEstado": {
+      "data": "18/12/2026",
+      "passa": [
+        "Salgueiros"
+      ],
+      "fora": [
+        "Nacional"
+      ],
+      "tabela": {
+        "Salgueiros": "1.º · 6 pts · 2 jogos",
+        "Casa Pia": "2.º · 4 pts · 2 jogos",
+        "Santa Clara": "3.º · 1 pt · 2 jogos",
+        "Nacional": "4.º · 0 pts · 2 jogos"
+      },
+      "resultados": "Salgueiros 3-1 Nacional · Casa Pia 1-1 Santa Clara · Nacional 1-2 Casa Pia · Santa Clara 1-3 Salgueiros",
+      "falta": "Domingo, 20/12: Salgueiros–Casa Pia e Nacional–Santa Clara.",
+      "explica": "O Salgueiros já passou e o Nacional já não pode passar. A 2.ª vaga é do Casa Pia, a não ser que o Casa Pia perca com o Salgueiros e o Santa Clara ganhe ao Nacional: aí ficam os dois com 4 pontos (empataram 1-1 entre si) e decide o desempate do regulamento."
+    }
   }
 }

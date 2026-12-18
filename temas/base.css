@@ -155,3 +155,15 @@ body {
 .provisorio span { font-size: .95rem; font-weight: 600; }
 .provisorio.menor { padding: 10px 16px; }
 .provisorio.menor strong { font-size: 1.05rem; letter-spacing: .04em; }
+.po-fixa .po-nome { font-weight: 700; padding: 0 6px; }
+/* play-off: quem já passou e quem foi eliminado, bem à vista */
+.selo { display: inline-block; margin-left: 8px; padding: 3px 10px; border-radius: 999px; font-size: .8rem; font-weight: 800; letter-spacing: .03em; text-transform: uppercase; vertical-align: middle; }
+.selo-passou { background: #1f8a4c; color: #fff; }
+.selo-fora { background: #c0392b; color: #fff; }
+.selo-joga { background: #eef0f2; color: #555; }
+.linha.po-passou { background: #e8f6ee; }
+.linha.po-fora { background: #fbeaea; }
+.linha.po-fora .nome, .linha.po-fora .meta { opacity: .65; text-decoration: line-through; text-decoration-thickness: 1px; }
+.po-ok { color: #1f8a4c; font-weight: 800; }
+.linha .nome-wrap { flex-wrap: wrap; row-gap: 3px; }
+@media (max-width: 640px) { .selo { font-size: .66rem; padding: 2px 7px; margin-left: 6px; } }

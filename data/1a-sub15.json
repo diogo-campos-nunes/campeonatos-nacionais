@@ -164,109 +164,110 @@
     }
   ],
   "fases": {
-    "provisorio": "08/12/2026 · 15.ª jornada de 18",
+    "notas": [],
+    "provisorio": "18/12/2026 · 16.ª jornada de 18",
     "apurados": [
       {
         "nome": "FC Porto",
-        "origem": "1.º Norte · 38 pts"
+        "origem": "1.º Norte · 41 pts"
       },
       {
         "nome": "SC Braga",
-        "origem": "2.º Norte · 34 pts"
-      },
-      {
-        "nome": "Feirense",
-        "origem": "3.º Norte · 26 pts"
+        "origem": "2.º Norte · 37 pts"
       },
       {
         "nome": "CD Tondela",
-        "origem": "4.º Norte · 25 pts"
+        "origem": "3.º Norte · 28 pts"
+      },
+      {
+        "nome": "Feirense",
+        "origem": "4.º Norte · 26 pts"
       },
       {
         "nome": "FC Famalicão",
-        "origem": "5.º Norte · 23 pts"
+        "origem": "5.º Norte · 26 pts"
       },
       {
         "nome": "Benfica",
-        "origem": "1.º Sul · 42 pts"
+        "origem": "1.º Sul · 45 pts"
       },
       {
         "nome": "Sporting",
-        "origem": "2.º Sul · 35 pts"
+        "origem": "2.º Sul · 38 pts"
       },
       {
         "nome": "Belenenses",
-        "origem": "3.º Sul · 29 pts"
-      },
-      {
-        "nome": "Ac. Santarém",
-        "origem": "4.º Sul · 22 pts"
+        "origem": "3.º Sul · 30 pts"
       },
       {
         "nome": "FC Alverca",
-        "origem": "5.º Sul · 21 pts"
+        "origem": "4.º Sul · 24 pts"
+      },
+      {
+        "nome": "Ac. Santarém",
+        "origem": "5.º Sul · 23 pts"
       }
     ],
     "classificacao": {
       "FC Porto": {
-        "texto": "1.º Norte · 38 pts",
-        "pts": 38,
+        "texto": "1.º Norte · 41 pts",
+        "pts": 41,
         "ordem": [
           0,
           1
         ]
       },
       "SC Braga": {
-        "texto": "2.º Norte · 34 pts",
-        "pts": 34,
+        "texto": "2.º Norte · 37 pts",
+        "pts": 37,
         "ordem": [
           0,
           2
         ]
       },
-      "Feirense": {
-        "texto": "3.º Norte · 26 pts",
-        "pts": 26,
+      "CD Tondela": {
+        "texto": "3.º Norte · 28 pts",
+        "pts": 28,
         "ordem": [
           0,
           3
         ]
       },
-      "CD Tondela": {
-        "texto": "4.º Norte · 25 pts",
-        "pts": 25,
+      "Feirense": {
+        "texto": "4.º Norte · 26 pts",
+        "pts": 26,
         "ordem": [
           0,
           4
         ]
       },
       "FC Famalicão": {
-        "texto": "5.º Norte · 23 pts",
-        "pts": 23,
+        "texto": "5.º Norte · 26 pts",
+        "pts": 26,
         "ordem": [
           0,
           5
         ]
       },
       "Vitória SC": {
-        "texto": "6.º Norte · 21 pts",
-        "pts": 21,
+        "texto": "6.º Norte · 24 pts",
+        "pts": 24,
         "ordem": [
           0,
           6
         ]
       },
       "Gil Vicente": {
-        "texto": "7.º Norte · 17 pts",
-        "pts": 17,
+        "texto": "7.º Norte · 18 pts",
+        "pts": 18,
         "ordem": [
           0,
           7
         ]
       },
       "Paços de Ferreira": {
-        "texto": "8.º Norte · 13 pts",
-        "pts": 13,
+        "texto": "8.º Norte · 14 pts",
+        "pts": 14,
         "ordem": [
           0,
           8
@@ -289,48 +290,48 @@
         ]
       },
       "Benfica": {
-        "texto": "1.º Sul · 42 pts",
-        "pts": 42,
+        "texto": "1.º Sul · 45 pts",
+        "pts": 45,
         "ordem": [
           1,
           1
         ]
       },
       "Sporting": {
-        "texto": "2.º Sul · 35 pts",
-        "pts": 35,
+        "texto": "2.º Sul · 38 pts",
+        "pts": 38,
         "ordem": [
           1,
           2
         ]
       },
       "Belenenses": {
-        "texto": "3.º Sul · 29 pts",
-        "pts": 29,
+        "texto": "3.º Sul · 30 pts",
+        "pts": 30,
         "ordem": [
           1,
           3
         ]
       },
-      "Ac. Santarém": {
-        "texto": "4.º Sul · 22 pts",
-        "pts": 22,
+      "FC Alverca": {
+        "texto": "4.º Sul · 24 pts",
+        "pts": 24,
         "ordem": [
           1,
           4
         ]
       },
-      "FC Alverca": {
-        "texto": "5.º Sul · 21 pts",
-        "pts": 21,
+      "Ac. Santarém": {
+        "texto": "5.º Sul · 23 pts",
+        "pts": 23,
         "ordem": [
           1,
           5
         ]
       },
       "Estoril Praia": {
-        "texto": "6.º Sul · 17 pts",
-        "pts": 17,
+        "texto": "6.º Sul · 20 pts",
+        "pts": 20,
         "ordem": [
           1,
           6

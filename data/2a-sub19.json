@@ -388,27 +388,30 @@
     }
   ],
   "fases": {
-    "provisorio": "08/12/2026 · 9.ª jornada de 11",
+    "notas": [
+      "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo) e o Algés não entrou na prova: a manutenção fica com 39 clubes. A FPF ainda não confirmou qual é a série que fica com 7; o site põe a mais a sul, como mandam os formatos do Sub-15 e do Sub-17."
+    ],
+    "provisorio": "18/12/2026 · 10.ª jornada de 11",
     "apurados": [
       {
         "nome": "Moreirense B",
-        "origem": "1.º Série A · 25 pts"
+        "origem": "1.º Série A · 28 pts"
       },
       {
         "nome": "Paços de Ferreira",
-        "origem": "2.º Série A · 22 pts"
+        "origem": "2.º Série A · 25 pts"
       },
       {
         "nome": "CD Tondela",
-        "origem": "1.º Série B · 24 pts"
+        "origem": "1.º Série B · 27 pts"
       },
       {
-        "nome": "AD Sanjoanense",
-        "origem": "2.º Série B · 16 pts"
+        "nome": "Lusitânia de Lourosa",
+        "origem": "2.º Série B · 17 pts"
       },
       {
         "nome": "Estoril Praia",
-        "origem": "1.º Série C · 25 pts"
+        "origem": "1.º Série C · 28 pts"
       },
       {
         "nome": "Est. Amadora",
@@ -416,57 +419,57 @@
       },
       {
         "nome": "Atlético CP",
-        "origem": "1.º Série D · 27 pts"
+        "origem": "1.º Série D · 30 pts"
       },
       {
-        "nome": "Olímpico Montijo",
-        "origem": "2.º Série D · 20 pts"
+        "nome": "Belenenses",
+        "origem": "2.º Série D · 23 pts"
       }
     ],
     "classificacao": {
       "Moreirense B": {
-        "texto": "1.º Série A · 25 pts",
-        "pts": 25,
+        "texto": "1.º Série A · 28 pts",
+        "pts": 28,
         "ordem": [
           0,
           1
         ]
       },
       "Paços de Ferreira": {
-        "texto": "2.º Série A · 22 pts",
-        "pts": 22,
+        "texto": "2.º Série A · 25 pts",
+        "pts": 25,
         "ordem": [
           0,
           2
         ]
       },
       "Varzim": {
-        "texto": "3.º Série A · 21 pts",
-        "pts": 21,
+        "texto": "3.º Série A · 22 pts",
+        "pts": 22,
         "ordem": [
           0,
           3
         ]
       },
       "Santa Maria FC": {
-        "texto": "4.º Série A · 17 pts",
-        "pts": 17,
+        "texto": "4.º Série A · 18 pts",
+        "pts": 18,
         "ordem": [
           0,
           4
         ]
       },
       "Marinhas": {
-        "texto": "5.º Série A · 15 pts",
-        "pts": 15,
+        "texto": "5.º Série A · 16 pts",
+        "pts": 16,
         "ordem": [
           0,
           5
         ]
       },
       "Freamunde": {
-        "texto": "6.º Série A · 15 pts",
-        "pts": 15,
+        "texto": "6.º Série A · 16 pts",
+        "pts": 16,
         "ordem": [
           0,
           6
@@ -489,8 +492,8 @@
         ]
       },
       "AD Limianos": {
-        "texto": "9.º Série A · 9 pts",
-        "pts": 9,
+        "texto": "9.º Série A · 10 pts",
+        "pts": 10,
         "ordem": [
           0,
           9
@@ -504,97 +507,97 @@
           10
         ]
       },
-      "ADC Constantim": {
-        "texto": "11.º Série A · 3 pts",
-        "pts": 3,
+      "SC Mirandela": {
+        "texto": "11.º Série A · 6 pts",
+        "pts": 6,
         "ordem": [
           0,
           11
         ]
       },
-      "SC Mirandela": {
-        "texto": "12.º Série A · 3 pts",
-        "pts": 3,
+      "ADC Constantim": {
+        "texto": "12.º Série A · 4 pts",
+        "pts": 4,
         "ordem": [
           0,
           12
         ]
       },
       "CD Tondela": {
-        "texto": "1.º Série B · 24 pts",
-        "pts": 24,
+        "texto": "1.º Série B · 27 pts",
+        "pts": 27,
         "ordem": [
           1,
           1
         ]
       },
-      "AD Sanjoanense": {
-        "texto": "2.º Série B · 16 pts",
-        "pts": 16,
+      "Lusitânia de Lourosa": {
+        "texto": "2.º Série B · 17 pts",
+        "pts": 17,
         "ordem": [
           1,
           2
         ]
       },
-      "Leixões": {
-        "texto": "3.º Série B · 15 pts",
-        "pts": 15,
+      "AD Sanjoanense": {
+        "texto": "3.º Série B · 16 pts",
+        "pts": 16,
         "ordem": [
           1,
           3
         ]
       },
-      "Lusitânia de Lourosa": {
-        "texto": "4.º Série B · 14 pts",
-        "pts": 14,
+      "Leixões": {
+        "texto": "4.º Série B · 15 pts",
+        "pts": 15,
         "ordem": [
           1,
           4
         ]
       },
-      "Beira-Mar": {
-        "texto": "5.º Série B · 12 pts",
-        "pts": 12,
+      "CD Arrifanense": {
+        "texto": "5.º Série B · 13 pts",
+        "pts": 13,
         "ordem": [
           1,
           5
         ]
       },
-      "Académico Viseu B": {
-        "texto": "6.º Série B · 10 pts",
-        "pts": 10,
+      "Beira-Mar": {
+        "texto": "6.º Série B · 12 pts",
+        "pts": 12,
         "ordem": [
           1,
           6
         ]
       },
       "Nogueirense FC": {
-        "texto": "7.º Série B · 9 pts",
-        "pts": 9,
+        "texto": "7.º Série B · 12 pts",
+        "pts": 12,
         "ordem": [
           1,
           7
         ]
       },
-      "Nacional": {
-        "texto": "8.º Série B · 8 pts",
-        "pts": 8,
+      "Gondomar SC": {
+        "texto": "8.º Série B · 11 pts",
+        "pts": 11,
         "ordem": [
           1,
           8
         ]
       },
-      "Gondomar SC": {
-        "texto": "9.º Série B · 8 pts",
-        "pts": 8,
+      "Académico Viseu B": {
+        "texto": "9.º Série B · 10 pts",
+        "pts": 10,
         "ordem": [
           1,
           9
         ]
       },
-      "CD Arrifanense": {
-        "texto": "10.º Série B · 7 pts",
-        "pts": 7,
+      "Nacional": {
+        "texto": "10.º Série B · 8 pts",
+        "pts": 8,
         "ordem": [
           1,
           10
@@ -609,8 +612,8 @@
         ]
       },
       "Estoril Praia": {
-        "texto": "1.º Série C · 25 pts",
-        "pts": 25,
+        "texto": "1.º Série C · 28 pts",
+        "pts": 28,
         "ordem": [
           2,
           1
@@ -625,54 +628,54 @@
         ]
       },
       "Académica OAF": {
-        "texto": "3.º Série C · 19 pts",
-        "pts": 19,
+        "texto": "3.º Série C · 22 pts",
+        "pts": 22,
         "ordem": [
           2,
           3
         ]
       },
       "Ac. Santarém": {
-        "texto": "4.º Série C · 18 pts",
-        "pts": 18,
+        "texto": "4.º Série C · 21 pts",
+        "pts": 21,
         "ordem": [
           2,
           4
         ]
       },
-      "Caldas SC": {
-        "texto": "5.º Série C · 13 pts",
-        "pts": 13,
+      "Marialvas": {
+        "texto": "5.º Série C · 15 pts",
+        "pts": 15,
         "ordem": [
           2,
           5
         ]
       },
-      "Marialvas": {
-        "texto": "6.º Série C · 12 pts",
-        "pts": 12,
+      "Alcanenense": {
+        "texto": "6.º Série C · 15 pts",
+        "pts": 15,
         "ordem": [
           2,
           6
         ]
       },
-      "Alcanenense": {
-        "texto": "7.º Série C · 12 pts",
-        "pts": 12,
+      "CD Gouveia": {
+        "texto": "7.º Série C · 13 pts",
+        "pts": 13,
         "ordem": [
           2,
           7
         ]
       },
-      "União 1919": {
-        "texto": "8.º Série C · 10 pts",
-        "pts": 10,
+      "Caldas SC": {
+        "texto": "8.º Série C · 13 pts",
+        "pts": 13,
         "ordem": [
           2,
           8
         ]
       },
-      "CD Gouveia": {
+      "União 1919": {
         "texto": "9.º Série C · 10 pts",
         "pts": 10,
         "ordem": [
@@ -705,32 +708,32 @@
         ]
       },
       "Atlético CP": {
-        "texto": "1.º Série D · 27 pts",
-        "pts": 27,
+        "texto": "1.º Série D · 30 pts",
+        "pts": 30,
         "ordem": [
           3,
           1
         ]
       },
-      "Olímpico Montijo": {
-        "texto": "2.º Série D · 20 pts",
-        "pts": 20,
+      "Belenenses": {
+        "texto": "2.º Série D · 23 pts",
+        "pts": 23,
         "ordem": [
           3,
           2
         ]
       },
-      "Belenenses": {
-        "texto": "3.º Série D · 20 pts",
-        "pts": 20,
+      "Vitória FC": {
+        "texto": "3.º Série D · 22 pts",
+        "pts": 22,
         "ordem": [
           3,
           3
         ]
       },
-      "Vitória FC": {
-        "texto": "4.º Série D · 19 pts",
-        "pts": 19,
+      "Olímpico Montijo": {
+        "texto": "4.º Série D · 21 pts",
+        "pts": 21,
         "ordem": [
           3,
           4
@@ -745,8 +748,8 @@
         ]
       },
       "Louletano": {
-        "texto": "6.º Série D · 12 pts",
-        "pts": 12,
+        "texto": "6.º Série D · 13 pts",
+        "pts": 13,
         "ordem": [
           3,
           6
@@ -761,8 +764,8 @@
         ]
       },
       "CDR Quarteirense": {
-        "texto": "8.º Série D · 9 pts",
-        "pts": 9,
+        "texto": "8.º Série D · 10 pts",
+        "pts": 10,
         "ordem": [
           3,
           8
@@ -777,24 +780,24 @@
         ]
       },
       "Lusitano GC": {
-        "texto": "10.º Série D · 6 pts",
-        "pts": 6,
+        "texto": "10.º Série D · 7 pts",
+        "pts": 7,
         "ordem": [
           3,
           10
         ]
       },
       "Moura AC": {
-        "texto": "11.º Série D · 4 pts",
-        "pts": 4,
+        "texto": "11.º Série D · 5 pts",
+        "pts": 5,
         "ordem": [
           3,
           11
         ]
       },
       "Portimonense": {
-        "texto": "12.º Série D · 4 pts",
-        "pts": 4,
+        "texto": "12.º Série D · 5 pts",
+        "pts": 5,
         "ordem": [
           3,
           12
@@ -807,10 +810,6 @@
         "nome": "Algés",
         "motivo": "não está a jogar a prova"
       }
-    ],
-    "notas": [
-      "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo) e o Algés não entrou na prova: a manutenção fica com 39 clubes. A FPF ainda não confirmou qual é a série que fica com 7; o site põe a mais a sul, como mandam os formatos do Sub-15 e do Sub-17.",
-      "Olímpico Montijo e Belenenses estão empatados com 20 pontos no 2.º e 3.º lugar da Série D, a linha de corte, e ainda não jogaram entre si. A ordem é a do zerozero; o desempate é pelo confronto direto."
     ],
     "ilhasDiretas": [
       {
