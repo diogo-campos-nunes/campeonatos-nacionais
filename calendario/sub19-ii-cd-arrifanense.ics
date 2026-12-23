@@ -1,0 +1,115 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CD Arrifanense · Sub-19 II Divisão
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j1-adc-constantim-cd-arrifanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ADC Constantim – CD Arrifanense (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 1.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j2-cd-arrifanense-nacional@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:CD Arrifanense – Nacional (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 2.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j3-freamunde-cd-arrifanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Freamunde – CD Arrifanense (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 3.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j4-cd-arrifanense-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:CD Arrifanense – Nogueirense FC (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 4.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j5-gondomar-sc-cd-arrifanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Gondomar SC – CD Arrifanense (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 5.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j7-cd-arrifanense-leixoes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:CD Arrifanense – Leixões (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 7.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j8-cd-arrifanense-adc-constantim@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:CD Arrifanense – ADC Constantim (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 8.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j9-nacional-cd-arrifanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Nacional – CD Arrifanense (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 9.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j10-cd-arrifanense-freamunde@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:CD Arrifanense – Freamunde (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 10.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j11-nogueirense-fc-cd-arrifanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Nogueirense FC – CD Arrifanense (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 11.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j12-cd-arrifanense-gondomar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:CD Arrifanense – Gondomar SC (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 12.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sB-j14-leixoes-cd-arrifanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Leixões – CD Arrifanense (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série B · 14.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

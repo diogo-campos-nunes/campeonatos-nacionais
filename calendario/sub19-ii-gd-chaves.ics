@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GD Chaves · Sub-19 II Divisão
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j1-ad-limianos-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:AD Limianos – GD Chaves (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 1.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j2-gd-chaves-varzim@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:GD Chaves – Varzim (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 2.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j3-santa-maria-fc-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Santa Maria FC – GD Chaves (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 3.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j4-sc-mirandela-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:SC Mirandela – GD Chaves (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 4.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j5-gd-chaves-marinhas@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:GD Chaves – Marinhas (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 5.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j6-fc-lagares-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:FC Lagares – GD Chaves (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 6.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j7-gd-chaves-avs@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:GD Chaves – AVS (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 7.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j8-gd-chaves-ad-limianos@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:GD Chaves – AD Limianos (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 8.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j9-varzim-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Varzim – GD Chaves (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 9.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j10-gd-chaves-santa-maria-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:GD Chaves – Santa Maria FC (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 10.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j11-gd-chaves-sc-mirandela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:GD Chaves – SC Mirandela (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 11.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j12-marinhas-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Marinhas – GD Chaves (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 12.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j13-gd-chaves-fc-lagares@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:GD Chaves – FC Lagares (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 13.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sA-j14-avs-gd-chaves@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:AVS – GD Chaves (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série A · 14.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Académico Viseu B · Sub-19 II Divisão
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j1-academico-viseu-b-marialvas@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Académico Viseu B – Marialvas (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 1.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j2-cd-gouveia-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:CD Gouveia – Académico Viseu B (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 2.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j3-gd-trancoso-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:GD Trancoso – Académico Viseu B (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 3.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j4-academico-viseu-b-academica-oaf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Académico Viseu B – Académica OAF (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 4.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j5-beira-mar-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Beira-Mar – Académico Viseu B (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 5.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j6-academico-viseu-b-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Académico Viseu B – União 1919 (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 6.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j7-ad-sanjoanense-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:AD Sanjoanense – Académico Viseu B (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 7.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j8-marialvas-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:Marialvas – Académico Viseu B (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 8.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j9-academico-viseu-b-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Académico Viseu B – CD Gouveia (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 9.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j10-academico-viseu-b-gd-trancoso@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Académico Viseu B – GD Trancoso (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 10.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j11-academica-oaf-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Académica OAF – Académico Viseu B (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 11.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j12-academico-viseu-b-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Académico Viseu B – Beira-Mar (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 12.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j13-uniao-1919-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:União 1919 – Académico Viseu B (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 13.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j14-academico-viseu-b-ad-sanjoanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Académico Viseu B – AD Sanjoanense (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 14.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:União 1919 · Sub-19 II Divisão
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j1-academica-oaf-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Académica OAF – União 1919 (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 1.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j2-uniao-1919-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:União 1919 – Beira-Mar (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 2.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j3-cd-gouveia-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:CD Gouveia – União 1919 (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 3.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j4-ad-sanjoanense-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:AD Sanjoanense – União 1919 (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 4.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j5-uniao-1919-marialvas@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:União 1919 – Marialvas (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 5.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j6-academico-viseu-b-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Académico Viseu B – União 1919 (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 6.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j7-uniao-1919-gd-trancoso@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:União 1919 – GD Trancoso (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 7.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j8-uniao-1919-academica-oaf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:União 1919 – Académica OAF (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 8.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j9-beira-mar-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Beira-Mar – União 1919 (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 9.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j10-uniao-1919-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:União 1919 – CD Gouveia (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 10.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j11-uniao-1919-ad-sanjoanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:União 1919 – AD Sanjoanense (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 11.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j12-marialvas-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Marialvas – União 1919 (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 12.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j13-uniao-1919-academico-viseu-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:União 1919 – Académico Viseu B (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 13.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-sC-j14-gd-trancoso-uniao-1919@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:GD Trancoso – União 1919 (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Manutenção e Descida · Série C · 14.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

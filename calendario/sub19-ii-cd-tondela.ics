@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CD Tondela · Sub-19 II Divisão
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j1-moreirense-b-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Moreirense B – CD Tondela (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 1.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j2-cd-tondela-est-amadora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:CD Tondela – Est. Amadora (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 2.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j3-atletico-cp-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Atlético CP – CD Tondela (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 3.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j4-cd-tondela-estoril-praia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:CD Tondela – Estoril Praia (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 4.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j5-maritimo-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Marítimo – CD Tondela (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 5.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j6-cd-tondela-belenenses@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:CD Tondela – Belenenses (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 6.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j7-uniao-micaelense-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:União Micaelense – CD Tondela (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 7.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j8-lusitania-de-lourosa-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Lusitânia de Lourosa – CD Tondela (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 8.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j9-cd-tondela-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:CD Tondela – Paços de Ferreira (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 9.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j10-cd-tondela-moreirense-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:CD Tondela – Moreirense B (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 10.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j11-est-amadora-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Est. Amadora – CD Tondela (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 11.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j12-cd-tondela-atletico-cp@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:CD Tondela – Atlético CP (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 12.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j13-estoril-praia-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Estoril Praia – CD Tondela (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 13.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j14-cd-tondela-maritimo@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:CD Tondela – Marítimo (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 14.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j15-belenenses-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Belenenses – CD Tondela (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 15.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j16-cd-tondela-uniao-micaelense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:CD Tondela – União Micaelense (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 16.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j17-cd-tondela-lusitania-de-lourosa@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:CD Tondela – Lusitânia de Lourosa (J17 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 17.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j18-pacos-de-ferreira-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Paços de Ferreira – CD Tondela (J18 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 18.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

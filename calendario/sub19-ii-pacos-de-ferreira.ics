@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Paços de Ferreira · Sub-19 II Divisão
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j1-lusitania-de-lourosa-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Lusitânia de Lourosa – Paços de Ferreira (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 1.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j2-pacos-de-ferreira-moreirense-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Paços de Ferreira – Moreirense B (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 2.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j3-est-amadora-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Est. Amadora – Paços de Ferreira (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 3.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j4-pacos-de-ferreira-atletico-cp@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Paços de Ferreira – Atlético CP (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 4.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j5-estoril-praia-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Estoril Praia – Paços de Ferreira (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 5.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j6-pacos-de-ferreira-maritimo@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Paços de Ferreira – Marítimo (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 6.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j7-belenenses-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Belenenses – Paços de Ferreira (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 7.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j8-pacos-de-ferreira-uniao-micaelense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Paços de Ferreira – União Micaelense (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 8.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j9-cd-tondela-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:CD Tondela – Paços de Ferreira (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 9.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j10-pacos-de-ferreira-lusitania-de-lourosa@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Paços de Ferreira – Lusitânia de Lourosa (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 10.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j11-moreirense-b-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Moreirense B – Paços de Ferreira (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 11.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j12-pacos-de-ferreira-est-amadora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Paços de Ferreira – Est. Amadora (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 12.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j13-atletico-cp-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Atlético CP – Paços de Ferreira (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 13.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j14-pacos-de-ferreira-estoril-praia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Paços de Ferreira – Estoril Praia (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 14.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j15-maritimo-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Marítimo – Paços de Ferreira (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 15.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j16-pacos-de-ferreira-belenenses@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Paços de Ferreira – Belenenses (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 16.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j17-uniao-micaelense-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:União Micaelense – Paços de Ferreira (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 17.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub19-ii-2627-apuramento-j18-pacos-de-ferreira-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:Paços de Ferreira – CD Tondela (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-19 II Divisão · Apuramento de Campeão · 18.ª jornada. Data do sorteio da FPF (23/12/2026)\; a hora e o campo saem mais perto do jogo. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

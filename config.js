@@ -50,7 +50,7 @@ window.CONFIG = {
     // Sub-19: o formato não tem cláusula de equipas B -> geográfico puro.
     { id: "2a-sub19", divisao: "2ª Divisão", escalao: "Sub-19", ficheiro: "data/2a-sub19.json",
       formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12 },
-      fases: { playoff: false, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } }
+      fases: { playoff: false, calendario: true, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } }
   ],
 
   // Tema visual único: Editorial (definido no <link> do index.html: temas/editorial.css).

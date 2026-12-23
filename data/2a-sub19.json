@@ -888,6 +888,2001 @@
         "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3711_imgbank.png"
       }
     ],
-    "sobem": 4
+    "sobem": 4,
+    "calendario": {
+      "prefixo": "sub19-ii",
+      "comHoras": false,
+      "fonte": "Sorteio da FPF de 23/12/2026 (nas matrizes da manutenção, a 12.ª e a 14.ª jornadas vêm com o ano 2026 por engano: são 24/04/2027 e 15/05/2027)",
+      "grupos": [
+        {
+          "id": "apuramento",
+          "nome": "Apuramento",
+          "jornadas": [
+            {
+              "j": 1,
+              "data": "2027-01-09",
+              "jogos": [
+                [
+                  "Estoril Praia",
+                  "Marítimo"
+                ],
+                [
+                  "Atlético CP",
+                  "Belenenses"
+                ],
+                [
+                  "Est. Amadora",
+                  "União Micaelense"
+                ],
+                [
+                  "Moreirense B",
+                  "CD Tondela"
+                ],
+                [
+                  "Lusitânia de Lourosa",
+                  "Paços de Ferreira"
+                ]
+              ]
+            },
+            {
+              "j": 2,
+              "data": "2027-01-16",
+              "jogos": [
+                [
+                  "Marítimo",
+                  "Lusitânia de Lourosa"
+                ],
+                [
+                  "Belenenses",
+                  "Estoril Praia"
+                ],
+                [
+                  "União Micaelense",
+                  "Atlético CP"
+                ],
+                [
+                  "CD Tondela",
+                  "Est. Amadora"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Moreirense B"
+                ]
+              ]
+            },
+            {
+              "j": 3,
+              "data": "2027-01-23",
+              "jogos": [
+                [
+                  "Marítimo",
+                  "Belenenses"
+                ],
+                [
+                  "Estoril Praia",
+                  "União Micaelense"
+                ],
+                [
+                  "Atlético CP",
+                  "CD Tondela"
+                ],
+                [
+                  "Est. Amadora",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "Lusitânia de Lourosa",
+                  "Moreirense B"
+                ]
+              ]
+            },
+            {
+              "j": 4,
+              "data": "2027-01-30",
+              "jogos": [
+                [
+                  "Belenenses",
+                  "Lusitânia de Lourosa"
+                ],
+                [
+                  "União Micaelense",
+                  "Marítimo"
+                ],
+                [
+                  "CD Tondela",
+                  "Estoril Praia"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Atlético CP"
+                ],
+                [
+                  "Moreirense B",
+                  "Est. Amadora"
+                ]
+              ]
+            },
+            {
+              "j": 5,
+              "data": "2027-02-06",
+              "jogos": [
+                [
+                  "Belenenses",
+                  "União Micaelense"
+                ],
+                [
+                  "Marítimo",
+                  "CD Tondela"
+                ],
+                [
+                  "Estoril Praia",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "Atlético CP",
+                  "Moreirense B"
+                ],
+                [
+                  "Lusitânia de Lourosa",
+                  "Est. Amadora"
+                ]
+              ]
+            },
+            {
+              "j": 6,
+              "data": "2027-02-20",
+              "jogos": [
+                [
+                  "União Micaelense",
+                  "Lusitânia de Lourosa"
+                ],
+                [
+                  "CD Tondela",
+                  "Belenenses"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Marítimo"
+                ],
+                [
+                  "Moreirense B",
+                  "Estoril Praia"
+                ],
+                [
+                  "Est. Amadora",
+                  "Atlético CP"
+                ]
+              ]
+            },
+            {
+              "j": 7,
+              "data": "2027-02-27",
+              "jogos": [
+                [
+                  "União Micaelense",
+                  "CD Tondela"
+                ],
+                [
+                  "Belenenses",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "Marítimo",
+                  "Moreirense B"
+                ],
+                [
+                  "Estoril Praia",
+                  "Est. Amadora"
+                ],
+                [
+                  "Lusitânia de Lourosa",
+                  "Atlético CP"
+                ]
+              ]
+            },
+            {
+              "j": 8,
+              "data": "2027-03-06",
+              "jogos": [
+                [
+                  "Lusitânia de Lourosa",
+                  "CD Tondela"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "União Micaelense"
+                ],
+                [
+                  "Moreirense B",
+                  "Belenenses"
+                ],
+                [
+                  "Est. Amadora",
+                  "Marítimo"
+                ],
+                [
+                  "Atlético CP",
+                  "Estoril Praia"
+                ]
+              ]
+            },
+            {
+              "j": 9,
+              "data": "2027-03-13",
+              "jogos": [
+                [
+                  "CD Tondela",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "União Micaelense",
+                  "Moreirense B"
+                ],
+                [
+                  "Belenenses",
+                  "Est. Amadora"
+                ],
+                [
+                  "Marítimo",
+                  "Atlético CP"
+                ],
+                [
+                  "Estoril Praia",
+                  "Lusitânia de Lourosa"
+                ]
+              ]
+            },
+            {
+              "j": 10,
+              "data": "2027-03-20",
+              "jogos": [
+                [
+                  "Marítimo",
+                  "Estoril Praia"
+                ],
+                [
+                  "Belenenses",
+                  "Atlético CP"
+                ],
+                [
+                  "União Micaelense",
+                  "Est. Amadora"
+                ],
+                [
+                  "CD Tondela",
+                  "Moreirense B"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Lusitânia de Lourosa"
+                ]
+              ]
+            },
+            {
+              "j": 11,
+              "data": "2027-04-03",
+              "jogos": [
+                [
+                  "Lusitânia de Lourosa",
+                  "Marítimo"
+                ],
+                [
+                  "Estoril Praia",
+                  "Belenenses"
+                ],
+                [
+                  "Atlético CP",
+                  "União Micaelense"
+                ],
+                [
+                  "Est. Amadora",
+                  "CD Tondela"
+                ],
+                [
+                  "Moreirense B",
+                  "Paços de Ferreira"
+                ]
+              ]
+            },
+            {
+              "j": 12,
+              "data": "2027-04-10",
+              "jogos": [
+                [
+                  "Belenenses",
+                  "Marítimo"
+                ],
+                [
+                  "União Micaelense",
+                  "Estoril Praia"
+                ],
+                [
+                  "CD Tondela",
+                  "Atlético CP"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Est. Amadora"
+                ],
+                [
+                  "Moreirense B",
+                  "Lusitânia de Lourosa"
+                ]
+              ]
+            },
+            {
+              "j": 13,
+              "data": "2027-04-17",
+              "jogos": [
+                [
+                  "Lusitânia de Lourosa",
+                  "Belenenses"
+                ],
+                [
+                  "Marítimo",
+                  "União Micaelense"
+                ],
+                [
+                  "Estoril Praia",
+                  "CD Tondela"
+                ],
+                [
+                  "Atlético CP",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "Est. Amadora",
+                  "Moreirense B"
+                ]
+              ]
+            },
+            {
+              "j": 14,
+              "data": "2027-04-24",
+              "jogos": [
+                [
+                  "União Micaelense",
+                  "Belenenses"
+                ],
+                [
+                  "CD Tondela",
+                  "Marítimo"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Estoril Praia"
+                ],
+                [
+                  "Moreirense B",
+                  "Atlético CP"
+                ],
+                [
+                  "Est. Amadora",
+                  "Lusitânia de Lourosa"
+                ]
+              ]
+            },
+            {
+              "j": 15,
+              "data": "2027-05-01",
+              "jogos": [
+                [
+                  "Lusitânia de Lourosa",
+                  "União Micaelense"
+                ],
+                [
+                  "Belenenses",
+                  "CD Tondela"
+                ],
+                [
+                  "Marítimo",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "Estoril Praia",
+                  "Moreirense B"
+                ],
+                [
+                  "Atlético CP",
+                  "Est. Amadora"
+                ]
+              ]
+            },
+            {
+              "j": 16,
+              "data": "2027-05-15",
+              "jogos": [
+                [
+                  "CD Tondela",
+                  "União Micaelense"
+                ],
+                [
+                  "Paços de Ferreira",
+                  "Belenenses"
+                ],
+                [
+                  "Moreirense B",
+                  "Marítimo"
+                ],
+                [
+                  "Est. Amadora",
+                  "Estoril Praia"
+                ],
+                [
+                  "Atlético CP",
+                  "Lusitânia de Lourosa"
+                ]
+              ]
+            },
+            {
+              "j": 17,
+              "data": "2027-05-22",
+              "jogos": [
+                [
+                  "CD Tondela",
+                  "Lusitânia de Lourosa"
+                ],
+                [
+                  "União Micaelense",
+                  "Paços de Ferreira"
+                ],
+                [
+                  "Belenenses",
+                  "Moreirense B"
+                ],
+                [
+                  "Marítimo",
+                  "Est. Amadora"
+                ],
+                [
+                  "Estoril Praia",
+                  "Atlético CP"
+                ]
+              ]
+            },
+            {
+              "j": 18,
+              "data": "2027-05-29",
+              "jogos": [
+                [
+                  "Paços de Ferreira",
+                  "CD Tondela"
+                ],
+                [
+                  "Moreirense B",
+                  "União Micaelense"
+                ],
+                [
+                  "Est. Amadora",
+                  "Belenenses"
+                ],
+                [
+                  "Atlético CP",
+                  "Marítimo"
+                ],
+                [
+                  "Lusitânia de Lourosa",
+                  "Estoril Praia"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sA",
+          "nome": "Série A",
+          "jornadas": [
+            {
+              "j": 1,
+              "data": "2027-01-09",
+              "jogos": [
+                [
+                  "FC Lagares",
+                  "Marinhas"
+                ],
+                [
+                  "AVS",
+                  "SC Mirandela"
+                ],
+                [
+                  "AD Limianos",
+                  "GD Chaves"
+                ],
+                [
+                  "Varzim",
+                  "Santa Maria FC"
+                ]
+              ]
+            },
+            {
+              "j": 2,
+              "data": "2027-01-16",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "AVS"
+                ],
+                [
+                  "Santa Maria FC",
+                  "FC Lagares"
+                ],
+                [
+                  "SC Mirandela",
+                  "AD Limianos"
+                ],
+                [
+                  "GD Chaves",
+                  "Varzim"
+                ]
+              ]
+            },
+            {
+              "j": 3,
+              "data": "2027-01-23",
+              "jogos": [
+                [
+                  "AD Limianos",
+                  "Marinhas"
+                ],
+                [
+                  "AVS",
+                  "FC Lagares"
+                ],
+                [
+                  "Varzim",
+                  "SC Mirandela"
+                ],
+                [
+                  "Santa Maria FC",
+                  "GD Chaves"
+                ]
+              ]
+            },
+            {
+              "j": 4,
+              "data": "2027-01-30",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "Varzim"
+                ],
+                [
+                  "FC Lagares",
+                  "AD Limianos"
+                ],
+                [
+                  "AVS",
+                  "Santa Maria FC"
+                ],
+                [
+                  "SC Mirandela",
+                  "GD Chaves"
+                ]
+              ]
+            },
+            {
+              "j": 5,
+              "data": "2027-02-13",
+              "jogos": [
+                [
+                  "GD Chaves",
+                  "Marinhas"
+                ],
+                [
+                  "Varzim",
+                  "FC Lagares"
+                ],
+                [
+                  "AD Limianos",
+                  "AVS"
+                ],
+                [
+                  "Santa Maria FC",
+                  "SC Mirandela"
+                ]
+              ]
+            },
+            {
+              "j": 6,
+              "data": "2027-02-20",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "SC Mirandela"
+                ],
+                [
+                  "FC Lagares",
+                  "GD Chaves"
+                ],
+                [
+                  "AVS",
+                  "Varzim"
+                ],
+                [
+                  "AD Limianos",
+                  "Santa Maria FC"
+                ]
+              ]
+            },
+            {
+              "j": 7,
+              "data": "2027-03-06",
+              "jogos": [
+                [
+                  "Santa Maria FC",
+                  "Marinhas"
+                ],
+                [
+                  "SC Mirandela",
+                  "FC Lagares"
+                ],
+                [
+                  "GD Chaves",
+                  "AVS"
+                ],
+                [
+                  "Varzim",
+                  "AD Limianos"
+                ]
+              ]
+            },
+            {
+              "j": 8,
+              "data": "2027-03-13",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "FC Lagares"
+                ],
+                [
+                  "SC Mirandela",
+                  "AVS"
+                ],
+                [
+                  "GD Chaves",
+                  "AD Limianos"
+                ],
+                [
+                  "Santa Maria FC",
+                  "Varzim"
+                ]
+              ]
+            },
+            {
+              "j": 9,
+              "data": "2027-03-20",
+              "jogos": [
+                [
+                  "AVS",
+                  "Marinhas"
+                ],
+                [
+                  "FC Lagares",
+                  "Santa Maria FC"
+                ],
+                [
+                  "AD Limianos",
+                  "SC Mirandela"
+                ],
+                [
+                  "Varzim",
+                  "GD Chaves"
+                ]
+              ]
+            },
+            {
+              "j": 10,
+              "data": "2027-04-03",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "AD Limianos"
+                ],
+                [
+                  "FC Lagares",
+                  "AVS"
+                ],
+                [
+                  "SC Mirandela",
+                  "Varzim"
+                ],
+                [
+                  "GD Chaves",
+                  "Santa Maria FC"
+                ]
+              ]
+            },
+            {
+              "j": 11,
+              "data": "2027-04-10",
+              "jogos": [
+                [
+                  "Varzim",
+                  "Marinhas"
+                ],
+                [
+                  "AD Limianos",
+                  "FC Lagares"
+                ],
+                [
+                  "Santa Maria FC",
+                  "AVS"
+                ],
+                [
+                  "GD Chaves",
+                  "SC Mirandela"
+                ]
+              ]
+            },
+            {
+              "j": 12,
+              "data": "2027-04-24",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "GD Chaves"
+                ],
+                [
+                  "FC Lagares",
+                  "Varzim"
+                ],
+                [
+                  "AVS",
+                  "AD Limianos"
+                ],
+                [
+                  "SC Mirandela",
+                  "Santa Maria FC"
+                ]
+              ]
+            },
+            {
+              "j": 13,
+              "data": "2027-05-08",
+              "jogos": [
+                [
+                  "SC Mirandela",
+                  "Marinhas"
+                ],
+                [
+                  "GD Chaves",
+                  "FC Lagares"
+                ],
+                [
+                  "Varzim",
+                  "AVS"
+                ],
+                [
+                  "Santa Maria FC",
+                  "AD Limianos"
+                ]
+              ]
+            },
+            {
+              "j": 14,
+              "data": "2027-05-15",
+              "jogos": [
+                [
+                  "Marinhas",
+                  "Santa Maria FC"
+                ],
+                [
+                  "FC Lagares",
+                  "SC Mirandela"
+                ],
+                [
+                  "AVS",
+                  "GD Chaves"
+                ],
+                [
+                  "AD Limianos",
+                  "Varzim"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sB",
+          "nome": "Série B",
+          "jornadas": [
+            {
+              "j": 1,
+              "data": "2027-01-09",
+              "jogos": [
+                [
+                  "Freamunde",
+                  "Nogueirense FC"
+                ],
+                [
+                  "Nacional",
+                  "Gondomar SC"
+                ],
+                [
+                  "ADC Constantim",
+                  "CD Arrifanense"
+                ]
+              ]
+            },
+            {
+              "j": 2,
+              "data": "2027-01-16",
+              "jogos": [
+                [
+                  "Gondomar SC",
+                  "Freamunde"
+                ],
+                [
+                  "CD Arrifanense",
+                  "Nacional"
+                ],
+                [
+                  "Leixões",
+                  "ADC Constantim"
+                ]
+              ]
+            },
+            {
+              "j": 3,
+              "data": "2027-01-23",
+              "jogos": [
+                [
+                  "Nogueirense FC",
+                  "Gondomar SC"
+                ],
+                [
+                  "Freamunde",
+                  "CD Arrifanense"
+                ],
+                [
+                  "Nacional",
+                  "Leixões"
+                ]
+              ]
+            },
+            {
+              "j": 4,
+              "data": "2027-01-30",
+              "jogos": [
+                [
+                  "CD Arrifanense",
+                  "Nogueirense FC"
+                ],
+                [
+                  "Leixões",
+                  "Freamunde"
+                ],
+                [
+                  "ADC Constantim",
+                  "Nacional"
+                ]
+              ]
+            },
+            {
+              "j": 5,
+              "data": "2027-02-13",
+              "jogos": [
+                [
+                  "Gondomar SC",
+                  "CD Arrifanense"
+                ],
+                [
+                  "Nogueirense FC",
+                  "Leixões"
+                ],
+                [
+                  "Freamunde",
+                  "ADC Constantim"
+                ]
+              ]
+            },
+            {
+              "j": 6,
+              "data": "2027-02-20",
+              "jogos": [
+                [
+                  "Leixões",
+                  "Gondomar SC"
+                ],
+                [
+                  "ADC Constantim",
+                  "Nogueirense FC"
+                ],
+                [
+                  "Nacional",
+                  "Freamunde"
+                ]
+              ]
+            },
+            {
+              "j": 7,
+              "data": "2027-03-06",
+              "jogos": [
+                [
+                  "CD Arrifanense",
+                  "Leixões"
+                ],
+                [
+                  "Gondomar SC",
+                  "ADC Constantim"
+                ],
+                [
+                  "Nogueirense FC",
+                  "Nacional"
+                ]
+              ]
+            },
+            {
+              "j": 8,
+              "data": "2027-03-13",
+              "jogos": [
+                [
+                  "Nogueirense FC",
+                  "Freamunde"
+                ],
+                [
+                  "Gondomar SC",
+                  "Nacional"
+                ],
+                [
+                  "CD Arrifanense",
+                  "ADC Constantim"
+                ]
+              ]
+            },
+            {
+              "j": 9,
+              "data": "2027-03-20",
+              "jogos": [
+                [
+                  "Freamunde",
+                  "Gondomar SC"
+                ],
+                [
+                  "Nacional",
+                  "CD Arrifanense"
+                ],
+                [
+                  "ADC Constantim",
+                  "Leixões"
+                ]
+              ]
+            },
+            {
+              "j": 10,
+              "data": "2027-04-03",
+              "jogos": [
+                [
+                  "Gondomar SC",
+                  "Nogueirense FC"
+                ],
+                [
+                  "CD Arrifanense",
+                  "Freamunde"
+                ],
+                [
+                  "Leixões",
+                  "Nacional"
+                ]
+              ]
+            },
+            {
+              "j": 11,
+              "data": "2027-04-10",
+              "jogos": [
+                [
+                  "Nogueirense FC",
+                  "CD Arrifanense"
+                ],
+                [
+                  "Freamunde",
+                  "Leixões"
+                ],
+                [
+                  "Nacional",
+                  "ADC Constantim"
+                ]
+              ]
+            },
+            {
+              "j": 12,
+              "data": "2027-04-24",
+              "jogos": [
+                [
+                  "CD Arrifanense",
+                  "Gondomar SC"
+                ],
+                [
+                  "Leixões",
+                  "Nogueirense FC"
+                ],
+                [
+                  "ADC Constantim",
+                  "Freamunde"
+                ]
+              ]
+            },
+            {
+              "j": 13,
+              "data": "2027-05-08",
+              "jogos": [
+                [
+                  "Gondomar SC",
+                  "Leixões"
+                ],
+                [
+                  "Nogueirense FC",
+                  "ADC Constantim"
+                ],
+                [
+                  "Freamunde",
+                  "Nacional"
+                ]
+              ]
+            },
+            {
+              "j": 14,
+              "data": "2027-05-15",
+              "jogos": [
+                [
+                  "Leixões",
+                  "CD Arrifanense"
+                ],
+                [
+                  "ADC Constantim",
+                  "Gondomar SC"
+                ],
+                [
+                  "Nacional",
+                  "Nogueirense FC"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sC",
+          "nome": "Série C",
+          "jornadas": [
+            {
+              "j": 1,
+              "data": "2027-01-09",
+              "jogos": [
+                [
+                  "Académico Viseu B",
+                  "Marialvas"
+                ],
+                [
+                  "GD Trancoso",
+                  "AD Sanjoanense"
+                ],
+                [
+                  "Académica OAF",
+                  "União 1919"
+                ],
+                [
+                  "Beira-Mar",
+                  "CD Gouveia"
+                ]
+              ]
+            },
+            {
+              "j": 2,
+              "data": "2027-01-16",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "GD Trancoso"
+                ],
+                [
+                  "CD Gouveia",
+                  "Académico Viseu B"
+                ],
+                [
+                  "AD Sanjoanense",
+                  "Académica OAF"
+                ],
+                [
+                  "União 1919",
+                  "Beira-Mar"
+                ]
+              ]
+            },
+            {
+              "j": 3,
+              "data": "2027-01-23",
+              "jogos": [
+                [
+                  "Académica OAF",
+                  "Marialvas"
+                ],
+                [
+                  "GD Trancoso",
+                  "Académico Viseu B"
+                ],
+                [
+                  "Beira-Mar",
+                  "AD Sanjoanense"
+                ],
+                [
+                  "CD Gouveia",
+                  "União 1919"
+                ]
+              ]
+            },
+            {
+              "j": 4,
+              "data": "2027-01-30",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "Beira-Mar"
+                ],
+                [
+                  "Académico Viseu B",
+                  "Académica OAF"
+                ],
+                [
+                  "GD Trancoso",
+                  "CD Gouveia"
+                ],
+                [
+                  "AD Sanjoanense",
+                  "União 1919"
+                ]
+              ]
+            },
+            {
+              "j": 5,
+              "data": "2027-02-13",
+              "jogos": [
+                [
+                  "União 1919",
+                  "Marialvas"
+                ],
+                [
+                  "Beira-Mar",
+                  "Académico Viseu B"
+                ],
+                [
+                  "Académica OAF",
+                  "GD Trancoso"
+                ],
+                [
+                  "CD Gouveia",
+                  "AD Sanjoanense"
+                ]
+              ]
+            },
+            {
+              "j": 6,
+              "data": "2027-02-20",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "AD Sanjoanense"
+                ],
+                [
+                  "Académico Viseu B",
+                  "União 1919"
+                ],
+                [
+                  "GD Trancoso",
+                  "Beira-Mar"
+                ],
+                [
+                  "Académica OAF",
+                  "CD Gouveia"
+                ]
+              ]
+            },
+            {
+              "j": 7,
+              "data": "2027-03-06",
+              "jogos": [
+                [
+                  "CD Gouveia",
+                  "Marialvas"
+                ],
+                [
+                  "AD Sanjoanense",
+                  "Académico Viseu B"
+                ],
+                [
+                  "União 1919",
+                  "GD Trancoso"
+                ],
+                [
+                  "Beira-Mar",
+                  "Académica OAF"
+                ]
+              ]
+            },
+            {
+              "j": 8,
+              "data": "2027-03-13",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "Académico Viseu B"
+                ],
+                [
+                  "AD Sanjoanense",
+                  "GD Trancoso"
+                ],
+                [
+                  "União 1919",
+                  "Académica OAF"
+                ],
+                [
+                  "CD Gouveia",
+                  "Beira-Mar"
+                ]
+              ]
+            },
+            {
+              "j": 9,
+              "data": "2027-03-20",
+              "jogos": [
+                [
+                  "GD Trancoso",
+                  "Marialvas"
+                ],
+                [
+                  "Académico Viseu B",
+                  "CD Gouveia"
+                ],
+                [
+                  "Académica OAF",
+                  "AD Sanjoanense"
+                ],
+                [
+                  "Beira-Mar",
+                  "União 1919"
+                ]
+              ]
+            },
+            {
+              "j": 10,
+              "data": "2027-04-03",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "Académica OAF"
+                ],
+                [
+                  "Académico Viseu B",
+                  "GD Trancoso"
+                ],
+                [
+                  "AD Sanjoanense",
+                  "Beira-Mar"
+                ],
+                [
+                  "União 1919",
+                  "CD Gouveia"
+                ]
+              ]
+            },
+            {
+              "j": 11,
+              "data": "2027-04-10",
+              "jogos": [
+                [
+                  "Beira-Mar",
+                  "Marialvas"
+                ],
+                [
+                  "Académica OAF",
+                  "Académico Viseu B"
+                ],
+                [
+                  "CD Gouveia",
+                  "GD Trancoso"
+                ],
+                [
+                  "União 1919",
+                  "AD Sanjoanense"
+                ]
+              ]
+            },
+            {
+              "j": 12,
+              "data": "2027-04-24",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "União 1919"
+                ],
+                [
+                  "Académico Viseu B",
+                  "Beira-Mar"
+                ],
+                [
+                  "GD Trancoso",
+                  "Académica OAF"
+                ],
+                [
+                  "AD Sanjoanense",
+                  "CD Gouveia"
+                ]
+              ]
+            },
+            {
+              "j": 13,
+              "data": "2027-05-08",
+              "jogos": [
+                [
+                  "AD Sanjoanense",
+                  "Marialvas"
+                ],
+                [
+                  "União 1919",
+                  "Académico Viseu B"
+                ],
+                [
+                  "Beira-Mar",
+                  "GD Trancoso"
+                ],
+                [
+                  "CD Gouveia",
+                  "Académica OAF"
+                ]
+              ]
+            },
+            {
+              "j": 14,
+              "data": "2027-05-15",
+              "jogos": [
+                [
+                  "Marialvas",
+                  "CD Gouveia"
+                ],
+                [
+                  "Académico Viseu B",
+                  "AD Sanjoanense"
+                ],
+                [
+                  "GD Trancoso",
+                  "União 1919"
+                ],
+                [
+                  "Académica OAF",
+                  "Beira-Mar"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sD",
+          "nome": "Série D",
+          "jornadas": [
+            {
+              "j": 1,
+              "data": "2027-01-09",
+              "jogos": [
+                [
+                  "O Elvas",
+                  "Alcanenense"
+                ],
+                [
+                  "Caldas SC",
+                  "Amora FC"
+                ],
+                [
+                  "Olímpico Montijo",
+                  "Sertanense"
+                ],
+                [
+                  "SC Lusitânia",
+                  "Ac. Santarém"
+                ]
+              ]
+            },
+            {
+              "j": 2,
+              "data": "2027-01-16",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "Caldas SC"
+                ],
+                [
+                  "Ac. Santarém",
+                  "O Elvas"
+                ],
+                [
+                  "Amora FC",
+                  "Olímpico Montijo"
+                ],
+                [
+                  "Sertanense",
+                  "SC Lusitânia"
+                ]
+              ]
+            },
+            {
+              "j": 3,
+              "data": "2027-01-23",
+              "jogos": [
+                [
+                  "Olímpico Montijo",
+                  "Alcanenense"
+                ],
+                [
+                  "Caldas SC",
+                  "O Elvas"
+                ],
+                [
+                  "SC Lusitânia",
+                  "Amora FC"
+                ],
+                [
+                  "Ac. Santarém",
+                  "Sertanense"
+                ]
+              ]
+            },
+            {
+              "j": 4,
+              "data": "2027-01-30",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "SC Lusitânia"
+                ],
+                [
+                  "O Elvas",
+                  "Olímpico Montijo"
+                ],
+                [
+                  "Caldas SC",
+                  "Ac. Santarém"
+                ],
+                [
+                  "Amora FC",
+                  "Sertanense"
+                ]
+              ]
+            },
+            {
+              "j": 5,
+              "data": "2027-02-13",
+              "jogos": [
+                [
+                  "Sertanense",
+                  "Alcanenense"
+                ],
+                [
+                  "SC Lusitânia",
+                  "O Elvas"
+                ],
+                [
+                  "Olímpico Montijo",
+                  "Caldas SC"
+                ],
+                [
+                  "Ac. Santarém",
+                  "Amora FC"
+                ]
+              ]
+            },
+            {
+              "j": 6,
+              "data": "2027-02-20",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "Amora FC"
+                ],
+                [
+                  "O Elvas",
+                  "Sertanense"
+                ],
+                [
+                  "Caldas SC",
+                  "SC Lusitânia"
+                ],
+                [
+                  "Olímpico Montijo",
+                  "Ac. Santarém"
+                ]
+              ]
+            },
+            {
+              "j": 7,
+              "data": "2027-03-06",
+              "jogos": [
+                [
+                  "Ac. Santarém",
+                  "Alcanenense"
+                ],
+                [
+                  "Amora FC",
+                  "O Elvas"
+                ],
+                [
+                  "Sertanense",
+                  "Caldas SC"
+                ],
+                [
+                  "SC Lusitânia",
+                  "Olímpico Montijo"
+                ]
+              ]
+            },
+            {
+              "j": 8,
+              "data": "2027-03-13",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "O Elvas"
+                ],
+                [
+                  "Amora FC",
+                  "Caldas SC"
+                ],
+                [
+                  "Sertanense",
+                  "Olímpico Montijo"
+                ],
+                [
+                  "Ac. Santarém",
+                  "SC Lusitânia"
+                ]
+              ]
+            },
+            {
+              "j": 9,
+              "data": "2027-03-20",
+              "jogos": [
+                [
+                  "Caldas SC",
+                  "Alcanenense"
+                ],
+                [
+                  "O Elvas",
+                  "Ac. Santarém"
+                ],
+                [
+                  "Olímpico Montijo",
+                  "Amora FC"
+                ],
+                [
+                  "SC Lusitânia",
+                  "Sertanense"
+                ]
+              ]
+            },
+            {
+              "j": 10,
+              "data": "2027-04-03",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "Olímpico Montijo"
+                ],
+                [
+                  "O Elvas",
+                  "Caldas SC"
+                ],
+                [
+                  "Amora FC",
+                  "SC Lusitânia"
+                ],
+                [
+                  "Sertanense",
+                  "Ac. Santarém"
+                ]
+              ]
+            },
+            {
+              "j": 11,
+              "data": "2027-04-10",
+              "jogos": [
+                [
+                  "SC Lusitânia",
+                  "Alcanenense"
+                ],
+                [
+                  "Olímpico Montijo",
+                  "O Elvas"
+                ],
+                [
+                  "Ac. Santarém",
+                  "Caldas SC"
+                ],
+                [
+                  "Sertanense",
+                  "Amora FC"
+                ]
+              ]
+            },
+            {
+              "j": 12,
+              "data": "2027-04-24",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "Sertanense"
+                ],
+                [
+                  "O Elvas",
+                  "SC Lusitânia"
+                ],
+                [
+                  "Caldas SC",
+                  "Olímpico Montijo"
+                ],
+                [
+                  "Amora FC",
+                  "Ac. Santarém"
+                ]
+              ]
+            },
+            {
+              "j": 13,
+              "data": "2027-05-08",
+              "jogos": [
+                [
+                  "Amora FC",
+                  "Alcanenense"
+                ],
+                [
+                  "Sertanense",
+                  "O Elvas"
+                ],
+                [
+                  "SC Lusitânia",
+                  "Caldas SC"
+                ],
+                [
+                  "Ac. Santarém",
+                  "Olímpico Montijo"
+                ]
+              ]
+            },
+            {
+              "j": 14,
+              "data": "2027-05-15",
+              "jogos": [
+                [
+                  "Alcanenense",
+                  "Ac. Santarém"
+                ],
+                [
+                  "O Elvas",
+                  "Amora FC"
+                ],
+                [
+                  "Caldas SC",
+                  "Sertanense"
+                ],
+                [
+                  "Olímpico Montijo",
+                  "SC Lusitânia"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sE",
+          "nome": "Série E",
+          "jornadas": [
+            {
+              "j": 1,
+              "data": "2027-01-09",
+              "jogos": [
+                [
+                  "Juventude Évora",
+                  "Louletano"
+                ],
+                [
+                  "Vitória FC",
+                  "Lusitano GC"
+                ],
+                [
+                  "Moura AC",
+                  "CDR Quarteirense"
+                ],
+                [
+                  "Comércio e Indústria",
+                  "Portimonense"
+                ]
+              ]
+            },
+            {
+              "j": 2,
+              "data": "2027-01-16",
+              "jogos": [
+                [
+                  "Louletano",
+                  "Vitória FC"
+                ],
+                [
+                  "Portimonense",
+                  "Juventude Évora"
+                ],
+                [
+                  "Lusitano GC",
+                  "Moura AC"
+                ],
+                [
+                  "CDR Quarteirense",
+                  "Comércio e Indústria"
+                ]
+              ]
+            },
+            {
+              "j": 3,
+              "data": "2027-01-23",
+              "jogos": [
+                [
+                  "Moura AC",
+                  "Louletano"
+                ],
+                [
+                  "Vitória FC",
+                  "Juventude Évora"
+                ],
+                [
+                  "Comércio e Indústria",
+                  "Lusitano GC"
+                ],
+                [
+                  "Portimonense",
+                  "CDR Quarteirense"
+                ]
+              ]
+            },
+            {
+              "j": 4,
+              "data": "2027-01-30",
+              "jogos": [
+                [
+                  "Louletano",
+                  "Comércio e Indústria"
+                ],
+                [
+                  "Juventude Évora",
+                  "Moura AC"
+                ],
+                [
+                  "Vitória FC",
+                  "Portimonense"
+                ],
+                [
+                  "Lusitano GC",
+                  "CDR Quarteirense"
+                ]
+              ]
+            },
+            {
+              "j": 5,
+              "data": "2027-02-13",
+              "jogos": [
+                [
+                  "CDR Quarteirense",
+                  "Louletano"
+                ],
+                [
+                  "Comércio e Indústria",
+                  "Juventude Évora"
+                ],
+                [
+                  "Moura AC",
+                  "Vitória FC"
+                ],
+                [
+                  "Portimonense",
+                  "Lusitano GC"
+                ]
+              ]
+            },
+            {
+              "j": 6,
+              "data": "2027-02-20",
+              "jogos": [
+                [
+                  "Louletano",
+                  "Lusitano GC"
+                ],
+                [
+                  "Juventude Évora",
+                  "CDR Quarteirense"
+                ],
+                [
+                  "Vitória FC",
+                  "Comércio e Indústria"
+                ],
+                [
+                  "Moura AC",
+                  "Portimonense"
+                ]
+              ]
+            },
+            {
+              "j": 7,
+              "data": "2027-03-06",
+              "jogos": [
+                [
+                  "Portimonense",
+                  "Louletano"
+                ],
+                [
+                  "Lusitano GC",
+                  "Juventude Évora"
+                ],
+                [
+                  "CDR Quarteirense",
+                  "Vitória FC"
+                ],
+                [
+                  "Comércio e Indústria",
+                  "Moura AC"
+                ]
+              ]
+            },
+            {
+              "j": 8,
+              "data": "2027-03-13",
+              "jogos": [
+                [
+                  "Louletano",
+                  "Juventude Évora"
+                ],
+                [
+                  "Lusitano GC",
+                  "Vitória FC"
+                ],
+                [
+                  "CDR Quarteirense",
+                  "Moura AC"
+                ],
+                [
+                  "Portimonense",
+                  "Comércio e Indústria"
+                ]
+              ]
+            },
+            {
+              "j": 9,
+              "data": "2027-03-20",
+              "jogos": [
+                [
+                  "Vitória FC",
+                  "Louletano"
+                ],
+                [
+                  "Juventude Évora",
+                  "Portimonense"
+                ],
+                [
+                  "Moura AC",
+                  "Lusitano GC"
+                ],
+                [
+                  "Comércio e Indústria",
+                  "CDR Quarteirense"
+                ]
+              ]
+            },
+            {
+              "j": 10,
+              "data": "2027-04-03",
+              "jogos": [
+                [
+                  "Louletano",
+                  "Moura AC"
+                ],
+                [
+                  "Juventude Évora",
+                  "Vitória FC"
+                ],
+                [
+                  "Lusitano GC",
+                  "Comércio e Indústria"
+                ],
+                [
+                  "CDR Quarteirense",
+                  "Portimonense"
+                ]
+              ]
+            },
+            {
+              "j": 11,
+              "data": "2027-04-10",
+              "jogos": [
+                [
+                  "Comércio e Indústria",
+                  "Louletano"
+                ],
+                [
+                  "Moura AC",
+                  "Juventude Évora"
+                ],
+                [
+                  "Portimonense",
+                  "Vitória FC"
+                ],
+                [
+                  "CDR Quarteirense",
+                  "Lusitano GC"
+                ]
+              ]
+            },
+            {
+              "j": 12,
+              "data": "2027-04-24",
+              "jogos": [
+                [
+                  "Louletano",
+                  "CDR Quarteirense"
+                ],
+                [
+                  "Juventude Évora",
+                  "Comércio e Indústria"
+                ],
+                [
+                  "Vitória FC",
+                  "Moura AC"
+                ],
+                [
+                  "Lusitano GC",
+                  "Portimonense"
+                ]
+              ]
+            },
+            {
+              "j": 13,
+              "data": "2027-05-08",
+              "jogos": [
+                [
+                  "Lusitano GC",
+                  "Louletano"
+                ],
+                [
+                  "CDR Quarteirense",
+                  "Juventude Évora"
+                ],
+                [
+                  "Comércio e Indústria",
+                  "Vitória FC"
+                ],
+                [
+                  "Portimonense",
+                  "Moura AC"
+                ]
+              ]
+            },
+            {
+              "j": 14,
+              "data": "2027-05-15",
+              "jogos": [
+                [
+                  "Louletano",
+                  "Portimonense"
+                ],
+                [
+                  "Juventude Évora",
+                  "Lusitano GC"
+                ],
+                [
+                  "Vitória FC",
+                  "CDR Quarteirense"
+                ],
+                [
+                  "Moura AC",
+                  "Comércio e Indústria"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
   }
 }
