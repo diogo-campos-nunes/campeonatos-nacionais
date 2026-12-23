@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:UD Leiria · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j1-scl-marrazes-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Scl Marrazes – UD Leiria (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j2-ud-leiria-caldas-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:UD Leiria – Caldas SC (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j3-vieirense-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Vieirense – UD Leiria (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j4-ud-leiria-marinhense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:UD Leiria – Marinhense (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j5-ac-montemorense-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:AC Montemorense – UD Leiria (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j6-amiense-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Amiense – UD Leiria (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j7-ud-leiria-alcains@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:UD Leiria – Alcains (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j8-ud-leiria-scl-marrazes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:UD Leiria – Scl Marrazes (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j9-caldas-sc-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Caldas SC – UD Leiria (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j10-ud-leiria-vieirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:UD Leiria – Vieirense (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j11-marinhense-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Marinhense – UD Leiria (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 11.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j12-ud-leiria-ac-montemorense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:UD Leiria – AC Montemorense (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 12.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j13-ud-leiria-amiense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:UD Leiria – Amiense (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 13.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s3-j14-alcains-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Alcains – UD Leiria (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 3 · 14.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

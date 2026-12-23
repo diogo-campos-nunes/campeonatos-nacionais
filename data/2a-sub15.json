@@ -477,6 +477,1930 @@
    "resultados": "Salgueiros 3-1 Nacional · Casa Pia 1-1 Santa Clara · Nacional 1-2 Casa Pia · Santa Clara 1-3 Salgueiros · Salgueiros 0-1 Casa Pia · Nacional 6-3 Santa Clara",
    "falta": "",
    "explica": "Passaram o Casa Pia e o Salgueiros. O Nacional e o Santa Clara descem aos regionais."
-  }
+  },
+  "calendario": {
+   "fonte": "Sorteio da FPF de 23/12/2026 (na matriz das séries de 8, a 12.ª e a 14.ª jornadas vêm com o ano 2026 por engano: são 25/04/2027 e 09/05/2027)",
+   "grupos": [
+    {
+     "id": "apuramento",
+     "nome": "Apuramento",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Casa Pia",
+         "Boavista"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Salgueiros"
+        ],
+        [
+         "Benfica B",
+         "Académica Coimbra"
+        ],
+        [
+         "FC Porto B",
+         "Varzim"
+        ],
+        [
+         "Sacavenense",
+         "Sporting B"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "Boavista",
+         "Sacavenense"
+        ],
+        [
+         "Salgueiros",
+         "Casa Pia"
+        ],
+        [
+         "Académica Coimbra",
+         "AF Col. Atlântico"
+        ],
+        [
+         "Varzim",
+         "Benfica B"
+        ],
+        [
+         "Sporting B",
+         "FC Porto B"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Boavista",
+         "Salgueiros"
+        ],
+        [
+         "Casa Pia",
+         "Académica Coimbra"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Varzim"
+        ],
+        [
+         "Benfica B",
+         "Sporting B"
+        ],
+        [
+         "Sacavenense",
+         "FC Porto B"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "Salgueiros",
+         "Sacavenense"
+        ],
+        [
+         "Académica Coimbra",
+         "Boavista"
+        ],
+        [
+         "Varzim",
+         "Casa Pia"
+        ],
+        [
+         "Sporting B",
+         "AF Col. Atlântico"
+        ],
+        [
+         "FC Porto B",
+         "Benfica B"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-07",
+       "jogos": [
+        [
+         "Salgueiros",
+         "Académica Coimbra"
+        ],
+        [
+         "Boavista",
+         "Varzim"
+        ],
+        [
+         "Casa Pia",
+         "Sporting B"
+        ],
+        [
+         "AF Col. Atlântico",
+         "FC Porto B"
+        ],
+        [
+         "Sacavenense",
+         "Benfica B"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-14",
+       "jogos": [
+        [
+         "Académica Coimbra",
+         "Sacavenense"
+        ],
+        [
+         "Varzim",
+         "Salgueiros"
+        ],
+        [
+         "Sporting B",
+         "Boavista"
+        ],
+        [
+         "FC Porto B",
+         "Casa Pia"
+        ],
+        [
+         "Benfica B",
+         "AF Col. Atlântico"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Académica Coimbra",
+         "Varzim"
+        ],
+        [
+         "Salgueiros",
+         "Sporting B"
+        ],
+        [
+         "Boavista",
+         "FC Porto B"
+        ],
+        [
+         "Casa Pia",
+         "Benfica B"
+        ],
+        [
+         "Sacavenense",
+         "AF Col. Atlântico"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Sacavenense",
+         "Varzim"
+        ],
+        [
+         "Sporting B",
+         "Académica Coimbra"
+        ],
+        [
+         "FC Porto B",
+         "Salgueiros"
+        ],
+        [
+         "Benfica B",
+         "Boavista"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Casa Pia"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Varzim",
+         "Sporting B"
+        ],
+        [
+         "Académica Coimbra",
+         "FC Porto B"
+        ],
+        [
+         "Salgueiros",
+         "Benfica B"
+        ],
+        [
+         "Boavista",
+         "AF Col. Atlântico"
+        ],
+        [
+         "Casa Pia",
+         "Sacavenense"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-03-21",
+       "jogos": [
+        [
+         "Boavista",
+         "Casa Pia"
+        ],
+        [
+         "Salgueiros",
+         "AF Col. Atlântico"
+        ],
+        [
+         "Académica Coimbra",
+         "Benfica B"
+        ],
+        [
+         "Varzim",
+         "FC Porto B"
+        ],
+        [
+         "Sporting B",
+         "Sacavenense"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Sacavenense",
+         "Boavista"
+        ],
+        [
+         "Casa Pia",
+         "Salgueiros"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Académica Coimbra"
+        ],
+        [
+         "Benfica B",
+         "Varzim"
+        ],
+        [
+         "FC Porto B",
+         "Sporting B"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Salgueiros",
+         "Boavista"
+        ],
+        [
+         "Académica Coimbra",
+         "Casa Pia"
+        ],
+        [
+         "Varzim",
+         "AF Col. Atlântico"
+        ],
+        [
+         "Sporting B",
+         "Benfica B"
+        ],
+        [
+         "FC Porto B",
+         "Sacavenense"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Sacavenense",
+         "Salgueiros"
+        ],
+        [
+         "Boavista",
+         "Académica Coimbra"
+        ],
+        [
+         "Casa Pia",
+         "Varzim"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Sporting B"
+        ],
+        [
+         "Benfica B",
+         "FC Porto B"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Académica Coimbra",
+         "Salgueiros"
+        ],
+        [
+         "Varzim",
+         "Boavista"
+        ],
+        [
+         "Sporting B",
+         "Casa Pia"
+        ],
+        [
+         "FC Porto B",
+         "AF Col. Atlântico"
+        ],
+        [
+         "Benfica B",
+         "Sacavenense"
+        ]
+       ]
+      },
+      {
+       "j": 15,
+       "data": "2027-05-02",
+       "jogos": [
+        [
+         "Sacavenense",
+         "Académica Coimbra"
+        ],
+        [
+         "Salgueiros",
+         "Varzim"
+        ],
+        [
+         "Boavista",
+         "Sporting B"
+        ],
+        [
+         "Casa Pia",
+         "FC Porto B"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Benfica B"
+        ]
+       ]
+      },
+      {
+       "j": 16,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Varzim",
+         "Académica Coimbra"
+        ],
+        [
+         "Sporting B",
+         "Salgueiros"
+        ],
+        [
+         "FC Porto B",
+         "Boavista"
+        ],
+        [
+         "Benfica B",
+         "Casa Pia"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Sacavenense"
+        ]
+       ]
+      },
+      {
+       "j": 17,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "Varzim",
+         "Sacavenense"
+        ],
+        [
+         "Académica Coimbra",
+         "Sporting B"
+        ],
+        [
+         "Salgueiros",
+         "FC Porto B"
+        ],
+        [
+         "Boavista",
+         "Benfica B"
+        ],
+        [
+         "Casa Pia",
+         "AF Col. Atlântico"
+        ]
+       ]
+      },
+      {
+       "j": 18,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "Sporting B",
+         "Varzim"
+        ],
+        [
+         "FC Porto B",
+         "Académica Coimbra"
+        ],
+        [
+         "Benfica B",
+         "Salgueiros"
+        ],
+        [
+         "AF Col. Atlântico",
+         "Boavista"
+        ],
+        [
+         "Sacavenense",
+         "Casa Pia"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "nome": "Série 1",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "ADC Correlhã",
+         "Moreirense"
+        ],
+        [
+         "AVS",
+         "Chaves"
+        ],
+        [
+         "Mirandela",
+         "FC Vizela"
+        ],
+        [
+         "Vitória B",
+         "SC Braga B"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "Moreirense",
+         "Vitória B"
+        ],
+        [
+         "Chaves",
+         "ADC Correlhã"
+        ],
+        [
+         "FC Vizela",
+         "AVS"
+        ],
+        [
+         "SC Braga B",
+         "Mirandela"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Moreirense",
+         "Chaves"
+        ],
+        [
+         "ADC Correlhã",
+         "FC Vizela"
+        ],
+        [
+         "AVS",
+         "SC Braga B"
+        ],
+        [
+         "Vitória B",
+         "Mirandela"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-07",
+       "jogos": [
+        [
+         "Chaves",
+         "Vitória B"
+        ],
+        [
+         "FC Vizela",
+         "Moreirense"
+        ],
+        [
+         "SC Braga B",
+         "ADC Correlhã"
+        ],
+        [
+         "Mirandela",
+         "AVS"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-14",
+       "jogos": [
+        [
+         "Chaves",
+         "FC Vizela"
+        ],
+        [
+         "Moreirense",
+         "SC Braga B"
+        ],
+        [
+         "ADC Correlhã",
+         "Mirandela"
+        ],
+        [
+         "Vitória B",
+         "AVS"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Vitória B",
+         "FC Vizela"
+        ],
+        [
+         "SC Braga B",
+         "Chaves"
+        ],
+        [
+         "Mirandela",
+         "Moreirense"
+        ],
+        [
+         "AVS",
+         "ADC Correlhã"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "FC Vizela",
+         "SC Braga B"
+        ],
+        [
+         "Chaves",
+         "Mirandela"
+        ],
+        [
+         "Moreirense",
+         "AVS"
+        ],
+        [
+         "ADC Correlhã",
+         "Vitória B"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Moreirense",
+         "ADC Correlhã"
+        ],
+        [
+         "Chaves",
+         "AVS"
+        ],
+        [
+         "FC Vizela",
+         "Mirandela"
+        ],
+        [
+         "SC Braga B",
+         "Vitória B"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-21",
+       "jogos": [
+        [
+         "Vitória B",
+         "Moreirense"
+        ],
+        [
+         "ADC Correlhã",
+         "Chaves"
+        ],
+        [
+         "AVS",
+         "FC Vizela"
+        ],
+        [
+         "Mirandela",
+         "SC Braga B"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Chaves",
+         "Moreirense"
+        ],
+        [
+         "FC Vizela",
+         "ADC Correlhã"
+        ],
+        [
+         "SC Braga B",
+         "AVS"
+        ],
+        [
+         "Mirandela",
+         "Vitória B"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Vitória B",
+         "Chaves"
+        ],
+        [
+         "Moreirense",
+         "FC Vizela"
+        ],
+        [
+         "ADC Correlhã",
+         "SC Braga B"
+        ],
+        [
+         "AVS",
+         "Mirandela"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "FC Vizela",
+         "Chaves"
+        ],
+        [
+         "SC Braga B",
+         "Moreirense"
+        ],
+        [
+         "Mirandela",
+         "ADC Correlhã"
+        ],
+        [
+         "AVS",
+         "Vitória B"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-02",
+       "jogos": [
+        [
+         "FC Vizela",
+         "Vitória B"
+        ],
+        [
+         "Chaves",
+         "SC Braga B"
+        ],
+        [
+         "Moreirense",
+         "Mirandela"
+        ],
+        [
+         "ADC Correlhã",
+         "AVS"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-09",
+       "jogos": [
+        [
+         "SC Braga B",
+         "FC Vizela"
+        ],
+        [
+         "Mirandela",
+         "Chaves"
+        ],
+        [
+         "AVS",
+         "Moreirense"
+        ],
+        [
+         "Vitória B",
+         "ADC Correlhã"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "nome": "Série 2",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Ranhados",
+         "Académico Viseu"
+        ],
+        [
+         "Nogueirense FC",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "AD Sanjoanense",
+         "SC Celoricense"
+        ],
+        [
+         "Leixões",
+         "Beira Mar"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "Académico Viseu",
+         "Leixões"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "Ranhados"
+        ],
+        [
+         "SC Celoricense",
+         "Nogueirense FC"
+        ],
+        [
+         "Beira Mar",
+         "AD Sanjoanense"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Académico Viseu",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "Ranhados",
+         "SC Celoricense"
+        ],
+        [
+         "Nogueirense FC",
+         "Beira Mar"
+        ],
+        [
+         "Leixões",
+         "AD Sanjoanense"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-07",
+       "jogos": [
+        [
+         "Lusitânia de Lourosa",
+         "Leixões"
+        ],
+        [
+         "SC Celoricense",
+         "Académico Viseu"
+        ],
+        [
+         "Beira Mar",
+         "Ranhados"
+        ],
+        [
+         "AD Sanjoanense",
+         "Nogueirense FC"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-14",
+       "jogos": [
+        [
+         "Lusitânia de Lourosa",
+         "SC Celoricense"
+        ],
+        [
+         "Académico Viseu",
+         "Beira Mar"
+        ],
+        [
+         "Ranhados",
+         "AD Sanjoanense"
+        ],
+        [
+         "Leixões",
+         "Nogueirense FC"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Leixões",
+         "SC Celoricense"
+        ],
+        [
+         "Beira Mar",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "AD Sanjoanense",
+         "Académico Viseu"
+        ],
+        [
+         "Nogueirense FC",
+         "Ranhados"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "SC Celoricense",
+         "Beira Mar"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "AD Sanjoanense"
+        ],
+        [
+         "Académico Viseu",
+         "Nogueirense FC"
+        ],
+        [
+         "Ranhados",
+         "Leixões"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Académico Viseu",
+         "Ranhados"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "Nogueirense FC"
+        ],
+        [
+         "SC Celoricense",
+         "AD Sanjoanense"
+        ],
+        [
+         "Beira Mar",
+         "Leixões"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-21",
+       "jogos": [
+        [
+         "Leixões",
+         "Académico Viseu"
+        ],
+        [
+         "Ranhados",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "Nogueirense FC",
+         "SC Celoricense"
+        ],
+        [
+         "AD Sanjoanense",
+         "Beira Mar"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Lusitânia de Lourosa",
+         "Académico Viseu"
+        ],
+        [
+         "SC Celoricense",
+         "Ranhados"
+        ],
+        [
+         "Beira Mar",
+         "Nogueirense FC"
+        ],
+        [
+         "AD Sanjoanense",
+         "Leixões"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Leixões",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "Académico Viseu",
+         "SC Celoricense"
+        ],
+        [
+         "Ranhados",
+         "Beira Mar"
+        ],
+        [
+         "Nogueirense FC",
+         "AD Sanjoanense"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "SC Celoricense",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "Beira Mar",
+         "Académico Viseu"
+        ],
+        [
+         "AD Sanjoanense",
+         "Ranhados"
+        ],
+        [
+         "Nogueirense FC",
+         "Leixões"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-02",
+       "jogos": [
+        [
+         "SC Celoricense",
+         "Leixões"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "Beira Mar"
+        ],
+        [
+         "Académico Viseu",
+         "AD Sanjoanense"
+        ],
+        [
+         "Ranhados",
+         "Nogueirense FC"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-09",
+       "jogos": [
+        [
+         "Beira Mar",
+         "SC Celoricense"
+        ],
+        [
+         "AD Sanjoanense",
+         "Lusitânia de Lourosa"
+        ],
+        [
+         "Nogueirense FC",
+         "Académico Viseu"
+        ],
+        [
+         "Leixões",
+         "Ranhados"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "nome": "Série 3",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Vieirense",
+         "Marinhense"
+        ],
+        [
+         "Caldas SC",
+         "AC Montemorense"
+        ],
+        [
+         "Scl Marrazes",
+         "UD Leiria"
+        ],
+        [
+         "Amiense",
+         "Alcains"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "Marinhense",
+         "Amiense"
+        ],
+        [
+         "AC Montemorense",
+         "Vieirense"
+        ],
+        [
+         "UD Leiria",
+         "Caldas SC"
+        ],
+        [
+         "Alcains",
+         "Scl Marrazes"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Marinhense",
+         "AC Montemorense"
+        ],
+        [
+         "Vieirense",
+         "UD Leiria"
+        ],
+        [
+         "Caldas SC",
+         "Alcains"
+        ],
+        [
+         "Amiense",
+         "Scl Marrazes"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-07",
+       "jogos": [
+        [
+         "AC Montemorense",
+         "Amiense"
+        ],
+        [
+         "UD Leiria",
+         "Marinhense"
+        ],
+        [
+         "Alcains",
+         "Vieirense"
+        ],
+        [
+         "Scl Marrazes",
+         "Caldas SC"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-14",
+       "jogos": [
+        [
+         "AC Montemorense",
+         "UD Leiria"
+        ],
+        [
+         "Marinhense",
+         "Alcains"
+        ],
+        [
+         "Vieirense",
+         "Scl Marrazes"
+        ],
+        [
+         "Amiense",
+         "Caldas SC"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Amiense",
+         "UD Leiria"
+        ],
+        [
+         "Alcains",
+         "AC Montemorense"
+        ],
+        [
+         "Scl Marrazes",
+         "Marinhense"
+        ],
+        [
+         "Caldas SC",
+         "Vieirense"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "UD Leiria",
+         "Alcains"
+        ],
+        [
+         "AC Montemorense",
+         "Scl Marrazes"
+        ],
+        [
+         "Marinhense",
+         "Caldas SC"
+        ],
+        [
+         "Vieirense",
+         "Amiense"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Marinhense",
+         "Vieirense"
+        ],
+        [
+         "AC Montemorense",
+         "Caldas SC"
+        ],
+        [
+         "UD Leiria",
+         "Scl Marrazes"
+        ],
+        [
+         "Alcains",
+         "Amiense"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-21",
+       "jogos": [
+        [
+         "Amiense",
+         "Marinhense"
+        ],
+        [
+         "Vieirense",
+         "AC Montemorense"
+        ],
+        [
+         "Caldas SC",
+         "UD Leiria"
+        ],
+        [
+         "Scl Marrazes",
+         "Alcains"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "AC Montemorense",
+         "Marinhense"
+        ],
+        [
+         "UD Leiria",
+         "Vieirense"
+        ],
+        [
+         "Alcains",
+         "Caldas SC"
+        ],
+        [
+         "Scl Marrazes",
+         "Amiense"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Amiense",
+         "AC Montemorense"
+        ],
+        [
+         "Marinhense",
+         "UD Leiria"
+        ],
+        [
+         "Vieirense",
+         "Alcains"
+        ],
+        [
+         "Caldas SC",
+         "Scl Marrazes"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "UD Leiria",
+         "AC Montemorense"
+        ],
+        [
+         "Alcains",
+         "Marinhense"
+        ],
+        [
+         "Scl Marrazes",
+         "Vieirense"
+        ],
+        [
+         "Caldas SC",
+         "Amiense"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-02",
+       "jogos": [
+        [
+         "UD Leiria",
+         "Amiense"
+        ],
+        [
+         "AC Montemorense",
+         "Alcains"
+        ],
+        [
+         "Marinhense",
+         "Scl Marrazes"
+        ],
+        [
+         "Vieirense",
+         "Caldas SC"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-09",
+       "jogos": [
+        [
+         "Alcains",
+         "UD Leiria"
+        ],
+        [
+         "Scl Marrazes",
+         "AC Montemorense"
+        ],
+        [
+         "Caldas SC",
+         "Marinhense"
+        ],
+        [
+         "Amiense",
+         "Vieirense"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "nome": "Série 4",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Marítimo",
+         "EFBO"
+        ],
+        [
+         "Torreense",
+         "Monfortense"
+        ],
+        [
+         "Real SC",
+         "Barreirense"
+        ],
+        [
+         "O Elvas",
+         "Belenenses B"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "EFBO",
+         "O Elvas"
+        ],
+        [
+         "Monfortense",
+         "Marítimo"
+        ],
+        [
+         "Barreirense",
+         "Torreense"
+        ],
+        [
+         "Belenenses B",
+         "Real SC"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "EFBO",
+         "Monfortense"
+        ],
+        [
+         "Marítimo",
+         "Barreirense"
+        ],
+        [
+         "Torreense",
+         "Belenenses B"
+        ],
+        [
+         "O Elvas",
+         "Real SC"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-07",
+       "jogos": [
+        [
+         "Monfortense",
+         "O Elvas"
+        ],
+        [
+         "Barreirense",
+         "EFBO"
+        ],
+        [
+         "Belenenses B",
+         "Marítimo"
+        ],
+        [
+         "Real SC",
+         "Torreense"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-14",
+       "jogos": [
+        [
+         "Monfortense",
+         "Barreirense"
+        ],
+        [
+         "EFBO",
+         "Belenenses B"
+        ],
+        [
+         "Marítimo",
+         "Real SC"
+        ],
+        [
+         "O Elvas",
+         "Torreense"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "O Elvas",
+         "Barreirense"
+        ],
+        [
+         "Belenenses B",
+         "Monfortense"
+        ],
+        [
+         "Real SC",
+         "EFBO"
+        ],
+        [
+         "Torreense",
+         "Marítimo"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Barreirense",
+         "Belenenses B"
+        ],
+        [
+         "Monfortense",
+         "Real SC"
+        ],
+        [
+         "EFBO",
+         "Torreense"
+        ],
+        [
+         "Marítimo",
+         "O Elvas"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "EFBO",
+         "Marítimo"
+        ],
+        [
+         "Monfortense",
+         "Torreense"
+        ],
+        [
+         "Barreirense",
+         "Real SC"
+        ],
+        [
+         "Belenenses B",
+         "O Elvas"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-21",
+       "jogos": [
+        [
+         "O Elvas",
+         "EFBO"
+        ],
+        [
+         "Marítimo",
+         "Monfortense"
+        ],
+        [
+         "Torreense",
+         "Barreirense"
+        ],
+        [
+         "Real SC",
+         "Belenenses B"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Monfortense",
+         "EFBO"
+        ],
+        [
+         "Barreirense",
+         "Marítimo"
+        ],
+        [
+         "Belenenses B",
+         "Torreense"
+        ],
+        [
+         "Real SC",
+         "O Elvas"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "O Elvas",
+         "Monfortense"
+        ],
+        [
+         "EFBO",
+         "Barreirense"
+        ],
+        [
+         "Marítimo",
+         "Belenenses B"
+        ],
+        [
+         "Torreense",
+         "Real SC"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Barreirense",
+         "Monfortense"
+        ],
+        [
+         "Belenenses B",
+         "EFBO"
+        ],
+        [
+         "Real SC",
+         "Marítimo"
+        ],
+        [
+         "Torreense",
+         "O Elvas"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-02",
+       "jogos": [
+        [
+         "Barreirense",
+         "O Elvas"
+        ],
+        [
+         "Monfortense",
+         "Belenenses B"
+        ],
+        [
+         "EFBO",
+         "Real SC"
+        ],
+        [
+         "Marítimo",
+         "Torreense"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-09",
+       "jogos": [
+        [
+         "Belenenses B",
+         "Barreirense"
+        ],
+        [
+         "Real SC",
+         "Monfortense"
+        ],
+        [
+         "Torreense",
+         "EFBO"
+        ],
+        [
+         "O Elvas",
+         "Marítimo"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "nome": "Série 5",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "Odiáxere",
+         "Grupo União Sport"
+        ],
+        [
+         "Despertar SC",
+         "GD EB D. João I"
+        ],
+        [
+         "Juventude Évora",
+         "Olhanense"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Grupo União Sport",
+         "Juventude Évora"
+        ],
+        [
+         "GD EB D. João I",
+         "Odiáxere"
+        ],
+        [
+         "Olhanense",
+         "Despertar SC"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Grupo União Sport",
+         "GD EB D. João I"
+        ],
+        [
+         "Odiáxere",
+         "Olhanense"
+        ],
+        [
+         "Juventude Évora",
+         "Despertar SC"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Juventude Évora",
+         "GD EB D. João I"
+        ],
+        [
+         "Olhanense",
+         "Grupo União Sport"
+        ],
+        [
+         "Despertar SC",
+         "Odiáxere"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "GD EB D. João I",
+         "Olhanense"
+        ],
+        [
+         "Grupo União Sport",
+         "Despertar SC"
+        ],
+        [
+         "Odiáxere",
+         "Juventude Évora"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Grupo União Sport",
+         "Odiáxere"
+        ],
+        [
+         "GD EB D. João I",
+         "Despertar SC"
+        ],
+        [
+         "Olhanense",
+         "Juventude Évora"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Juventude Évora",
+         "Grupo União Sport"
+        ],
+        [
+         "Odiáxere",
+         "GD EB D. João I"
+        ],
+        [
+         "Despertar SC",
+         "Olhanense"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "GD EB D. João I",
+         "Grupo União Sport"
+        ],
+        [
+         "Olhanense",
+         "Odiáxere"
+        ],
+        [
+         "Despertar SC",
+         "Juventude Évora"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "GD EB D. João I",
+         "Juventude Évora"
+        ],
+        [
+         "Grupo União Sport",
+         "Olhanense"
+        ],
+        [
+         "Odiáxere",
+         "Despertar SC"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-05-02",
+       "jogos": [
+        [
+         "Olhanense",
+         "GD EB D. João I"
+        ],
+        [
+         "Despertar SC",
+         "Grupo União Sport"
+        ],
+        [
+         "Juventude Évora",
+         "Odiáxere"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "notas": [
+   "Confirmado pelo sorteio da FPF (23/12): os 10 clubes do Apuramento e as 5 séries da manutenção são estes. A FPF chama-lhes Série 1 a 5. Os calendários de todos os clubes estão em «Calendário»."
+  ]
  }
 }

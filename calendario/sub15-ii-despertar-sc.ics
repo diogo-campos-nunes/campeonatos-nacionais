@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Despertar SC · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j1-despertar-sc-gd-eb-d-joao-i@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Despertar SC – GD EB D. João I (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j2-olhanense-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Olhanense – Despertar SC (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j3-juventude-evora-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Juventude Évora – Despertar SC (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j4-despertar-sc-odiaxere@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Despertar SC – Odiáxere (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j5-grupo-uniao-sport-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Grupo União Sport – Despertar SC (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j6-gd-eb-d-joao-i-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:GD EB D. João I – Despertar SC (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j7-despertar-sc-olhanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Despertar SC – Olhanense (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j8-despertar-sc-juventude-evora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Despertar SC – Juventude Évora (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j9-odiaxere-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Odiáxere – Despertar SC (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j10-despertar-sc-grupo-uniao-sport@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Despertar SC – Grupo União Sport (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

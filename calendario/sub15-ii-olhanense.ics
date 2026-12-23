@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Olhanense · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j1-juventude-evora-olhanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Juventude Évora – Olhanense (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j2-olhanense-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Olhanense – Despertar SC (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j3-odiaxere-olhanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Odiáxere – Olhanense (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j4-olhanense-grupo-uniao-sport@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Olhanense – Grupo União Sport (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j5-gd-eb-d-joao-i-olhanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:GD EB D. João I – Olhanense (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j6-olhanense-juventude-evora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Olhanense – Juventude Évora (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j7-despertar-sc-olhanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Despertar SC – Olhanense (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j8-olhanense-odiaxere@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Olhanense – Odiáxere (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j9-grupo-uniao-sport-olhanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Grupo União Sport – Olhanense (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s5-j10-olhanense-gd-eb-d-joao-i@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Olhanense – GD EB D. João I (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 5 · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

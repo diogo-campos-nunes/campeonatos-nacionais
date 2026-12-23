@@ -42,7 +42,7 @@ window.CONFIG = {
       // Fases seguintes (formato 26/27): play-off (4 clubes), Apuramento de Campeão (10)
       // e Manutenção e Descida (38-40 clubes -> 5 séries de 8, geográfico puro;
       // a série mais a sul fica com 7 ou 6). Quem foi apurado está em data/2a-sub15.json -> fases.
-      fases: { playoff: true, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } },
+      fases: { playoff: true, calendario: true, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8, nomesSeries: ["1", "2", "3", "4", "5"] } } },
     { id: "2a-sub17", divisao: "2ª Divisão", escalao: "Sub-17", ficheiro: "data/2a-sub17.json",
       formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12, regraB: { min: 1, max: 3 } },
       // Sem play-off: Madeira e Açores entram diretamente no Apuramento (formato 26/27, pontos 9 e 18).

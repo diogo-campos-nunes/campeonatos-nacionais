@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benfica B · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j1-benfica-b-academica-coimbra@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Benfica B – Académica Coimbra (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j2-varzim-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Varzim – Benfica B (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j3-benfica-b-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Benfica B – Sporting B (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j4-fc-porto-b-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:FC Porto B – Benfica B (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j5-sacavenense-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Sacavenense – Benfica B (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j6-benfica-b-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Benfica B – AF Col. Atlântico (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j7-casa-pia-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Casa Pia – Benfica B (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j8-benfica-b-boavista@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Benfica B – Boavista (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j9-salgueiros-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Salgueiros – Benfica B (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j10-academica-coimbra-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Académica Coimbra – Benfica B (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j11-benfica-b-varzim@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Benfica B – Varzim (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 11.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j12-sporting-b-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Sporting B – Benfica B (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 12.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j13-benfica-b-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Benfica B – FC Porto B (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 13.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j14-benfica-b-sacavenense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Benfica B – Sacavenense (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 14.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j15-af-col-atlantico-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:AF Col. Atlântico – Benfica B (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 15.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j16-benfica-b-casa-pia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Benfica B – Casa Pia (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 16.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j17-boavista-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Boavista – Benfica B (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 17.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j18-benfica-b-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Benfica B – Salgueiros (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 18.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

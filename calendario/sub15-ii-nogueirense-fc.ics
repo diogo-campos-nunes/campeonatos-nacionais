@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nogueirense FC · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j1-nogueirense-fc-lusitania-de-lourosa@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Nogueirense FC – Lusitânia de Lourosa (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j2-sc-celoricense-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:SC Celoricense – Nogueirense FC (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j3-nogueirense-fc-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Nogueirense FC – Beira Mar (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j4-ad-sanjoanense-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AD Sanjoanense – Nogueirense FC (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j5-leixoes-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Leixões – Nogueirense FC (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j6-nogueirense-fc-ranhados@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Nogueirense FC – Ranhados (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j7-academico-viseu-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Académico Viseu – Nogueirense FC (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j8-lusitania-de-lourosa-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Lusitânia de Lourosa – Nogueirense FC (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j9-nogueirense-fc-sc-celoricense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Nogueirense FC – SC Celoricense (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j10-beira-mar-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Beira Mar – Nogueirense FC (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j11-nogueirense-fc-ad-sanjoanense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Nogueirense FC – AD Sanjoanense (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 11.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j12-nogueirense-fc-leixoes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Nogueirense FC – Leixões (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 12.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j13-ranhados-nogueirense-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ranhados – Nogueirense FC (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 13.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-s2-j14-nogueirense-fc-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Nogueirense FC – Académico Viseu (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Manutenção e Descida · Série 2 · 14.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

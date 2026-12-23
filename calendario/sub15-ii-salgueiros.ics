@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Salgueiros · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j1-af-col-atlantico-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AF Col. Atlântico – Salgueiros (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j2-salgueiros-casa-pia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Salgueiros – Casa Pia (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j3-boavista-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Boavista – Salgueiros (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j4-salgueiros-sacavenense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Salgueiros – Sacavenense (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j5-salgueiros-academica-coimbra@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Salgueiros – Académica Coimbra (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j6-varzim-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Varzim – Salgueiros (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j7-salgueiros-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Salgueiros – Sporting B (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j8-fc-porto-b-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:FC Porto B – Salgueiros (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j9-salgueiros-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Salgueiros – Benfica B (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j10-salgueiros-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Salgueiros – AF Col. Atlântico (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j11-casa-pia-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Casa Pia – Salgueiros (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 11.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j12-salgueiros-boavista@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Salgueiros – Boavista (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 12.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j13-sacavenense-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Sacavenense – Salgueiros (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 13.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j14-academica-coimbra-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Académica Coimbra – Salgueiros (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 14.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j15-salgueiros-varzim@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Salgueiros – Varzim (J15 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 15.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j16-sporting-b-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Sporting B – Salgueiros (J16 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 16.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j17-salgueiros-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Salgueiros – FC Porto B (J17 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 17.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j18-benfica-b-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:Benfica B – Salgueiros (J18 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 18.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

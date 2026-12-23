@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AF Col. Atlântico · Sub-15 II
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j1-af-col-atlantico-salgueiros@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:AF Col. Atlântico – Salgueiros (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 1.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j2-academica-coimbra-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Académica Coimbra – AF Col. Atlântico (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 2.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j3-af-col-atlantico-varzim@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:AF Col. Atlântico – Varzim (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 3.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j4-sporting-b-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sporting B – AF Col. Atlântico (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 4.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j5-af-col-atlantico-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:AF Col. Atlântico – FC Porto B (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 5.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j6-benfica-b-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Benfica B – AF Col. Atlântico (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 6.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j7-sacavenense-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Sacavenense – AF Col. Atlântico (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 7.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j8-af-col-atlantico-casa-pia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:AF Col. Atlântico – Casa Pia (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 8.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j9-boavista-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Boavista – AF Col. Atlântico (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 9.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j10-salgueiros-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Salgueiros – AF Col. Atlântico (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 10.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j11-af-col-atlantico-academica-coimbra@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:AF Col. Atlântico – Académica Coimbra (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 11.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j12-varzim-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Varzim – AF Col. Atlântico (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 12.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j13-af-col-atlantico-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:AF Col. Atlântico – Sporting B (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 13.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j14-fc-porto-b-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:FC Porto B – AF Col. Atlântico (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 14.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j15-af-col-atlantico-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:AF Col. Atlântico – Benfica B (J15 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 15.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j16-af-col-atlantico-sacavenense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:AF Col. Atlântico – Sacavenense (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 16.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j17-casa-pia-af-col-atlantico@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Casa Pia – AF Col. Atlântico (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 17.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub15ii-2627-apuramento-j18-af-col-atlantico-boavista@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:AF Col. Atlântico – Boavista (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-15 II Divisão · Apuramento de Campeão · 18.ª jornada. Data da jornada pela FPF\; hora e campo a confirmar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
