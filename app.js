@@ -360,10 +360,10 @@
     }
 
     const { out, nomes } = calcularSeries(pool, f);
-    const tamanhos = nomes.map((n) => out[n].length).join(" + ");
     const desist = pool.filter((e) => cl[e.nome] && cl[e.nome].desistiu).map((e) => e.nome);
+    const tamanhos = nomes.map((n) => out[n].filter((e) => !desist.includes(e.nome)).length).join(" + ");
     exp.innerHTML = F.textoManutencao || `Os <strong>${pool.length - desist.length} clubes</strong> que não foram ao apuramento${desist.length ? `, mais a vaga do <strong>${escapar(desist.join(", "))}</strong> (desistiu),` : ""} são ordenados de <strong>Norte para Sul</strong>
-      pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}).${new Set(nomes.map((n) => out[n].length)).size > 1 ? " A série mais pequena é a mais a sul." : ""}
+      pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}).${!desist.length && new Set(nomes.map((n) => out[n].length)).size > 1 ? " A série mais pequena é a mais a sul." : ""}
       ${temPlayoff && !poFinal ? "Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais." : ""}
       Jogam a duas voltas. <strong>Descem 18 clubes:</strong> os 3 últimos de cada série e os 3 piores 5.º classificados.`;
     if (!F.textoManutencao) {

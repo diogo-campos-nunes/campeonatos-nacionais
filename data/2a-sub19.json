@@ -390,7 +390,7 @@
   "fases": {
     "notas": [
       "Classificação final da 1.ª fase (23/12/2026).",
-      "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo; a FPF marca-o como «Desistência»). O site mantém a vaga dele na manutenção, no lugar que lhe calha pela latitude: a série dele fica com 7 clubes a jogar. Não é certo: se a FPF reorganizar as séries sem essa vaga, é a série mais a sul que fica com 7. Confirma-se quando a FPF sortear a manutenção."
+      "Apuramento e séries da manutenção oficiais, do sorteio da FPF de 23/12/2026. O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo), por isso a Série B da manutenção tem 7 clubes."
     ],
     "apurados": [
       {
@@ -872,18 +872,20 @@
     "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 2 primeiros de cada série e os representantes da <strong>Madeira</strong> e dos <strong>Açores</strong>. <strong>Sobem os 4 primeiros</strong> à I Divisão; se um deles for equipa B, sobe o seguinte.",
     "ilhasDiretas": [
       {
-        "nome": "Representante da Madeira",
-        "localizacao": "",
-        "origem": "por definir",
+        "nome": "Marítimo",
+        "localizacao": "Funchal (Madeira)",
+        "origem": "Madeira",
         "ilhas": true,
-        "latitude": null
+        "latitude": null,
+        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/12_imgbank_1682583249.png"
       },
       {
-        "nome": "Representante dos Açores",
-        "localizacao": "",
-        "origem": "por definir",
+        "nome": "União Micaelense",
+        "localizacao": "Ponta Delgada (Açores)",
+        "origem": "Açores",
         "ilhas": true,
-        "latitude": null
+        "latitude": null,
+        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3711_imgbank.png"
       }
     ],
     "sobem": 4
