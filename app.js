@@ -300,7 +300,8 @@
     const cl = F.classificacao || {};
     // selo "✓ Certo" / "Em aberto" nas fases provisórias
     // Manutenção (provisória): sinais discretos, sem mexer na ordem Norte -> Sul
-    const seloManut = (k) => !F.provisorio || !k ? ""
+    const seloManut = (k) => k && k.desistiu ? `<small class="selinho sel-desistiu">vaga vazia</small>`
+      : !F.provisorio || !k ? ""
       : !k.certo ? `<i class="sinal sinal-luta" title="Ainda na luta pelo apuramento" aria-label="ainda na luta pelo apuramento"></i>` +
         `<span class="motivo">${escapar(k.motivoLuta || "Ainda se pode apurar.")}</span>`
       : k.podeMudarSerie ? `<i class="sinal sinal-serie" title="Pode mudar de série" aria-label="pode mudar de série">⇄</i>` +
@@ -360,7 +361,8 @@
 
     const { out, nomes } = calcularSeries(pool, f);
     const tamanhos = nomes.map((n) => out[n].length).join(" + ");
-    exp.innerHTML = F.textoManutencao || `Os <strong>${pool.length} clubes</strong> que não foram ao apuramento são ordenados de <strong>Norte para Sul</strong>
+    const desist = pool.filter((e) => cl[e.nome] && cl[e.nome].desistiu).map((e) => e.nome);
+    exp.innerHTML = F.textoManutencao || `Os <strong>${pool.length - desist.length} clubes</strong> que não foram ao apuramento${desist.length ? `, mais a vaga do <strong>${escapar(desist.join(", "))}</strong> (desistiu),` : ""} são ordenados de <strong>Norte para Sul</strong>
       pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}).${new Set(nomes.map((n) => out[n].length)).size > 1 ? " A série mais pequena é a mais a sul." : ""}
       ${temPlayoff && !poFinal ? "Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais." : ""}
       Jogam a duas voltas. <strong>Descem 18 clubes:</strong> os 3 últimos de cada série e os 3 piores 5.º classificados.`;
@@ -371,7 +373,8 @@
     nomes.forEach((n, idx) => {
       if (!out[n].length) return;
       const titulo = n.length <= 2 ? `SÉRIE ${n}` : n.toUpperCase();
-      secao(`${titulo} · ${out[n].length} clubes`, idx, out[n].map((e) => linhaHTML(e, metaManut(e), seloManut(cl[e.nome]))).join(""));
+      const vagas = out[n].filter((e) => cl[e.nome] && cl[e.nome].desistiu).length;
+      secao(`${titulo} · ${out[n].length - vagas} clubes${vagas ? " + vaga do desistente" : ""}`, idx, out[n].map((e) => linhaHTML(e, metaManut(e), seloManut(cl[e.nome]))).join(""));
     });
   }
 

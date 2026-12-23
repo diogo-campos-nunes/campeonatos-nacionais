@@ -228,3 +228,6 @@ body {
 .cal-linha > * { min-width: 0; }
 .cal-adv { flex: 1 1 auto; }
 .cal-wrap, .cal-meu, .cal-acoes { min-width: 0; max-width: 100%; }
+.linha:has(.sel-desistiu) { opacity: .5; }
+.linha:has(.sel-desistiu) .nome { text-decoration: line-through; }
+.selinho.sel-desistiu { color: #8a8178; }

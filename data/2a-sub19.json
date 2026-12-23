@@ -390,7 +390,7 @@
   "fases": {
     "notas": [
       "Classificação final da 1.ª fase (23/12/2026).",
-      "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo) e o Algés não entrou na prova: a manutenção fica com 39 clubes. A FPF ainda não confirmou qual é a série que fica com 7; o site põe a mais a sul, como mandam os formatos do Sub-15 e do Sub-17."
+      "O Boavista FC desistiu antes de começar (a SAD acabou e não fez nenhum jogo; a FPF marca-o como «Desistência»). O site mantém a vaga dele na manutenção, no lugar que lhe calha pela latitude: a série dele fica com 7 clubes a jogar. Não é certo: se a FPF reorganizar as séries sem essa vaga, é a série mais a sul que fica com 7. Confirma-se quando a FPF sortear a manutenção."
     ],
     "apurados": [
       {
@@ -857,15 +857,19 @@
           12
         ],
         "certo": true
+      },
+      "Boavista FC": {
+        "texto": "desistiu · não joga",
+        "pts": 0,
+        "ordem": [
+          1,
+          12
+        ],
+        "certo": true,
+        "desistiu": true
       }
     },
     "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 2 primeiros de cada série e os representantes da <strong>Madeira</strong> e dos <strong>Açores</strong>. <strong>Sobem os 4 primeiros</strong> à I Divisão; se um deles for equipa B, sobe o seguinte.",
-    "excluidos": [
-      {
-        "nome": "Boavista FC",
-        "motivo": "desistiu antes de começar"
-      }
-    ],
     "ilhasDiretas": [
       {
         "nome": "Representante da Madeira",
