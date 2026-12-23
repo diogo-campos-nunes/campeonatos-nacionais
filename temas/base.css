@@ -202,7 +202,7 @@ body {
 .cal-data { white-space: nowrap; }
 .cal-j { width: 30px; font-weight: 700; font-size: .8rem; color: #6b6259; }
 .cal-data { width: 70px; font-size: .85rem; color: #444; }
-.cal-lado { font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border-radius: 4px; padding: 2px 6px; width: 38px; text-align: center; }
+.cal-lado { box-sizing: border-box; flex: 0 0 auto; min-width: 48px; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border-radius: 5px; padding: 3px 8px; text-align: center; }
 .cal-lado.casa { background: #e7f1ea; color: #1f7a45; }
 .cal-lado.fora { background: #f1ece4; color: #7a6f63; }
 .cal-pausa { font-size: .72rem; color: #9a8f82; text-align: center; padding: 4px; background: repeating-linear-gradient(45deg,#faf8f4,#faf8f4 6px,#f3efe8 6px,#f3efe8 12px); }
@@ -213,3 +213,10 @@ body {
 .cal-grupos { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 10px; border-bottom: 2px solid #e6e0d6; }
 .cal-g { border: 0; background: none; font: inherit; font-size: .9rem; font-weight: 600; color: #7a6f63; padding: 8px 12px; cursor: pointer; border-bottom: 3px solid transparent; margin-bottom: -2px; }
 .cal-g.ativo { color: #b0461b; border-bottom-color: #b0461b; }
+.sub-vista { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-bottom: 4px; }
+.seg { display: inline-flex; background: #ece6dc; border-radius: 999px; padding: 3px; }
+.seg button { border: 0; background: none; font: inherit; font-size: .9rem; font-weight: 600; color: #6b6259; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
+.seg button.ativo { background: #fff; color: #b0461b; box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+.sub-dica { font-size: .8rem; color: #8a8178; }
+.linha.clicavel { cursor: pointer; }
+.linha.clicavel:active { background: #f4efe7; }

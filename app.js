@@ -19,7 +19,6 @@
     { id: "playoff", nome: "Play-off" },
     { id: "manutencao", nome: "Manutenção" },
     { id: "apuramento", nome: "Apuramento" },
-    { id: "calendario", nome: "Calendário" },
   ];
 
   const comp = (id = state.compId) => C.competicoes.find((c) => c.id === id);
@@ -131,7 +130,7 @@
     $("#campoPlayoff").hidden = true;
     $("#faixaProvisorio").innerHTML = "";
 
-    if (c.fases && d.fases && state.fase !== "regular") { renderFase(c, d); return; }
+    if (c.fases && d.fases && state.fase !== "regular") { renderFase(c, d); posFase(d); return; }
 
     const exp = $("#explicacao");
     if (c.formato.tipo === "geografico") {
@@ -193,7 +192,7 @@
     d.equipas.forEach((e) => { porNome[e.nome] = e; });
     const juntar = (x) => Object.assign({}, porNome[x.nome] || {}, x);
 
-    if (state.fase === "calendario" && F.calendario) { renderCalendario(F.calendario, juntar); return; }
+    if (state.verCal && F.calendario && (state.fase === "apuramento" || state.fase === "manutencao")) { renderCalendario(F.calendario, juntar); return; }
     const temPlayoff = !!(c.fases.playoff && F.playoffContinente);
     const todos = temPlayoff ? F.playoffContinente.concat(F.playoffIlhas) : [];
     if (temPlayoff && state.passaUrl) {
@@ -379,11 +378,38 @@
   // ---------------------------------------------------------
   // Calendário (Sub-15 II · Apuramento): todos os jogos ou só os de um clube, com exportação .ics
   // ---------------------------------------------------------
+  // Depois de desenhar Apuramento/Manutenção: botão «Equipas | Calendário» e clubes que abrem o seu calendário
+  function posFase(d) {
+    const F = d.fases;
+    if (!F.calendario || !(state.fase === "apuramento" || state.fase === "manutencao")) return;
+    const vista = $("#vista");
+    const barra = document.createElement("div");
+    barra.className = "sub-vista";
+    barra.innerHTML = `<div class="seg"><button type="button" data-v="0"${state.verCal ? "" : ' class="ativo"'}>Equipas</button>` +
+      `<button type="button" data-v="1"${state.verCal ? ' class="ativo"' : ""}>📅 Calendário</button></div>` +
+      (state.verCal ? "" : `<span class="sub-dica">Toca num clube para ver os jogos dele.</span>`);
+    vista.prepend(barra);
+    barra.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+      state.verCal = b.dataset.v === "1"; state.clube = null;
+      if (!state.verCal) { const q = new URLSearchParams(location.search); q.delete("ver"); q.delete("clube"); q.set("fase", state.fase); history.replaceState(null, "", "?" + q.toString()); }
+      renderVista();
+    }));
+    if (!state.verCal) vista.querySelectorAll(".linha[data-nome]").forEach((l) => {
+      l.classList.add("clicavel");
+      l.addEventListener("click", () => { state.verCal = true; state.clube = l.dataset.nome; renderVista(); window.scrollTo({ top: 0 }); });
+    });
+  }
+
   function renderCalendario(CAL, juntar) {
     const vista = $("#vista"), exp = $("#explicacao");
-    const G = CAL.grupos;
     const clubesDe = (g) => unico(g.jornadas[0].jogos.flat().concat(g.jornadas[1].jogos.flat())).sort((a, b) => a.localeCompare(b, "pt"));
-    if (state.clube) { const g = G.find((x) => clubesDe(x).includes(state.clube)); if (g) state.calGrupo = g.id; else state.clube = null; }
+    if (state.clube) {   // clube de outra fase (ex.: link antigo): muda para a fase certa
+      const g = CAL.grupos.find((x) => clubesDe(x).includes(state.clube));
+      if (!g) state.clube = null;
+      else { const f = g.id === "apuramento" ? "apuramento" : "manutencao"; state.calGrupo = g.id;
+        if (f !== state.fase) { state.fase = f; if (state.redesenhar) state.redesenhar(); } }
+    }
+    const G = CAL.grupos.filter((g) => (g.id === "apuramento") === (state.fase === "apuramento"));
     const grupo = G.find((x) => x.id === state.calGrupo) || G[0];
     state.calGrupo = grupo.id;
     const J = grupo.jornadas, clubes = clubesDe(grupo);
@@ -392,13 +418,13 @@
     const dataTxt = (iso) => { const [a, m, d] = iso.split("-").map(Number); return `${DIAS[new Date(a, m - 1, d).getDay()]} ${String(d).padStart(2, "0")}/${String(m).padStart(2, "0")}`; };
     const mini = (n) => crestHTML(juntar({ nome: n }));
     const curto = (n) => escapar(n.replace(/ B$/, " B"));
-    const url = () => { const q = new URLSearchParams(location.search); q.set("comp", state.compId); q.set("fase", "calendario");
+    const url = () => { const q = new URLSearchParams(location.search); q.set("comp", state.compId); q.set("fase", state.fase); q.set("ver", "calendario");
       state.clube ? q.set("clube", state.clube) : q.delete("clube"); history.replaceState(null, "", "?" + q.toString()); };
     url();
-    const tituloG = grupo.id === "apuramento" ? "Apuramento de Campeão" : "Manutenção · " + grupo.nome;
-    exp.innerHTML = `<strong>${tituloG} · ${J.length} jornadas</strong>, de ${dataTxt(J[0].data)}/2027 a ${dataTxt(J[J.length - 1].data)}/2027.
-      A FPF marca a data de cada jornada; a hora e o campo saem mais perto do jogo. Toca num clube para ver só os jogos dele.`;
-    const abas = `<div class="cal-grupos">` + G.map((g) => `<button type="button" class="cal-g${g.id === grupo.id ? " ativo" : ""}" data-g="${g.id}">${escapar(g.id === "apuramento" ? "Apuramento" : g.nome)}</button>`).join("") + `</div>`;
+    const tituloG = grupo.id === "apuramento" ? "Apuramento de Campeão" : "Manutenção e Descida · " + grupo.nome;
+    exp.innerHTML = `<strong>Calendário da fase final · ${tituloG}</strong>: ${J.length} jornadas, de ${dataTxt(J[0].data)}/2027 a ${dataTxt(J[J.length - 1].data)}/2027.
+      São só os jogos que começam em janeiro (a 1.ª fase já acabou). A FPF marca a data de cada jornada; a hora e o campo saem mais perto do jogo.`;
+    const abas = G.length < 2 ? "" : `<div class="cal-grupos">` + G.map((g) => `<button type="button" class="cal-g${g.id === grupo.id ? " ativo" : ""}" data-g="${g.id}">${escapar(g.id === "apuramento" ? "Apuramento" : g.nome)}</button>`).join("") + `</div>`;
     const chips = abas + `<div class="cal-clubes"><button type="button" class="cal-chip${state.clube ? "" : " ativo"}" data-c="">Todos</button>` +
       clubes.map((n) => `<button type="button" class="cal-chip${state.clube === n ? " ativo" : ""}" data-c="${escapar(n)}">${mini(n)}<span>${escapar(n)}</span></button>`).join("") + `</div>`;
     let corpo;
@@ -411,7 +437,8 @@
       const meus = J.map((j) => { const g = j.jogos.find((x) => x.includes(n)); return g ? { j: j.j, data: j.data, casa: g[0] === n, adv: g[0] === n ? g[1] : g[0] } : null; }).filter(Boolean);
       corpo = `<section class="serie cal-meu"><h2 style="background:${PALETA[0]}">${escapar(n)} · ${meus.filter(Boolean).length} jogos</h2>` +
         meus.map((m, i) => {
-          const pausa = i > 0 && (new Date(m.data) - new Date(meus[i - 1].data)) > 8 * 864e5 ? `<div class="cal-pausa">semana sem jogo</div>` : "";
+          const sem = Math.round((new Date(m.data) - new Date(meus[i - 1 < 0 ? 0 : i - 1].data)) / (7 * 864e5)) - 1;
+          const pausa = i > 0 && sem > 0 ? `<div class="cal-pausa">${sem === 1 ? "1 semana" : sem + " semanas"} sem jogo</div>` : "";
           return pausa + `<div class="cal-linha"><span class="cal-j">J${m.j}</span><span class="cal-data">${dataTxt(m.data)}</span>
             <span class="cal-lado ${m.casa ? "casa" : "fora"}">${m.casa ? "casa" : "fora"}</span>${mini(m.adv)}<span class="cal-adv">${escapar(m.adv)}</span></div>`;
         }).join("") + `</section>
@@ -427,7 +454,7 @@
     const cls = e.equipaB ? "linha eqB" : e.ilhas ? "linha eqIlha" : "linha";
     const nomeMostrar = e.equipaB ? e.nome.replace(/\s+B$/, "") : e.nome;
     const tag = e.equipaB ? `<small class="tag">B</small>` : e.ilhas ? `<small class="tag">•</small>` : "";
-    return `<div class="${cls}">
+    return `<div class="${cls}" data-nome="${escapar(e.nome)}">
       ${crestHTML(e)}
       <span class="nome-wrap"><span class="nome">${escapar(nomeMostrar)}</span>${tag}${extra || ""}</span>
       <span class="meta">${metaTexto != null ? escapar(metaTexto)
@@ -506,6 +533,8 @@
     const q = new URLSearchParams(location.search);
     if (q.get("comp") && C.competicoes.some((c) => c.id === q.get("comp"))) state.compId = q.get("comp");
     if (FASES.some((f) => f.id === q.get("fase"))) state.fase = q.get("fase");
+    if (q.get("fase") === "calendario") { state.fase = "apuramento"; state.verCal = true; }   // links antigos
+    if (q.get("ver") === "calendario") state.verCal = true;
     if (q.get("clube")) state.clube = q.get("clube");
     if (q.has("passa")) {
       const lista = q.get("passa").split(",").map((x) => x.trim()).filter(Boolean);
@@ -521,6 +550,7 @@
     function aplicar() {
       const achada = C.competicoes.find((c) => c.escalao === state.escalao && c.divisao === state.divisao);
       if (achada) state.compId = achada.id;
+      state.clube = null;
       desenharTabs();
       mudar();
     }
@@ -528,15 +558,16 @@
       montarTabs($("#tabsEscalao"), escaloes, state.escalao, (v) => { state.escalao = v; aplicar(); });
       montarTabs($("#tabsDivisao"), divisoes, state.divisao, (v) => { state.divisao = v; aplicar(); });
       const temFases = !!comp().fases;
-      const fasesComp = temFases ? FASES.filter((f) => (f.id !== "playoff" || comp().fases.playoff) && (f.id !== "calendario" || comp().fases.calendario)) : [];
+      const fasesComp = temFases ? FASES.filter((f) => f.id !== "playoff" || comp().fases.playoff) : [];
       $("#campoFase").hidden = !temFases;
       if (!fasesComp.some((f) => f.id === state.fase)) state.fase = "regular";
       const faseAtiva = FASES.find((f) => f.id === state.fase).nome;
       montarTabs($("#tabsFase"), fasesComp.map((f) => f.nome), faseAtiva, (v) => {
-        state.fase = FASES.find((f) => f.nome === v).id; desenharTabs(); renderVista(); atualizarContador();
+        state.fase = FASES.find((f) => f.nome === v).id; state.clube = null; desenharTabs(); renderVista(); atualizarContador();
       });
     }
 
+    state.redesenhar = desenharTabs;
     desenharTabs();
     mudar();
   }
