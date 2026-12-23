@@ -165,9 +165,8 @@
   ],
   "fases": {
     "notas": [
-      "Torreense e Estoril Praia estão empatados com 25 pontos no 5.º e 6.º lugar (Sul), a linha de corte. A ordem é a do zerozero; o desempate é pelo confronto direto."
+      "Classificação final da 1.ª fase (23/12/2026)."
     ],
-    "provisorio": "18/12/2026 · 17.ª jornada de 18",
     "apurados": [
       {
         "nome": "SC Braga",
@@ -176,17 +175,17 @@
       },
       {
         "nome": "FC Porto",
-        "origem": "2.º Norte · 40 pts",
+        "origem": "2.º Norte · 41 pts",
         "certo": true
       },
       {
         "nome": "Vitória SC",
-        "origem": "3.º Norte · 36 pts",
+        "origem": "3.º Norte · 39 pts",
         "certo": true
       },
       {
         "nome": "Rio Ave",
-        "origem": "4.º Norte · 36 pts",
+        "origem": "4.º Norte · 39 pts",
         "certo": true
       },
       {
@@ -201,23 +200,23 @@
       },
       {
         "nome": "Casa Pia AC",
-        "origem": "2.º Sul · 34 pts",
+        "origem": "2.º Sul · 37 pts",
         "certo": true
       },
       {
         "nome": "Sporting",
-        "origem": "3.º Sul · 29 pts",
+        "origem": "3.º Sul · 32 pts",
         "certo": true
       },
       {
         "nome": "Real SC",
-        "origem": "4.º Sul · 26 pts",
-        "certo": false
+        "origem": "4.º Sul · 29 pts",
+        "certo": true
       },
       {
-        "nome": "Torreense",
-        "origem": "5.º Sul · 25 pts",
-        "certo": false
+        "nome": "Estoril Praia",
+        "origem": "5.º Sul · 28 pts",
+        "certo": true
       }
     ],
     "classificacao": {
@@ -231,8 +230,8 @@
         "certo": true
       },
       "FC Porto": {
-        "texto": "2.º Norte · 40 pts",
-        "pts": 40,
+        "texto": "2.º Norte · 41 pts",
+        "pts": 41,
         "ordem": [
           0,
           2
@@ -240,8 +239,8 @@
         "certo": true
       },
       "Vitória SC": {
-        "texto": "3.º Norte · 36 pts",
-        "pts": 36,
+        "texto": "3.º Norte · 39 pts",
+        "pts": 39,
         "ordem": [
           0,
           3
@@ -249,8 +248,8 @@
         "certo": true
       },
       "Rio Ave": {
-        "texto": "4.º Norte · 36 pts",
-        "pts": 36,
+        "texto": "4.º Norte · 39 pts",
+        "pts": 39,
         "ordem": [
           0,
           4
@@ -276,8 +275,8 @@
         "certo": true
       },
       "Paços de Ferreira": {
-        "texto": "7.º Norte · 14 pts",
-        "pts": 14,
+        "texto": "7.º Norte · 15 pts",
+        "pts": 15,
         "ordem": [
           0,
           7
@@ -303,8 +302,8 @@
         "certo": true
       },
       "Leixões": {
-        "texto": "10.º Norte · 8 pts",
-        "pts": 8,
+        "texto": "10.º Norte · 11 pts",
+        "pts": 11,
         "ordem": [
           0,
           10
@@ -321,8 +320,8 @@
         "certo": true
       },
       "Casa Pia AC": {
-        "texto": "2.º Sul · 34 pts",
-        "pts": 34,
+        "texto": "2.º Sul · 37 pts",
+        "pts": 37,
         "ordem": [
           1,
           2
@@ -330,8 +329,8 @@
         "certo": true
       },
       "Sporting": {
-        "texto": "3.º Sul · 29 pts",
-        "pts": 29,
+        "texto": "3.º Sul · 32 pts",
+        "pts": 32,
         "ordem": [
           1,
           3
@@ -339,32 +338,31 @@
         "certo": true
       },
       "Real SC": {
-        "texto": "4.º Sul · 26 pts",
-        "pts": 26,
+        "texto": "4.º Sul · 29 pts",
+        "pts": 29,
         "ordem": [
           1,
           4
         ],
-        "certo": false
+        "certo": true
       },
-      "Torreense": {
-        "texto": "5.º Sul · 25 pts",
-        "pts": 25,
+      "Estoril Praia": {
+        "texto": "5.º Sul · 28 pts",
+        "pts": 28,
         "ordem": [
           1,
           5
         ],
-        "certo": false
+        "certo": true
       },
-      "Estoril Praia": {
+      "Torreense": {
         "texto": "6.º Sul · 25 pts",
         "pts": 25,
         "ordem": [
           1,
           6
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está empatado com o 5.º lugar."
+        "certo": true
       },
       "Vitória FC": {
         "texto": "7.º Sul · 22 pts",
@@ -373,12 +371,11 @@
           1,
           7
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 3 pontos do 5.º lugar."
+        "certo": true
       },
       "FC Alverca": {
-        "texto": "8.º Sul · 16 pts",
-        "pts": 16,
+        "texto": "8.º Sul · 19 pts",
+        "pts": 19,
         "ordem": [
           1,
           8

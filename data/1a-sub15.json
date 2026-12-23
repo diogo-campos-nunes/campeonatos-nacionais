@@ -165,7 +165,7 @@
   ],
   "fases": {
     "notas": [],
-    "provisorio": "18/12/2026 · 16.ª jornada de 18",
+    "provisorio": "23/12/2026 · 16.ª jornada de 18",
     "apurados": [
       {
         "nome": "FC Porto",
@@ -178,13 +178,13 @@
         "certo": true
       },
       {
-        "nome": "CD Tondela",
-        "origem": "3.º Norte · 28 pts",
+        "nome": "Feirense",
+        "origem": "3.º Norte · 29 pts",
         "certo": false
       },
       {
-        "nome": "Feirense",
-        "origem": "4.º Norte · 26 pts",
+        "nome": "CD Tondela",
+        "origem": "4.º Norte · 28 pts",
         "certo": false
       },
       {
@@ -194,12 +194,12 @@
       },
       {
         "nome": "Benfica",
-        "origem": "1.º Sul · 45 pts",
+        "origem": "1.º Sul · 48 pts",
         "certo": true
       },
       {
         "nome": "Sporting",
-        "origem": "2.º Sul · 38 pts",
+        "origem": "2.º Sul · 41 pts",
         "certo": true
       },
       {
@@ -237,18 +237,18 @@
         ],
         "certo": true
       },
-      "CD Tondela": {
-        "texto": "3.º Norte · 28 pts",
-        "pts": 28,
+      "Feirense": {
+        "texto": "3.º Norte · 29 pts",
+        "pts": 29,
         "ordem": [
           0,
           3
         ],
         "certo": false
       },
-      "Feirense": {
-        "texto": "4.º Norte · 26 pts",
-        "pts": 26,
+      "CD Tondela": {
+        "texto": "4.º Norte · 28 pts",
+        "pts": 28,
         "ordem": [
           0,
           4
@@ -311,8 +311,8 @@
         "certo": true
       },
       "Benfica": {
-        "texto": "1.º Sul · 45 pts",
-        "pts": 45,
+        "texto": "1.º Sul · 48 pts",
+        "pts": 48,
         "ordem": [
           1,
           1
@@ -320,8 +320,8 @@
         "certo": true
       },
       "Sporting": {
-        "texto": "2.º Sul · 38 pts",
-        "pts": 38,
+        "texto": "2.º Sul · 41 pts",
+        "pts": 41,
         "ordem": [
           1,
           2
@@ -365,18 +365,18 @@
         "certo": false,
         "motivoLuta": "Ainda se pode apurar: está a 3 pontos do 5.º lugar."
       },
-      "Vitória FC": {
-        "texto": "7.º Sul · 14 pts",
-        "pts": 14,
+      "Farense": {
+        "texto": "7.º Sul · 16 pts",
+        "pts": 16,
         "ordem": [
           1,
           7
         ],
         "certo": true
       },
-      "Farense": {
-        "texto": "8.º Sul · 13 pts",
-        "pts": 13,
+      "Vitória FC": {
+        "texto": "8.º Sul · 14 pts",
+        "pts": 14,
         "ordem": [
           1,
           8

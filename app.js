@@ -215,7 +215,8 @@
     const ilhasPassam = temPlayoff ? F.playoffIlhas.filter(ganha) : (F.ilhasDiretas || []);
 
     // seletor "quem passa no play-off": na barra de cima, só na manutenção e no apuramento
-    if (temPlayoff && state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar), fixos, PE ? candidatos : null); $("#campoPlayoff").hidden = false; }
+    const poFinal = !!(PE && PE.final);   // play-off acabado: sem seletor nem aviso
+    if (temPlayoff && !poFinal && state.fase !== "playoff") { desenharSeletorPlayoff(todos.map(juntar), fixos, PE ? candidatos : null); $("#campoPlayoff").hidden = false; }
 
     const secao = (titulo, idx, linhas) => {
       const sec = document.createElement("section");
@@ -228,7 +229,9 @@
         <strong>Açores</strong>, numa só volta, em fase concentrada no continente. <strong>Passam 2</strong> ao Apuramento de Campeão.
         Os do continente que não passam vão à manutenção; as ilhas que não passam descem aos regionais.`;
       if (PE) {
-        exp.innerHTML += `<br><br><strong>Ponto de situação a ${escapar(PE.data)}:</strong> ${escapar(PE.explica)}
+        exp.innerHTML += poFinal
+          ? `<br><br><strong>Acabou a ${escapar(PE.data)}:</strong> ${escapar(PE.explica)}<br>Resultados: ${escapar(PE.resultados)}.`
+          : `<br><br><strong>Ponto de situação a ${escapar(PE.data)}:</strong> ${escapar(PE.explica)}
           <br>Jogos feitos: ${escapar(PE.resultados)}. Falta: ${escapar(PE.falta)}`;
         const ordem = Object.keys(PE.tabela);
         const selo = (n) => PE.passa.includes(n) ? `<small class="selo selo-passou">✓ Passou</small>`
@@ -236,7 +239,7 @@
         const linhas = ordem.map((n) => { const x = todos.find((t) => t.nome === n);
           const h = linhaHTML(juntar(x), PE.tabela[n], selo(n));
           return PE.passa.includes(n) ? h.replace('class="linha', 'class="linha po-passou') : PE.fora.includes(n) ? h.replace('class="linha', 'class="linha po-fora') : h; }).join("");
-        secao("PLAY-OFF · classificação", 0, linhas);
+        secao(poFinal ? "PLAY-OFF · classificação final" : "PLAY-OFF · classificação", 0, linhas);
         return;
       }
       const linhas = F.playoffContinente.map((x) => linhaHTML(juntar(x), x.origem)).join("") +
@@ -247,7 +250,7 @@
 
     // aviso grande quando as fases são uma projeção ("se acabasse hoje")
     // Sub-15 II: o play-off ainda não se jogou, por isso Apuramento e Manutenção dependem dele
-    if (temPlayoff && state.fase !== "playoff") {
+    if (temPlayoff && !poFinal && state.fase !== "playoff") {
       $("#faixaProvisorio").innerHTML = PE
         ? `<div class="provisorio menor"><strong>Falta 1 jornada do play-off</strong>
         <span>O Salgueiros já passou. A 2.ª vaga é do Casa Pia ou do Santa Clara (${escapar(PE.falta.replace(/\.$/, ""))}). Escolhe em cima; as séries ajustam-se.</span></div>`

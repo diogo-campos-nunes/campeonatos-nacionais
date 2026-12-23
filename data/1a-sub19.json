@@ -165,11 +165,11 @@
   ],
   "fases": {
     "notas": [],
-    "provisorio": "18/12/2026 · 15.ª jornada de 18",
+    "provisorio": "23/12/2026 · 16.ª jornada de 18",
     "apurados": [
       {
         "nome": "FC Porto",
-        "origem": "1.º Norte · 31 pts",
+        "origem": "1.º Norte · 32 pts",
         "certo": true
       },
       {
@@ -179,39 +179,39 @@
       },
       {
         "nome": "SC Braga",
-        "origem": "3.º Norte · 25 pts",
+        "origem": "3.º Norte · 26 pts",
         "certo": false
       },
       {
         "nome": "Feirense",
-        "origem": "4.º Norte · 22 pts",
+        "origem": "4.º Norte · 25 pts",
         "certo": false
       },
       {
         "nome": "Sporting",
-        "origem": "1.º Sul · 32 pts",
+        "origem": "1.º Sul · 35 pts",
         "certo": true
       },
       {
-        "nome": "Santa Clara",
-        "origem": "2.º Sul · 25 pts",
+        "nome": "Benfica",
+        "origem": "2.º Sul · 28 pts",
         "certo": false
       },
       {
-        "nome": "Benfica",
+        "nome": "Santa Clara",
         "origem": "3.º Sul · 25 pts",
         "certo": false
       },
       {
         "nome": "Torreense",
-        "origem": "4.º Sul · 24 pts",
+        "origem": "4.º Sul · 25 pts",
         "certo": false
       }
     ],
     "classificacao": {
       "FC Porto": {
-        "texto": "1.º Norte · 31 pts",
-        "pts": 31,
+        "texto": "1.º Norte · 32 pts",
+        "pts": 32,
         "ordem": [
           0,
           1
@@ -228,8 +228,8 @@
         "certo": false
       },
       "SC Braga": {
-        "texto": "3.º Norte · 25 pts",
-        "pts": 25,
+        "texto": "3.º Norte · 26 pts",
+        "pts": 26,
         "ordem": [
           0,
           3
@@ -237,53 +237,52 @@
         "certo": false
       },
       "Feirense": {
-        "texto": "4.º Norte · 22 pts",
-        "pts": 22,
+        "texto": "4.º Norte · 25 pts",
+        "pts": 25,
         "ordem": [
           0,
           4
         ],
         "certo": false
       },
-      "Vitória SC": {
-        "texto": "5.º Norte · 21 pts",
-        "pts": 21,
+      "Académico Viseu": {
+        "texto": "5.º Norte · 23 pts",
+        "pts": 23,
         "ordem": [
           0,
           5
         ],
         "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 1 ponto do 4.º lugar."
+        "motivoLuta": "Ainda se pode apurar: está a 2 pontos do 4.º lugar."
       },
-      "Académico Viseu": {
-        "texto": "6.º Norte · 20 pts",
-        "pts": 20,
+      "Vitória SC": {
+        "texto": "6.º Norte · 22 pts",
+        "pts": 22,
         "ordem": [
           0,
           6
         ],
         "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 2 pontos do 4.º lugar."
+        "motivoLuta": "Ainda se pode apurar: está a 3 pontos do 4.º lugar."
       },
-      "Gil Vicente": {
-        "texto": "7.º Norte · 17 pts",
-        "pts": 17,
+      "FC Famalicão": {
+        "texto": "7.º Norte · 19 pts",
+        "pts": 19,
         "ordem": [
           0,
           7
         ],
         "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 5 pontos do 4.º lugar."
+        "motivoLuta": "Ainda se pode apurar: está a 6 pontos do 4.º lugar."
       },
-      "FC Famalicão": {
-        "texto": "8.º Norte · 16 pts",
-        "pts": 16,
+      "Gil Vicente": {
+        "texto": "8.º Norte · 18 pts",
+        "pts": 18,
         "ordem": [
           0,
           8
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 6 pontos do 4.º lugar."
+        "certo": true
       },
       "Moreirense": {
         "texto": "9.º Norte · 16 pts",
@@ -292,8 +291,7 @@
           0,
           9
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 6 pontos do 4.º lugar."
+        "certo": true
       },
       "FC Vizela": {
         "texto": "10.º Norte · 12 pts",
@@ -305,24 +303,24 @@
         "certo": true
       },
       "Sporting": {
-        "texto": "1.º Sul · 32 pts",
-        "pts": 32,
+        "texto": "1.º Sul · 35 pts",
+        "pts": 35,
         "ordem": [
           1,
           1
         ],
         "certo": true
       },
-      "Santa Clara": {
-        "texto": "2.º Sul · 25 pts",
-        "pts": 25,
+      "Benfica": {
+        "texto": "2.º Sul · 28 pts",
+        "pts": 28,
         "ordem": [
           1,
           2
         ],
         "certo": false
       },
-      "Benfica": {
+      "Santa Clara": {
         "texto": "3.º Sul · 25 pts",
         "pts": 25,
         "ordem": [
@@ -332,27 +330,27 @@
         "certo": false
       },
       "Torreense": {
-        "texto": "4.º Sul · 24 pts",
-        "pts": 24,
+        "texto": "4.º Sul · 25 pts",
+        "pts": 25,
         "ordem": [
           1,
           4
         ],
         "certo": false
       },
-      "Oriental": {
-        "texto": "5.º Sul · 19 pts",
-        "pts": 19,
+      "Casa Pia AC": {
+        "texto": "5.º Sul · 22 pts",
+        "pts": 22,
         "ordem": [
           1,
           5
         ],
         "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 5 pontos do 4.º lugar."
+        "motivoLuta": "Ainda se pode apurar: está a 3 pontos do 4.º lugar."
       },
-      "Casa Pia AC": {
-        "texto": "6.º Sul · 19 pts",
-        "pts": 19,
+      "Oriental": {
+        "texto": "6.º Sul · 20 pts",
+        "pts": 20,
         "ordem": [
           1,
           6
@@ -360,35 +358,32 @@
         "certo": false,
         "motivoLuta": "Ainda se pode apurar: está a 5 pontos do 4.º lugar."
       },
-      "CD Mafra": {
+      "FC Alverca": {
         "texto": "7.º Sul · 18 pts",
         "pts": 18,
         "ordem": [
           1,
           7
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 6 pontos do 4.º lugar."
+        "certo": true
       },
-      "UD Leiria": {
-        "texto": "8.º Sul · 17 pts",
-        "pts": 17,
+      "CD Mafra": {
+        "texto": "8.º Sul · 18 pts",
+        "pts": 18,
         "ordem": [
           1,
           8
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 7 pontos do 4.º lugar."
+        "certo": true
       },
-      "FC Alverca": {
-        "texto": "9.º Sul · 15 pts",
-        "pts": 15,
+      "UD Leiria": {
+        "texto": "9.º Sul · 17 pts",
+        "pts": 17,
         "ordem": [
           1,
           9
         ],
-        "certo": false,
-        "motivoLuta": "Ainda se pode apurar: está a 9 pontos do 4.º lugar."
+        "certo": true
       },
       "Farense": {
         "texto": "10.º Sul · 12 pts",
