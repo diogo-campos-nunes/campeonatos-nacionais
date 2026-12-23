@@ -120,7 +120,21 @@
   // ---------------------------------------------------------
   // Render — vista pública
   // ---------------------------------------------------------
+  // Visitas (GoatCounter, sem cookies): uma por prova/fase/calendário de clube, ex. /2a-sub15/apuramento/calendario/boavista
+  function contar(tentativa = 0) {
+    const c = comp(); if (!c) return;
+    const fase = c.fases && state.fase !== "regular" ? state.fase : "regular";
+    const caminho = `/${c.id}/${fase}` + (state.verCal && fase !== "regular" ? "/calendario" + (state.clube ? "/" + slug(state.clube) : "") : "");
+    if (caminho === state.ultimaVisita) return;
+    const gc = window.goatcounter;
+    if (!gc || !gc.count) { if (tentativa < 20) setTimeout(() => contar(tentativa + 1), 500); return; }
+    state.ultimaVisita = caminho;
+    const nomeF = (FASES.find((f) => f.id === fase) || {}).nome || fase;
+    gc.count({ path: caminho, title: `${c.escalao} ${c.divisao} · ${nomeF}${state.verCal && fase !== "regular" ? " · Calendário" + (state.clube ? " · " + state.clube : "") : ""}` });
+  }
+
   function renderVista() {
+    setTimeout(contar, 0);
     const c = comp();
     const d = state.dados[state.compId];
     const vista = $("#vista");
@@ -448,6 +462,9 @@
     }
     vista.innerHTML = `<div class="cal-wrap">${chips}${corpo}<p class="cal-fonte">Fonte: ${escapar(CAL.fonte)}.</p></div>`;
     vista.querySelectorAll(".cal-chip").forEach((b) => b.addEventListener("click", () => { state.clube = b.dataset.c || null; renderVista(); }));
+    const bot = vista.querySelector(".cal-botao");
+    if (bot) bot.addEventListener("click", () => { const gc = window.goatcounter;
+      if (gc && gc.count) gc.count({ path: `exportar-calendario/${state.compId}/${slug(state.clube || "")}`, title: `Exportou calendário: ${state.clube} (${state.compId})`, event: true }); });
     vista.querySelectorAll(".cal-g").forEach((b) => b.addEventListener("click", () => { state.calGrupo = b.dataset.g; state.clube = null; renderVista(); }));
   }
 
