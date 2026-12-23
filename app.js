@@ -4,8 +4,26 @@
   const C = window.CONFIG;
   const $ = (sel, el = document) => el.querySelector(sel);
   const SERIES = ["A", "B", "C", "D", "E", "F", "G", "H"];
-  // Paleta terrosa a condizer com o tema Editorial (terracota, ardósia, azeitona, ferrugem…)
-  const PALETA = ["#b4532a", "#4d6470", "#8a7a35", "#9c5236", "#5e5566", "#46685e", "#a0692c", "#5a5040"];
+  // Modo embutido noutro site (?tema=jovenspromessas): cores e letras desse site, sem o nosso topo,
+  // e a altura comunicada à página de fora para a caixa (iframe) crescer com o conteúdo.
+  const TEMA = new URLSearchParams(location.search).get("tema") === "jovenspromessas" ? "jovenspromessas" : null;
+  const EMBUTIDO = !!TEMA && window.parent !== window;
+  if (TEMA) {
+    document.documentElement.classList.add("tema-" + TEMA);
+    const f = document.getElementById("folhaTema");
+    if (f) f.href = f.href.replace("editorial.css", TEMA + ".css");
+  }
+  if (EMBUTIDO) document.documentElement.classList.add("embutido");
+  // Paleta terrosa a condizer com o tema Editorial (terracota, ardósia, azeitona, ferrugem…); no Jovens Promessas, verdes e vermelho
+  const PALETA = TEMA ? ["#1d932b", "#2b2b2b", "#dd3333", "#13691e", "#5a5a5a", "#3f8f4a", "#b02626", "#4a4a4a"]
+    : ["#b4532a", "#4d6470", "#8a7a35", "#9c5236", "#5e5566", "#46685e", "#a0692c", "#5a5040"];
+  function avisarFora(msg) { if (EMBUTIDO) try { window.parent.postMessage(Object.assign({ campeonatosnacionais: true }, msg), "*"); } catch (e) {} }
+  if (EMBUTIDO) {
+    const enviar = () => avisarFora({ altura: Math.ceil(document.documentElement.getBoundingClientRect().height) });
+    window.addEventListener("load", enviar);
+    if (window.ResizeObserver) new ResizeObserver(enviar).observe(document.documentElement); else setInterval(enviar, 1000);
+  }
+  const subir = () => (EMBUTIDO ? avisarFora({ topo: true }) : window.scrollTo({ top: 0 }));
 
   const state = {
     compId: C.competicoes[0].id,
@@ -125,13 +143,13 @@
     const c = comp(); if (!c) return;
     const fase = c.fases && state.fase !== "regular" ? state.fase : "regular";
     const cal = temCalendario();
-    const caminho = `/${c.id}/${fase}` + (cal ? "/calendario" + (state.clube ? "/" + slug(state.clube) : "") : "");
+    const caminho = (TEMA ? "/" + TEMA : "") + `/${c.id}/${fase}` + (cal ? "/calendario" + (state.clube ? "/" + slug(state.clube) : "") : "");
     if (caminho === state.ultimaVisita) return;
     const gc = window.goatcounter;
     if (!gc || !gc.count) { if (tentativa < 20) setTimeout(() => contar(tentativa + 1), 500); return; }
     state.ultimaVisita = caminho;
     const nomeF = (FASES.find((f) => f.id === fase) || {}).nome || fase;
-    gc.count({ path: caminho, title: `${c.escalao} ${c.divisao} · ${nomeF}${cal ? " · Calendário" + (state.clube ? " · " + state.clube : "") : ""}` });
+    gc.count({ path: caminho, title: `${TEMA ? "[Jovens Promessas] " : ""}${c.escalao} ${c.divisao} · ${nomeF}${cal ? " · Calendário" + (state.clube ? " · " + state.clube : "") : ""}` });
   }
 
   // há calendário a mostrar? (prova com calendário, no Apuramento ou na Manutenção, com o botão ligado)
@@ -142,7 +160,7 @@
   // o endereço acompanha sempre o que se está a ver (para recarregar ou partilhar)
   function atualizarUrl() {
     const c = comp(); if (!c) return;
-    const q = new URLSearchParams(); q.set("comp", c.id);
+    const q = new URLSearchParams(); if (TEMA) q.set("tema", TEMA); q.set("comp", c.id);
     if (c.fases && state.fase !== "regular") q.set("fase", state.fase);
     if (temCalendario()) { q.set("ver", "calendario"); if (state.clube) q.set("clube", state.clube); }
     const novo = "?" + q.toString();
@@ -430,7 +448,7 @@
     }));
     if (!state.verCal) vista.querySelectorAll(".linha[data-nome]").forEach((l) => {
       l.classList.add("clicavel");
-      l.addEventListener("click", () => { state.verCal = true; state.clube = l.dataset.nome; renderVista(); window.scrollTo({ top: 0 }); });
+      l.addEventListener("click", () => { state.verCal = true; state.clube = l.dataset.nome; renderVista(); subir(); });
     });
   }
 
@@ -474,14 +492,14 @@
           return pausa + `<div class="cal-linha"><span class="cal-j">J${m.j}</span><span class="cal-data">${dataTxt(m.data)}${m.hora ? `<small>${escapar(m.hora)}</small>` : ""}</span>
             <span class="cal-lado ${m.casa ? "casa" : "fora"}">${m.casa ? "casa" : "fora"}</span>${mini(m.adv)}<span class="cal-adv">${escapar(m.adv)}</span></div>`;
         }).join("") + `</section>
-        <div class="cal-acoes"><a class="cal-botao" href="calendario/${CAL.prefixo || "sub15-ii"}-${slug(n)}.ics">📅 Pôr os ${meus.length} jogos no meu calendário</a>
+        <div class="cal-acoes"><a class="cal-botao"${EMBUTIDO ? ' target="_blank" rel="noopener"' : ""} href="calendario/${CAL.prefixo || "sub15-ii"}-${slug(n)}.ics">📅 Pôr os ${meus.length} jogos no meu calendário</a>
         <span class="cal-ajuda">Funciona no iPhone, Android e computador. ${CAL.comHoras ? "Ficam com o dia e a hora de hoje; se mudarem, carrega outra vez aqui." : "Ficam como jogos de dia inteiro; a hora acrescenta-se quando sair."}</span></div>`;
     }
     vista.innerHTML = `<div class="cal-wrap">${chips}${corpo}<p class="cal-fonte">Fonte: ${escapar(CAL.fonte)}.</p></div>`;
     vista.querySelectorAll(".cal-chip").forEach((b) => b.addEventListener("click", () => { state.clube = b.dataset.c || null; renderVista(); }));
     const bot = vista.querySelector(".cal-botao");
     if (bot) bot.addEventListener("click", () => { const gc = window.goatcounter;
-      if (gc && gc.count) gc.count({ path: `exportar-calendario/${state.compId}/${slug(state.clube || "")}`, title: `Exportou calendário: ${state.clube} (${state.compId})`, event: true }); });
+      if (gc && gc.count) gc.count({ path: `${TEMA ? TEMA + "/" : ""}exportar-calendario/${state.compId}/${slug(state.clube || "")}`, title: `Exportou calendário: ${state.clube} (${state.compId})`, event: true }); });
     vista.querySelectorAll(".cal-g").forEach((b) => b.addEventListener("click", () => { state.calGrupo = b.dataset.g; state.clube = null; renderVista(); }));
   }
 

@@ -1,0 +1,151 @@
+/* ==========================================================================
+   TEMA: Jovens Promessas — para a página aparecer dentro de jovenspromessas.pt
+   (?tema=jovenspromessas). Cores e letras desse site: verde #1d932b, vermelho #dd3333,
+   cinzento #e0e0e0, Roboto no texto e Allan (vermelha, maiúsculas) nos títulos.
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Allan:wght@400;700&family=Roboto:wght@400;500;700&display=swap');
+
+:root {
+  --papel: #fff; --papel-2: #f2f2f2; --cartao: #fff;
+  --tinta: #2b2b2b; --tinta-2: #6a6a6a; --tinta-3: #8f8f8f;
+  --acento: #1d932b; --acento-2: #146b1f; --vermelho: #dd3333; --borda: #e3e3e3;
+}
+
+body { font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif; color: var(--tinta); background: var(--papel); }
+
+.topo { color: var(--tinta); background: var(--papel); }
+.barra-nav { background: var(--papel-2); border-top: 1px solid var(--borda); border-bottom: 1px solid var(--borda); box-shadow: 0 2px 8px -6px rgba(0,0,0,.4); }
+#titulo { font-family: 'Roboto', sans-serif; font-weight: 600; letter-spacing: -.01em; color: var(--tinta); }
+.sub { color: var(--tinta-2); }
+.tag { font-family: 'Roboto', sans-serif; }
+.tag.b { background: rgba(29,147,43,.12); color: var(--acento-2); }
+.tag.ilha { background: var(--papel-2); color: var(--tinta-2); }
+
+.campo > span { color: var(--tinta-3); }
+.campo.destaque > span { color: var(--acento-2); }
+
+.rotulo { color: var(--tinta-3); }
+.tab {
+  color: var(--tinta-2); background: #fff; border: 1px solid var(--borda);
+  transition: background .15s, color .15s, border-color .15s;
+}
+.tab:hover { background: var(--papel-2); }
+.tab[aria-selected="true"] { color: #fff; background: var(--acento); border-color: var(--acento); }
+.campo select {
+  color: var(--tinta); background-color: #fff; border: 1px solid var(--borda);
+  background-image: linear-gradient(45deg, transparent 50%, var(--tinta-2) 50%), linear-gradient(135deg, var(--tinta-2) 50%, transparent 50%);
+  background-position: calc(100% - 15px) 53%, calc(100% - 10px) 53%;
+  background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+}
+.campo.destaque select { border-color: var(--acento); box-shadow: 0 0 0 2px rgba(29,147,43,.18); }
+
+.botao { color: var(--tinta); background: #fff; border: 1px solid var(--borda); transition: background .15s, border-color .15s; }
+.botao:hover { background: var(--papel-2); }
+.botao.primario { color: #fff; background: var(--acento); border-color: var(--acento); }
+.botao.primario:hover { background: var(--acento-2); }
+.botao.subtil { color: var(--tinta-2); background: transparent; border-color: transparent; }
+.botao.subtil:hover { background: var(--papel-2); }
+
+.explicacao { color: var(--tinta-2); }
+.explicacao strong { color: var(--tinta); font-weight: 600; }
+.aviso.info { background: #fff; border: 1px solid var(--borda); border-left: 3px solid var(--acento); color: var(--tinta); }
+.aviso.alerta { background: #fff8f3; border: 1px solid #f0d9c8; border-left: 3px solid var(--acento); color: var(--acento-2); }
+
+.serie { background: var(--cartao); border: 1px solid var(--borda); box-shadow: 0 1px 2px rgba(0,0,0,.04); transition: box-shadow .2s; }
+.serie:hover { box-shadow: 0 10px 28px -16px rgba(0,0,0,.3); }
+.serie > h2 { font-family: 'Roboto', sans-serif; color: #fff; font-weight: 600; text-shadow: 0 1px 2px rgba(0,0,0,.25); }
+
+.linha { border-bottom: 1px solid var(--borda); }
+.serie .linha:last-child { border-bottom: 0; }
+.linha:hover { background: var(--papel-2); }
+.num { color: var(--tinta-3); font-family: 'Roboto', sans-serif; font-weight: 500; }
+.nome { color: var(--tinta); }
+.tag { background: var(--papel-2); color: var(--tinta-2); }
+.meta { color: var(--tinta-2); }
+.lat { color: var(--acento-2); }
+.linha.eqB { box-shadow: inset 3px 0 0 var(--acento); }
+.linha.eqB .tag { background: rgba(29,147,43,.14); color: var(--acento-2); }
+.linha.eqIlha { box-shadow: inset 3px 0 0 var(--tinta-3); }
+.linha.eqIlha .tag { background: var(--papel-2); color: var(--tinta-2); }
+
+.editor { background: var(--cartao); border: 1px solid var(--borda); box-shadow: 0 1px 2px rgba(0,0,0,.04); }
+.editor-barra h2 { font-family: 'Roboto', sans-serif; font-weight: 600; color: var(--tinta); }
+.editor-barra h2 span { color: var(--acento-2); }
+.editor-dica { color: var(--tinta-2); background: var(--papel-2); border: 1px solid var(--borda); border-radius: 8px; padding: 10px 12px; }
+.editor-dica strong { color: var(--tinta); }
+.editor-dica code { background: #fff; border: 1px solid var(--borda); border-radius: 4px; padding: 1px 5px; font-size: .85em; }
+.tabela-wrap { border: 1px solid var(--borda); }
+#tabelaEditor th { color: var(--tinta-2); background: var(--papel-2); border-bottom: 1px solid var(--borda); }
+#tabelaEditor td { border-bottom: 1px solid var(--borda); }
+#tabelaEditor tbody tr:hover { background: var(--papel); }
+#tabelaEditor input[type="text"], #tabelaEditor input[type="number"] { color: var(--tinta); background: #fff; border: 1px solid var(--borda); }
+#tabelaEditor input:focus { outline: none; border-color: var(--acento); box-shadow: 0 0 0 3px rgba(29,147,43,.15); }
+#tabelaEditor input[type="checkbox"] { accent-color: var(--acento); }
+.remover { color: var(--acento-2); background: rgba(29,147,43,.08); border: 1px solid rgba(29,147,43,.25); }
+.remover:hover { background: rgba(29,147,43,.16); }
+
+.rodape { color: var(--tinta-3); border-top: 1px solid var(--borda); }
+
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+.seletor-po .po-titulo { color: var(--tinta-2); }
+.po-vaga { background: #fff; border: 1px solid var(--borda); color: var(--tinta); }
+.po-vaga:hover { border-color: var(--acento); }
+.po-vaga select { color: var(--tinta); }
+.po-mais { color: var(--tinta-2); }
+.provisorio { background: #fdf0d5; border: 2px solid #d99a2b; color: #7a4b07; }
+
+/* --- Jovens Promessas: retoques --- */
+.serie > h2 { font-family: 'Roboto', sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; text-shadow: none; }
+.serie { border-radius: 10px; overflow: hidden; }
+.rotulo { font-family: 'Allan', cursive; font-size: .95rem; font-weight: 700; letter-spacing: .03em; color: var(--vermelho); }
+.tab { border-radius: 7px; }
+@media (min-width: 641px) { .tab { padding: 8px 18px; } }
+.barra-nav { background: #f4f4f4; }
+.seg { background: #ececec; border-radius: 9px; }
+.seg button { color: #555; border-radius: 7px; }
+.seg button.ativo { color: var(--acento-2); }
+.cal-chip { border-color: var(--borda); border-radius: 7px; }
+.cal-chip.ativo { background: var(--acento); border-color: var(--acento); }
+.cal-jornada { border-color: var(--borda); border-radius: 10px; }
+.cal-cab { background: #f2f2f2; color: #444; }
+.cal-cab b { font-family: 'Allan', cursive; font-size: 1.05rem; color: var(--vermelho); text-transform: uppercase; letter-spacing: .02em; }
+.cal-jogo, .cal-linha { border-top-color: #efefef; }
+.cal-lado.casa { background: #e6f3e8; color: var(--acento-2); }
+.cal-lado.fora { background: #f2f2f2; color: #666; }
+.cal-pausa { color: #888; background: repeating-linear-gradient(45deg,#fafafa,#fafafa 6px,#f0f0f0 6px,#f0f0f0 12px); }
+.cal-botao { background: var(--acento); border-radius: 10px; }
+.cal-ajuda, .cal-fonte { color: #888; }
+.cal-g { color: #666; }
+.cal-g.ativo { color: var(--acento-2); border-bottom-color: var(--acento); }
+.rodape a { color: var(--acento-2); }
+.subgrupo { background: #f2f2f2; color: #555; }
+
+/* --- Dentro de outro site: sem o nosso topo; barra de filtros sem colar ao topo; menos margens --- */
+.embutido body { background: transparent; }
+.embutido .topo { display: none; }
+.embutido .barra-nav { position: static; background: #f6f6f6; border: 0; border-radius: 12px; overflow: hidden; box-shadow: none; }
+.embutido .barra-nav::before { content: "Escolhe o campeonato"; display: block; background: var(--acento); color: #fff; font-family: 'Allan', cursive; font-size: 1.3rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; padding: 8px 18px 6px; }
+.embutido .barra-inner { padding: 14px 18px 16px; gap: 10px; }
+.embutido .rotulo { min-width: 76px; font-family: 'Roboto', sans-serif; font-size: .68rem; color: #666; letter-spacing: .08em; }
+.embutido .tab { border-color: #dcdcdc; }
+.embutido .explicacao { max-width: none; margin-top: 20px; }
+.embutido .container, .embutido .rodape { padding-left: 0; padding-right: 0; }
+@media (max-width: 640px) { .embutido .barra-inner { padding: 12px 14px 14px; } }
+.embutido .rodape { border-top: 0; padding-top: 4px; }
+
+/* --- Equipas | Calendário e escolha do clube (ao estilo do cartão «Escolhe o campeonato») --- */
+.embutido .sub-vista { margin: 4px 0 14px; }
+.embutido .seg { display: flex; width: 100%; background: none; padding: 0; gap: 26px; border-radius: 0; border-bottom: 2px solid #ececec; }
+.embutido .seg button { background: none; color: #999; font-family: 'Allan', cursive; font-size: 1.35rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; padding: 4px 2px 3px; border-radius: 0; border-bottom: 3px solid transparent; margin-bottom: -2px; box-shadow: none; }
+.embutido .seg button.ativo { background: none; color: var(--vermelho); border-bottom-color: var(--vermelho); box-shadow: none; }
+.embutido .cal-clubes { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 6px; background: #f6f6f6; border-radius: 12px; padding: 10px; margin-bottom: 18px; }
+.embutido .cal-chip { border: 1px solid #e6e6e6; background: #fff; border-radius: 9px; padding: 6px 10px; font-size: .84rem; min-width: 0; }
+.embutido .cal-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.embutido .cal-chip:first-child { padding-left: 10px; justify-content: center; font-weight: 600; }
+.embutido .cal-chip.ativo { background: var(--acento); border-color: var(--acento); color: #fff; }
+.embutido .cal-chip.ativo .crest img { background: #fff; }
+.embutido .cal-grupos { border-bottom: 2px solid #ececec; }
+@media (max-width: 640px) {
+  .embutido .cal-clubes { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 8px; }
+  .embutido .sub-dica { width: 100%; }
+}
