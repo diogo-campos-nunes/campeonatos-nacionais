@@ -402,7 +402,7 @@
 
   function renderCalendario(CAL, juntar) {
     const vista = $("#vista"), exp = $("#explicacao");
-    const clubesDe = (g) => unico(g.jornadas[0].jogos.flat().concat(g.jornadas[1].jogos.flat())).sort((a, b) => a.localeCompare(b, "pt"));
+    const clubesDe = (g) => unico(g.jornadas.slice(0, 2).flatMap((j) => j.jogos.flatMap((x) => [x[0], x[1]]))).sort((a, b) => a.localeCompare(b, "pt"));
     if (state.clube) {   // clube de outra fase (ex.: link antigo): muda para a fase certa
       const g = CAL.grupos.find((x) => clubesDe(x).includes(state.clube));
       if (!g) state.clube = null;
@@ -421,29 +421,30 @@
     const url = () => { const q = new URLSearchParams(location.search); q.set("comp", state.compId); q.set("fase", state.fase); q.set("ver", "calendario");
       state.clube ? q.set("clube", state.clube) : q.delete("clube"); history.replaceState(null, "", "?" + q.toString()); };
     url();
-    const tituloG = grupo.id === "apuramento" ? "Apuramento de Campeão" : "Manutenção e Descida · " + grupo.nome;
+    const tituloG = grupo.id === "apuramento" ? "Apuramento de Campeão" : "Manutenção e Descida" + (grupo.id === "manutencao" ? "" : " · " + grupo.nome);
     exp.innerHTML = `<strong>Calendário da fase final · ${tituloG}</strong>: ${J.length} jornadas, de ${dataTxt(J[0].data)}/2027 a ${dataTxt(J[J.length - 1].data)}/2027.
-      São só os jogos que começam em janeiro (a 1.ª fase já acabou). A FPF marca a data de cada jornada; a hora e o campo saem mais perto do jogo.`;
+      São só os jogos que começam em janeiro (a 1.ª fase já acabou). ${CAL.comHoras ? "Datas e horas do zerozero: podem mudar até ao dia do jogo." : /zerozero/.test(CAL.fonte) ? "Datas do zerozero; a hora e o campo saem mais perto do jogo." : "A FPF marca a data de cada jornada; a hora e o campo saem mais perto do jogo."}`;
     const abas = G.length < 2 ? "" : `<div class="cal-grupos">` + G.map((g) => `<button type="button" class="cal-g${g.id === grupo.id ? " ativo" : ""}" data-g="${g.id}">${escapar(g.id === "apuramento" ? "Apuramento" : g.nome)}</button>`).join("") + `</div>`;
     const chips = abas + `<div class="cal-clubes"><button type="button" class="cal-chip${state.clube ? "" : " ativo"}" data-c="">Todos</button>` +
       clubes.map((n) => `<button type="button" class="cal-chip${state.clube === n ? " ativo" : ""}" data-c="${escapar(n)}">${mini(n)}<span>${escapar(n)}</span></button>`).join("") + `</div>`;
     let corpo;
     if (!state.clube) {
       corpo = `<div class="cal-grelha">` + J.map((j) => `<div class="cal-jornada"><div class="cal-cab"><b>${j.j}.ª jornada</b><span>${dataTxt(j.data)}</span></div>` +
-        j.jogos.map(([a, b]) => `<div class="cal-jogo"><span class="cal-eq cal-casa">${curto(a)}${mini(a)}</span><span class="cal-x">–</span><span class="cal-eq">${mini(b)}${curto(b)}</span></div>`).join("") +
+        j.jogos.map(([a, b, dt, h]) => `<div class="cal-jogo"><span class="cal-eq cal-casa">${curto(a)}${mini(a)}</span><span class="cal-x${h ? " cal-hora" : ""}">${h ? escapar(h) : "–"}</span><span class="cal-eq">${mini(b)}${curto(b)}</span>` +
+          (dt ? `<span class="cal-outro-dia">joga ${dataTxt(dt)}</span>` : "") + `</div>`).join("") +
         `</div>`).join("") + `</div>`;
     } else {
       const n = state.clube;
-      const meus = J.map((j) => { const g = j.jogos.find((x) => x.includes(n)); return g ? { j: j.j, data: j.data, casa: g[0] === n, adv: g[0] === n ? g[1] : g[0] } : null; }).filter(Boolean);
+      const meus = J.map((j) => { const g = j.jogos.find((x) => x[0] === n || x[1] === n); return g ? { j: j.j, data: g[2] || j.data, hora: g[3] || "", casa: g[0] === n, adv: g[0] === n ? g[1] : g[0] } : null; }).filter(Boolean);
       corpo = `<section class="serie cal-meu"><h2 style="background:${PALETA[0]}">${escapar(n)} · ${meus.filter(Boolean).length} jogos</h2>` +
         meus.map((m, i) => {
           const sem = Math.round((new Date(m.data) - new Date(meus[i - 1 < 0 ? 0 : i - 1].data)) / (7 * 864e5)) - 1;
           const pausa = i > 0 && sem > 0 ? `<div class="cal-pausa">${sem === 1 ? "1 semana" : sem + " semanas"} sem jogo</div>` : "";
-          return pausa + `<div class="cal-linha"><span class="cal-j">J${m.j}</span><span class="cal-data">${dataTxt(m.data)}</span>
+          return pausa + `<div class="cal-linha"><span class="cal-j">J${m.j}</span><span class="cal-data">${dataTxt(m.data)}${m.hora ? `<small>${escapar(m.hora)}</small>` : ""}</span>
             <span class="cal-lado ${m.casa ? "casa" : "fora"}">${m.casa ? "casa" : "fora"}</span>${mini(m.adv)}<span class="cal-adv">${escapar(m.adv)}</span></div>`;
         }).join("") + `</section>
-        <div class="cal-acoes"><a class="cal-botao" href="calendario/sub15-ii-${slug(n)}.ics" download>📅 Pôr os ${meus.length} jogos no meu calendário</a>
-        <span class="cal-ajuda">Funciona no iPhone, Android e computador. Ficam como jogos de dia inteiro; a hora acrescenta-se quando sair.</span></div>`;
+        <div class="cal-acoes"><a class="cal-botao" href="calendario/${CAL.prefixo || "sub15-ii"}-${slug(n)}.ics" download>📅 Pôr os ${meus.length} jogos no meu calendário</a>
+        <span class="cal-ajuda">Funciona no iPhone, Android e computador. ${CAL.comHoras ? "Ficam com o dia e a hora de hoje; se mudarem, carrega outra vez aqui." : "Ficam como jogos de dia inteiro; a hora acrescenta-se quando sair."}</span></div>`;
     }
     vista.innerHTML = `<div class="cal-wrap">${chips}${corpo}<p class="cal-fonte">Fonte: ${escapar(CAL.fonte)}.</p></div>`;
     vista.querySelectorAll(".cal-chip").forEach((b) => b.addEventListener("click", () => { state.clube = b.dataset.c || null; renderVista(); }));

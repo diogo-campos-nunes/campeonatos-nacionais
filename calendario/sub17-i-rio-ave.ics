@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rio Ave · Sub-17 I Divisão
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j1-rio-ave-real-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Rio Ave – Real SC (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j2-casa-pia-ac-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Casa Pia AC – Rio Ave (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j3-rio-ave-estoril-praia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Rio Ave – Estoril Praia (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j4-sc-braga-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SC Braga – Rio Ave (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j5-rio-ave-benfica@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Rio Ave – Benfica (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j6-fc-porto-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:FC Porto – Rio Ave (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j7-vitoria-sc-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Vitória SC – Rio Ave (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j8-rio-ave-sporting@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Rio Ave – Sporting (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j9-fc-famalicao-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:FC Famalicão – Rio Ave (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j10-real-sc-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Real SC – Rio Ave (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j11-rio-ave-casa-pia-ac@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Rio Ave – Casa Pia AC (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j12-estoril-praia-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Estoril Praia – Rio Ave (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j13-rio-ave-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Rio Ave – SC Braga (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j14-benfica-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Benfica – Rio Ave (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j15-rio-ave-fc-porto@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Rio Ave – FC Porto (J15 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j16-rio-ave-vitoria-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Rio Ave – Vitória SC (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j17-sporting-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Sporting – Rio Ave (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j18-rio-ave-fc-famalicao@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Rio Ave – FC Famalicão (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

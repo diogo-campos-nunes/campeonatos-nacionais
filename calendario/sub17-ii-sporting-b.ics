@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sporting B · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j1-sporting-b-maritimo@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:Sporting B – Marítimo (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j2-sl-cartaxo-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:SL Cartaxo – Sporting B (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j3-sporting-b-borbense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T110000
+DTEND:20270131T130000
+SUMMARY:Sporting B – Borbense (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j4-ad-oeiras-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T110000
+DTEND:20270206T130000
+SUMMARY:AD Oeiras – Sporting B (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j5-sporting-b-caldas-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T110000
+DTEND:20270221T130000
+SUMMARY:Sporting B – Caldas SC (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j6-sporting-b-arronches-e-benfica@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T150000
+DTEND:20270228T170000
+SUMMARY:Sporting B – Arronches e Benfica (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j7-est-amadora-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:Est. Amadora – Sporting B (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j8-maritimo-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Marítimo – Sporting B (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j9-sporting-b-sl-cartaxo@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:Sporting B – SL Cartaxo (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j10-borbense-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T110000
+DTEND:20270418T130000
+SUMMARY:Borbense – Sporting B (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j11-sporting-b-ad-oeiras@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T110000
+DTEND:20270425T130000
+SUMMARY:Sporting B – AD Oeiras (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j12-caldas-sc-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T110000
+DTEND:20270516T130000
+SUMMARY:Caldas SC – Sporting B (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j13-arronches-e-benfica-sporting-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T150000
+DTEND:20270523T170000
+SUMMARY:Arronches e Benfica – Sporting B (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s4-j14-sporting-b-est-amadora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Sporting B – Est. Amadora (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 4 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

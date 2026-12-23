@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Benfica B · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j1-benfica-b-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:Benfica B – CF Andorinha (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j2-gil-vicente-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:Gil Vicente – Benfica B (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j3-benfica-b-ac-santarem@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T110000
+DTEND:20270131T130000
+SUMMARY:Benfica B – Ac. Santarém (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j4-fc-porto-b-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T110000
+DTEND:20270206T130000
+SUMMARY:FC Porto B – Benfica B (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j5-belenenses-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T110000
+DTEND:20270221T130000
+SUMMARY:Belenenses – Benfica B (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j6-benfica-b-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Benfica B – CD Tondela (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j7-sc-braga-b-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:SC Braga B – Benfica B (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j8-benfica-b-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Benfica B – UD Leiria (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j9-santa-clara-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T120000
+DTEND:20270404T140000
+SUMMARY:Santa Clara – Benfica B (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j10-cf-andorinha-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270411T110000
+DTEND:20270411T130000
+SUMMARY:CF Andorinha – Benfica B (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j11-benfica-b-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T150000
+DTEND:20270418T170000
+SUMMARY:Benfica B – Gil Vicente (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j12-ac-santarem-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T110000
+DTEND:20270425T130000
+SUMMARY:Ac. Santarém – Benfica B (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j13-benfica-b-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270501T110000
+DTEND:20270501T130000
+SUMMARY:Benfica B – FC Porto B (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j14-benfica-b-belenenses@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T110000
+DTEND:20270516T130000
+SUMMARY:Benfica B – Belenenses (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j15-cd-tondela-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:CD Tondela – Benfica B (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j16-benfica-b-sc-braga-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Benfica B – SC Braga B (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j17-ud-leiria-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270606T150000
+DTEND:20270606T170000
+SUMMARY:UD Leiria – Benfica B (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j18-benfica-b-santa-clara@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270613T110000
+DTEND:20270613T130000
+SUMMARY:Benfica B – Santa Clara (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

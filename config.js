@@ -30,7 +30,7 @@ window.CONFIG = {
       fases: { playoff: false, manutencao: { tipo: "unica" } } },
     { id: "1a-sub17", divisao: "1ª Divisão", escalao: "Sub-17", ficheiro: "data/1a-sub17.json",
       formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] },
-      fases: { playoff: false, manutencao: { tipo: "unica" } } },
+      fases: { playoff: false, calendario: true, manutencao: { tipo: "unica" } } },
     { id: "1a-sub19", divisao: "1ª Divisão", escalao: "Sub-19", ficheiro: "data/1a-sub19.json",
       formato: { tipo: "geografico", numSeries: 2, tamanhoSerie: 10, nomesSeries: ["Norte", "Sul"] },
       fases: { playoff: false, manutencao: { tipo: "geografico", numSeries: 2, tamanhoSerie: 6, nomesSeries: ["Norte", "Sul"] } } },
@@ -46,7 +46,7 @@ window.CONFIG = {
     { id: "2a-sub17", divisao: "2ª Divisão", escalao: "Sub-17", ficheiro: "data/2a-sub17.json",
       formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12, regraB: { min: 1, max: 3 } },
       // Sem play-off: Madeira e Açores entram diretamente no Apuramento (formato 26/27, pontos 9 e 18).
-      fases: { playoff: false, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8 } } },
+      fases: { playoff: false, calendario: true, manutencao: { tipo: "geografico", numSeries: 5, tamanhoSerie: 8, nomesSeries: ["1", "2", "3", "4", "5"] } } },
     // Sub-19: o formato não tem cláusula de equipas B -> geográfico puro.
     { id: "2a-sub19", divisao: "2ª Divisão", escalao: "Sub-19", ficheiro: "data/2a-sub19.json",
       formato: { tipo: "geografico", numSeries: 4, tamanhoSerie: 12 },

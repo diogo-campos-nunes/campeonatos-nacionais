@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Despertar SC · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j1-farense-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:Farense – Despertar SC (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j2-despertar-sc-ad-almada-2015@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:Despertar SC – AD Almada 2015 (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j3-portimonense-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T150000
+DTEND:20270131T170000
+SUMMARY:Portimonense – Despertar SC (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j4-despertar-sc-aef-faro@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T110000
+DTEND:20270206T130000
+SUMMARY:Despertar SC – AEF Faro (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j5-vasco-da-gama-sines-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T150000
+DTEND:20270221T170000
+SUMMARY:Vasco da Gama Sines – Despertar SC (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j6-louletano-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Louletano – Despertar SC (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j7-despertar-sc-juventude-evora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:Despertar SC – Juventude Évora (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j8-despertar-sc-farense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Despertar SC – Farense (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j9-ad-almada-2015-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:AD Almada 2015 – Despertar SC (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j10-despertar-sc-portimonense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T150000
+DTEND:20270418T170000
+SUMMARY:Despertar SC – Portimonense (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j11-aef-faro-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T150000
+DTEND:20270425T170000
+SUMMARY:AEF Faro – Despertar SC (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j12-despertar-sc-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:Despertar SC – Vasco da Gama Sines (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j13-despertar-sc-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:Despertar SC – Louletano (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j14-juventude-evora-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Juventude Évora – Despertar SC (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

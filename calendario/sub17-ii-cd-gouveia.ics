@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CD Gouveia · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j1-cd-gouveia-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:CD Gouveia – Académico Viseu (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j2-anca-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:Ançã – CD Gouveia (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j3-cd-gouveia-leiria-e-marrazes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T150000
+DTEND:20270131T170000
+SUMMARY:CD Gouveia – Leiria e Marrazes (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j4-cade-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T150000
+DTEND:20270206T170000
+SUMMARY:CADE – CD Gouveia (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j5-cd-gouveia-vitoria-sernache@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T110000
+DTEND:20270221T130000
+SUMMARY:CD Gouveia – Vitória Sernache (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j6-taboeira-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Taboeira – CD Gouveia (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j7-cd-gouveia-academica-sf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T150000
+DTEND:20270307T170000
+SUMMARY:CD Gouveia – Académica SF (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j8-academico-viseu-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Académico Viseu – CD Gouveia (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j9-cd-gouveia-anca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:CD Gouveia – Ançã (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j10-leiria-e-marrazes-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T150000
+DTEND:20270418T170000
+SUMMARY:Leiria e Marrazes – CD Gouveia (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j11-cd-gouveia-cade@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T150000
+DTEND:20270425T170000
+SUMMARY:CD Gouveia – CADE (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j12-vitoria-sernache-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:Vitória Sernache – CD Gouveia (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j13-cd-gouveia-taboeira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:CD Gouveia – Taboeira (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j14-academica-sf-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Académica SF – CD Gouveia (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

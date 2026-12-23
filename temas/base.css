@@ -220,3 +220,8 @@ body {
 .sub-dica { font-size: .8rem; color: #8a8178; }
 .linha.clicavel { cursor: pointer; }
 .linha.clicavel:active { background: #f4efe7; }
+.cal-x.cal-hora { font-size: .7rem; color: #7a6f63; font-weight: 600; }
+.cal-jogo { grid-template-columns: 1fr 38px 1fr; }
+.cal-outro-dia { grid-column: 1 / -1; text-align: center; font-size: .68rem; color: #b45f06; margin-top: -2px; }
+.cal-data small { display: block; font-size: .72rem; color: #8a8178; }
+.cal-data { width: 76px; }

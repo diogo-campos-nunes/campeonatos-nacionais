@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Feirense · Sub-17 I Divisão
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j1-nacional-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Nacional – Feirense (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j2-feirense-academica-oaf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Feirense – Académica OAF (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j3-feirense-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Feirense – Beira-Mar (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j4-vitoria-fc-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Vitória FC – Feirense (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j5-feirense-leixoes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Feirense – Leixões (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j6-pacos-de-ferreira-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Paços de Ferreira – Feirense (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j7-feirense-amora-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Feirense – Amora FC (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j8-fc-alverca-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FC Alverca – Feirense (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j9-feirense-torreense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Feirense – Torreense (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j10-feirense-nacional@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Feirense – Nacional (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j11-academica-oaf-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Académica OAF – Feirense (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j12-beira-mar-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Beira-Mar – Feirense (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j13-feirense-vitoria-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Feirense – Vitória FC (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j14-leixoes-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Leixões – Feirense (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j15-feirense-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Feirense – Paços de Ferreira (J15 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j16-amora-fc-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Amora FC – Feirense (J16 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j17-feirense-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Feirense – FC Alverca (J17 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j18-torreense-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Torreense – Feirense (J18 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

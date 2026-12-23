@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beira-Mar · Sub-17 I Divisão
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j1-torreense-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Torreense – Beira-Mar (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j2-beira-mar-nacional@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Beira-Mar – Nacional (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j3-feirense-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Feirense – Beira-Mar (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j4-beira-mar-academica-oaf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Beira-Mar – Académica OAF (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j5-beira-mar-vitoria-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Beira-Mar – Vitória FC (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j6-leixoes-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Leixões – Beira-Mar (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j7-beira-mar-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Beira-Mar – Paços de Ferreira (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j8-amora-fc-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:Amora FC – Beira-Mar (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j9-beira-mar-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Beira-Mar – FC Alverca (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j10-beira-mar-torreense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Beira-Mar – Torreense (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j11-nacional-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Nacional – Beira-Mar (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j12-beira-mar-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Beira-Mar – Feirense (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j13-academica-oaf-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Académica OAF – Beira-Mar (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j14-vitoria-fc-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Vitória FC – Beira-Mar (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j15-beira-mar-leixoes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Beira-Mar – Leixões (J15 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j16-pacos-de-ferreira-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Paços de Ferreira – Beira-Mar (J16 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j17-beira-mar-amora-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Beira-Mar – Amora FC (J17 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j18-fc-alverca-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:FC Alverca – Beira-Mar (J18 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

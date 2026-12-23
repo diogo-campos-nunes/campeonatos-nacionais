@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SC Braga · Sub-17 I Divisão
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j1-vitoria-sc-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Vitória SC – SC Braga (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j2-sc-braga-benfica@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:SC Braga – Benfica (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j3-fc-porto-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:FC Porto – SC Braga (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j4-sc-braga-rio-ave@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:SC Braga – Rio Ave (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j5-sporting-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sporting – SC Braga (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j6-sc-braga-fc-famalicao@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:SC Braga – FC Famalicão (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j7-real-sc-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Real SC – SC Braga (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j8-sc-braga-casa-pia-ac@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:SC Braga – Casa Pia AC (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j9-estoril-praia-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Estoril Praia – SC Braga (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j10-sc-braga-vitoria-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:SC Braga – Vitória SC (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j11-benfica-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Benfica – SC Braga (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j12-sc-braga-fc-porto@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:SC Braga – FC Porto (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j13-rio-ave-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Rio Ave – SC Braga (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j14-sc-braga-sporting@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:SC Braga – Sporting (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j15-fc-famalicao-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:FC Famalicão – SC Braga (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j16-sc-braga-real-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:SC Braga – Real SC (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j17-casa-pia-ac-sc-braga@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Casa Pia AC – SC Braga (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-apuramento-j18-sc-braga-estoril-praia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:SC Braga – Estoril Praia (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

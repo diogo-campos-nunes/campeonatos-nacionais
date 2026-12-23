@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:FC Alverca · Sub-17 I Divisão
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j1-fc-alverca-vitoria-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:FC Alverca – Vitória FC (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j2-leixoes-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Leixões – FC Alverca (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j3-fc-alverca-pacos-de-ferreira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:FC Alverca – Paços de Ferreira (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j4-amora-fc-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Amora FC – FC Alverca (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j5-academica-oaf-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Académica OAF – FC Alverca (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j6-fc-alverca-torreense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:FC Alverca – Torreense (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j7-nacional-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nacional – FC Alverca (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j8-fc-alverca-feirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:FC Alverca – Feirense (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j9-beira-mar-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Beira-Mar – FC Alverca (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j10-vitoria-fc-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Vitória FC – FC Alverca (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j11-fc-alverca-leixoes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:FC Alverca – Leixões (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j12-pacos-de-ferreira-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Paços de Ferreira – FC Alverca (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j13-fc-alverca-amora-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:FC Alverca – Amora FC (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j14-fc-alverca-academica-oaf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:FC Alverca – Académica OAF (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j15-torreense-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Torreense – FC Alverca (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j16-fc-alverca-nacional@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:FC Alverca – Nacional (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j17-feirense-fc-alverca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:Feirense – FC Alverca (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-i-2627-manutencao-j18-fc-alverca-beira-mar@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:FC Alverca – Beira-Mar (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

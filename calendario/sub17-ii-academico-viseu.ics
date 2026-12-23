@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Académico Viseu · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j1-cd-gouveia-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:CD Gouveia – Académico Viseu (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j2-academico-viseu-academica-sf@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:Académico Viseu – Académica SF (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j3-academico-viseu-anca@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T110000
+DTEND:20270131T130000
+SUMMARY:Académico Viseu – Ançã (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j4-leiria-e-marrazes-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T150000
+DTEND:20270206T170000
+SUMMARY:Leiria e Marrazes – Académico Viseu (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j5-academico-viseu-cade@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T150000
+DTEND:20270221T170000
+SUMMARY:Académico Viseu – CADE (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j6-vitoria-sernache-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T150000
+DTEND:20270228T170000
+SUMMARY:Vitória Sernache – Académico Viseu (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j7-academico-viseu-taboeira@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:Académico Viseu – Taboeira (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j8-academico-viseu-cd-gouveia@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Académico Viseu – CD Gouveia (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j9-academica-sf-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:Académica SF – Académico Viseu (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j10-anca-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T110000
+DTEND:20270418T130000
+SUMMARY:Ançã – Académico Viseu (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j11-academico-viseu-leiria-e-marrazes@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T110000
+DTEND:20270425T130000
+SUMMARY:Académico Viseu – Leiria e Marrazes (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j12-cade-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:CADE – Académico Viseu (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j13-academico-viseu-vitoria-sernache@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:Académico Viseu – Vitória Sernache (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s3-j14-taboeira-academico-viseu@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Taboeira – Académico Viseu (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 3 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

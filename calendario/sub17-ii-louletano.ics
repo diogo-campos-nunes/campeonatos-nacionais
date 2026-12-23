@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Louletano · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j1-louletano-juventude-evora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:Louletano – Juventude Évora (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j2-aef-faro-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:AEF Faro – Louletano (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j3-louletano-farense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T110000
+DTEND:20270131T130000
+SUMMARY:Louletano – Farense (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j4-vasco-da-gama-sines-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T150000
+DTEND:20270206T170000
+SUMMARY:Vasco da Gama Sines – Louletano (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j5-louletano-ad-almada-2015@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T110000
+DTEND:20270221T130000
+SUMMARY:Louletano – AD Almada 2015 (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j6-louletano-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Louletano – Despertar SC (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j7-portimonense-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:Portimonense – Louletano (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j8-juventude-evora-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T150000
+DTEND:20270314T170000
+SUMMARY:Juventude Évora – Louletano (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j9-louletano-aef-faro@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:Louletano – AEF Faro (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j10-farense-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T110000
+DTEND:20270418T130000
+SUMMARY:Farense – Louletano (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j11-louletano-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T150000
+DTEND:20270425T170000
+SUMMARY:Louletano – Vasco da Gama Sines (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j12-ad-almada-2015-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:AD Almada 2015 – Louletano (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j13-despertar-sc-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:Despertar SC – Louletano (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j14-louletano-portimonense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Louletano – Portimonense (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

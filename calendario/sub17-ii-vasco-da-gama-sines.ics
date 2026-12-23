@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vasco da Gama Sines · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j1-ad-almada-2015-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T150000
+DTEND:20270110T170000
+SUMMARY:AD Almada 2015 – Vasco da Gama Sines (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j2-vasco-da-gama-sines-portimonense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T150000
+DTEND:20270124T170000
+SUMMARY:Vasco da Gama Sines – Portimonense (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j3-aef-faro-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T150000
+DTEND:20270131T170000
+SUMMARY:AEF Faro – Vasco da Gama Sines (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j4-vasco-da-gama-sines-louletano@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T150000
+DTEND:20270206T170000
+SUMMARY:Vasco da Gama Sines – Louletano (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j5-vasco-da-gama-sines-despertar-sc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T150000
+DTEND:20270221T170000
+SUMMARY:Vasco da Gama Sines – Despertar SC (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j6-juventude-evora-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Juventude Évora – Vasco da Gama Sines (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j7-vasco-da-gama-sines-farense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:Vasco da Gama Sines – Farense (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j8-vasco-da-gama-sines-ad-almada-2015@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Vasco da Gama Sines – AD Almada 2015 (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j9-portimonense-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T150000
+DTEND:20270404T170000
+SUMMARY:Portimonense – Vasco da Gama Sines (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j10-vasco-da-gama-sines-aef-faro@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T150000
+DTEND:20270418T170000
+SUMMARY:Vasco da Gama Sines – AEF Faro (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j11-louletano-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T150000
+DTEND:20270425T170000
+SUMMARY:Louletano – Vasco da Gama Sines (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j12-despertar-sc-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:Despertar SC – Vasco da Gama Sines (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j13-vasco-da-gama-sines-juventude-evora@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:Vasco da Gama Sines – Juventude Évora (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s5-j14-farense-vasco-da-gama-sines@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Farense – Vasco da Gama Sines (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 5 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

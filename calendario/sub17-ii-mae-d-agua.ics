@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mãe d'Água · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j1-fc-famalicao-b-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T150000
+DTEND:20270110T170000
+SUMMARY:FC Famalicão B – Mãe d'Água (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j2-mae-d-agua-avs@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:Mãe d'Água – AVS (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j3-moreirense-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T150000
+DTEND:20270131T170000
+SUMMARY:Moreirense – Mãe d'Água (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j4-mae-d-agua-fc-vizela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T150000
+DTEND:20270206T170000
+SUMMARY:Mãe d'Água – FC Vizela (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j5-vitoria-sc-b-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T150000
+DTEND:20270221T170000
+SUMMARY:Vitória SC B – Mãe d'Água (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j6-ad-limianos-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T150000
+DTEND:20270228T170000
+SUMMARY:AD Limianos – Mãe d'Água (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j7-mae-d-agua-santa-maria-fc@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T150000
+DTEND:20270307T170000
+SUMMARY:Mãe d'Água – Santa Maria FC (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j8-mae-d-agua-fc-famalicao-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T150000
+DTEND:20270314T170000
+SUMMARY:Mãe d'Água – FC Famalicão B (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j9-avs-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T150000
+DTEND:20270404T170000
+SUMMARY:AVS – Mãe d'Água (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j10-mae-d-agua-moreirense@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T110000
+DTEND:20270418T130000
+SUMMARY:Mãe d'Água – Moreirense (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j11-fc-vizela-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T150000
+DTEND:20270425T170000
+SUMMARY:FC Vizela – Mãe d'Água (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j12-mae-d-agua-vitoria-sc-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:Mãe d'Água – Vitória SC B (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j13-mae-d-agua-ad-limianos@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:Mãe d'Água – AD Limianos (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-s1-j14-santa-maria-fc-mae-d-agua@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Santa Maria FC – Mãe d'Água (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Manutenção e Descida · Série 1 · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

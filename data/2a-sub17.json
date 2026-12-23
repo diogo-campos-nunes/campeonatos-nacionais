@@ -1,455 +1,3246 @@
 {
-  "escalao": "Sub-17",
-  "epoca": "2026/27",
-  "equipas": [
-    {
-      "nome": "AD Sanjoanense",
-      "localizacao": "São João da Madeira",
-      "latitude": 40.897959,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2185_imgbank_1683026338.png"
-    },
-    {
-      "nome": "CD Tondela",
-      "localizacao": "Tondela",
-      "latitude": 40.511508,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4336_imgbank_1682585219.png"
-    },
-    {
-      "nome": "Farense",
-      "localizacao": "Faro",
-      "latitude": 37.023489,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10_imgbank_1682585361.png"
-    },
-    {
-      "nome": "Benfica B",
-      "localizacao": "Lisboa",
-      "latitude": 38.752736,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4_imgbank_1793643843.png"
-    },
-    {
-      "nome": "FC Famalicão B",
-      "localizacao": "Vila Nova de Famalicão",
-      "latitude": 41.37665638,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2175_imgbank_1682583693.png"
-    },
-    {
-      "nome": "FC Porto B",
-      "localizacao": "Porto",
-      "latitude": 41.161761,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/9_imgbank_1728921003.png"
-    },
-    {
-      "nome": "Est. Amadora",
-      "localizacao": "Amadora",
-      "latitude": 38.752062,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/253884_imgbank_1755880629.png"
-    },
-    {
-      "nome": "Moreirense",
-      "localizacao": "Moreira de Cónegos",
-      "latitude": 41.378076,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6_imgbank_1757064961.png"
-    },
-    {
-      "nome": "UD Oliveirense",
-      "localizacao": "Oliveira de Azeméis",
-      "latitude": 40.831385,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2199_imgbank_1682588053.png"
-    },
-    {
-      "nome": "Rio Ave B",
-      "localizacao": "Vila do Conde",
-      "latitude": 41.362374,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/31_imgbank_1682584600.png"
-    },
-    {
-      "nome": "SC Braga B",
-      "localizacao": "Braga",
-      "latitude": 41.562564,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15_imgbank_1795432086.png"
-    },
-    {
-      "nome": "FC Vizela",
-      "localizacao": "Vizela",
-      "latitude": 41.376411,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2197_imgbank_1682583338.png"
-    },
-    {
-      "nome": "Vitória SC B",
-      "localizacao": "Guimarães",
-      "latitude": 41.445429,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/18_imgbank_1691672368.png"
-    },
-    {
-      "nome": "Gil Vicente",
-      "localizacao": "Barcelos",
-      "latitude": 41.531884,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/11_imgbank_1682582593.png"
-    },
-    {
-      "nome": "SC Espinho",
-      "localizacao": "Espinho",
-      "latitude": 40.992189,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1175_imgbank.png"
-    },
-    {
-      "nome": "FC Penafiel",
-      "localizacao": "Penafiel",
-      "latitude": 41.21163,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/30_imgbank_1682588497.png"
-    },
-    {
-      "nome": "Lusitânia de Lourosa",
-      "localizacao": "Lourosa",
-      "latitude": 40.987578,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3599_imgbank_1683304198.png"
-    },
-    {
-      "nome": "Boavista FC",
-      "localizacao": "Porto",
-      "latitude": 41.162385,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5_imgbank_1683106885.png"
-    },
-    {
-      "nome": "CADE",
-      "localizacao": "Entroncamento",
-      "latitude": 39.476594,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/7944_imgbank.png"
-    },
-    {
-      "nome": "Leiria e Marrazes",
-      "localizacao": "Leiria",
-      "latitude": 39.765091,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6740_imgbank_1774442206.png"
-    },
-    {
-      "nome": "UD Leiria",
-      "localizacao": "Leiria",
-      "latitude": 39.749603,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/17_imgbank_1721993809.png"
-    },
-    {
-      "nome": "Ançã",
-      "localizacao": "Ançã",
-      "latitude": 40.2697,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6491_imgbank.png"
-    },
-    {
-      "nome": "Belenenses",
-      "localizacao": "Lisboa",
-      "latitude": 38.704033,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3_imgbank_1682589777.png"
-    },
-    {
-      "nome": "Ac. Santarém",
-      "localizacao": "Santarém",
-      "latitude": 39.2345915,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10033_imgbank.png"
-    },
-    {
-      "nome": "Sporting B",
-      "localizacao": "Lisboa",
-      "latitude": 38.7622,
-      "equipaB": true,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/16_imgbank_1783931463.png"
-    },
-    {
-      "nome": "Vasco da Gama Sines",
-      "localizacao": "Sines",
-      "latitude": 37.955258,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3670_imgbank_1759490758.png"
-    },
-    {
-      "nome": "Portimonense",
-      "localizacao": "Portimão",
-      "latitude": 37.137535,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/33_imgbank_1773676628.png"
-    },
-    {
-      "nome": "Louletano",
-      "localizacao": "Loulé",
-      "latitude": 37.137975,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3596_imgbank_1719413637.png"
-    },
-    {
-      "nome": "Juventude Évora",
-      "localizacao": "Évora",
-      "latitude": 38.56104,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3594_imgbank_1758120831.png"
-    },
-    {
-      "nome": "Caldas SC",
-      "localizacao": "Caldas da Rainha",
-      "latitude": 39.406998,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2182_imgbank_1683026695.png"
-    },
-    {
-      "nome": "Despertar SC",
-      "localizacao": "Beja",
-      "latitude": 38.012025,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/8139_imgbank_1789980990.png"
-    },
-    {
-      "nome": "Académico Viseu",
-      "localizacao": "Viseu",
-      "latitude": 40.659449,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2181_imgbank_1762193325.png"
-    },
-    {
-      "nome": "Académica SF",
-      "localizacao": "Coimbra",
-      "latitude": 40.227197,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/19_imgbank_1752061481.png"
-    },
-    {
-      "nome": "Borbense",
-      "localizacao": "Borba",
-      "latitude": 38.804646,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/88/5688_logo_borbense.jpg"
-    },
-    {
-      "nome": "CD Gouveia",
-      "localizacao": "Gouveia",
-      "latitude": 40.4929851,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4344_imgbank.png"
-    },
-    {
-      "nome": "AD Oeiras",
-      "localizacao": "Oeiras",
-      "latitude": 38.69483,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3936_imgbank_1793989132.png"
-    },
-    {
-      "nome": "Arronches e Benfica",
-      "localizacao": "Arronches",
-      "latitude": 39.121134,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/8054_imgbank_1683210257.png"
-    },
-    {
-      "nome": "SL Cartaxo",
-      "localizacao": "Cartaxo",
-      "latitude": 39.161234,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3949_imgbank.png"
-    },
-    {
-      "nome": "AD Almada 2015",
-      "localizacao": "Almada",
-      "latitude": 38.666391,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/75/102975_logo_ad_almada_2015_20231130075911.png"
-    },
-    {
-      "nome": "AD Limianos",
-      "localizacao": "Ponte de Lima",
-      "latitude": 41.755525,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5681_imgbank_1791378733.png"
-    },
-    {
-      "nome": "Diogo Cão",
-      "localizacao": "Vila Real",
-      "latitude": 41.300976,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/69/7969_logo_diogo_cao.png"
-    },
-    {
-      "nome": "Santa Maria FC",
-      "localizacao": "Barcelos",
-      "latitude": 41.558854,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3646_imgbank.png"
-    },
-    {
-      "nome": "Mãe d'Água",
-      "localizacao": "Bragança",
-      "latitude": 41.811186,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6790_imgbank.png"
-    },
-    {
-      "nome": "AEF Faro",
-      "localizacao": "Faro",
-      "latitude": 37.0194,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/96556_imgbank.png"
-    },
-    {
-      "nome": "AVS",
-      "localizacao": "Santo Tirso",
-      "latitude": 41.36937,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/296012_imgbank_1730118268.png"
-    },
-    {
-      "nome": "Vitória Sernache",
-      "localizacao": "Cernache do Bonjardim",
-      "latitude": 39.806931,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5659_imgbank_1760445960.png"
-    },
-    {
-      "nome": "Marítimo",
-      "localizacao": "Madeira (aeroporto Lisboa)",
-      "latitude": 38.780211,
-      "equipaB": false,
-      "ilhas": true,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/12_imgbank_1682583249.png"
-    },
-    {
-      "nome": "Taboeira",
-      "localizacao": "Aveiro",
-      "latitude": 40.652806,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15911_imgbank.png"
-    }
-  ],
-  "fases": {
-    "nota": "Resultados da 1.ª fase a 06/12/2026 (zerozero). 4 equipas B em 1.º lugar: só passam 3, sai a que tem menos pontos (Sporting B) e entra o seguinte da mesma série, como a FPF fez no Sub-15.",
-    "sobem": 3,
-    "apurados": [
-      {
-        "nome": "SC Braga B",
-        "origem": "1.º Série A · 30 pts"
-      },
-      {
-        "nome": "Gil Vicente",
-        "origem": "2.º Série A · 27 pts"
-      },
-      {
-        "nome": "FC Porto B",
-        "origem": "1.º Série B · 31 pts"
-      },
-      {
-        "nome": "CD Tondela",
-        "origem": "2.º Série B · 25 pts"
-      },
-      {
-        "nome": "UD Leiria",
-        "origem": "2.º Série C · 25 pts"
-      },
-      {
-        "nome": "Ac. Santarém",
-        "origem": "3.º Série C · 23 pts · entra pela regra das equipas B"
-      },
-      {
-        "nome": "Benfica B",
-        "origem": "1.º Série D · 30 pts"
-      },
-      {
-        "nome": "Belenenses",
-        "origem": "2.º Série D · 25 pts"
-      }
-    ],
-    "foraDoApuramento": [
-      {
-        "nome": "Sporting B",
-        "origem": "1.º Série C · 29 pts · fica de fora: 4 equipas B em 1.º, só passam 3 e é a que tem menos pontos"
-      }
-    ],
-    "ilhasDiretas": [
-      {
-        "nome": "CF Andorinha",
-        "localizacao": "Funchal (Madeira)",
-        "origem": "Madeira · campeão regional",
-        "ilhas": true,
-        "latitude": null,
-        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/11394_imgbank.png"
-      },
-      {
-        "nome": "Santa Clara",
-        "localizacao": "Ponta Delgada (Açores)",
-        "origem": "Açores · campeão de Ponta Delgada",
-        "ilhas": true,
-        "latitude": null,
-        "logo": "https://cdn-img.staticzz.com/img/logos/equipas/32_imgbank_1720775732.png"
-      }
-    ],
-    "notas": [
-      "Confirmado: as 5 séries da manutenção e os 8 apurados do continente que o zerozero já publicou (18/12) são iguais aos do site, incluindo a entrada da Ac. Santarém no lugar do Sporting B."
-    ]
+ "escalao": "Sub-17",
+ "epoca": "2026/27",
+ "equipas": [
+  {
+   "nome": "AD Sanjoanense",
+   "localizacao": "São João da Madeira",
+   "latitude": 40.897959,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2185_imgbank_1683026338.png"
+  },
+  {
+   "nome": "CD Tondela",
+   "localizacao": "Tondela",
+   "latitude": 40.511508,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4336_imgbank_1682585219.png"
+  },
+  {
+   "nome": "Farense",
+   "localizacao": "Faro",
+   "latitude": 37.023489,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10_imgbank_1682585361.png"
+  },
+  {
+   "nome": "Benfica B",
+   "localizacao": "Lisboa",
+   "latitude": 38.752736,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4_imgbank_1793643843.png"
+  },
+  {
+   "nome": "FC Famalicão B",
+   "localizacao": "Vila Nova de Famalicão",
+   "latitude": 41.37665638,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2175_imgbank_1682583693.png"
+  },
+  {
+   "nome": "FC Porto B",
+   "localizacao": "Porto",
+   "latitude": 41.161761,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/9_imgbank_1728921003.png"
+  },
+  {
+   "nome": "Est. Amadora",
+   "localizacao": "Amadora",
+   "latitude": 38.752062,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/253884_imgbank_1755880629.png"
+  },
+  {
+   "nome": "Moreirense",
+   "localizacao": "Moreira de Cónegos",
+   "latitude": 41.378076,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6_imgbank_1757064961.png"
+  },
+  {
+   "nome": "UD Oliveirense",
+   "localizacao": "Oliveira de Azeméis",
+   "latitude": 40.831385,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2199_imgbank_1682588053.png"
+  },
+  {
+   "nome": "Rio Ave B",
+   "localizacao": "Vila do Conde",
+   "latitude": 41.362374,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/31_imgbank_1682584600.png"
+  },
+  {
+   "nome": "SC Braga B",
+   "localizacao": "Braga",
+   "latitude": 41.562564,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15_imgbank_1795432086.png"
+  },
+  {
+   "nome": "FC Vizela",
+   "localizacao": "Vizela",
+   "latitude": 41.376411,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2197_imgbank_1682583338.png"
+  },
+  {
+   "nome": "Vitória SC B",
+   "localizacao": "Guimarães",
+   "latitude": 41.445429,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/18_imgbank_1691672368.png"
+  },
+  {
+   "nome": "Gil Vicente",
+   "localizacao": "Barcelos",
+   "latitude": 41.531884,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/11_imgbank_1682582593.png"
+  },
+  {
+   "nome": "SC Espinho",
+   "localizacao": "Espinho",
+   "latitude": 40.992189,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1175_imgbank.png"
+  },
+  {
+   "nome": "FC Penafiel",
+   "localizacao": "Penafiel",
+   "latitude": 41.21163,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/30_imgbank_1682588497.png"
+  },
+  {
+   "nome": "Lusitânia de Lourosa",
+   "localizacao": "Lourosa",
+   "latitude": 40.987578,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3599_imgbank_1683304198.png"
+  },
+  {
+   "nome": "Boavista FC",
+   "localizacao": "Porto",
+   "latitude": 41.162385,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5_imgbank_1683106885.png"
+  },
+  {
+   "nome": "CADE",
+   "localizacao": "Entroncamento",
+   "latitude": 39.476594,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/7944_imgbank.png"
+  },
+  {
+   "nome": "Leiria e Marrazes",
+   "localizacao": "Leiria",
+   "latitude": 39.765091,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6740_imgbank_1774442206.png"
+  },
+  {
+   "nome": "UD Leiria",
+   "localizacao": "Leiria",
+   "latitude": 39.749603,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/17_imgbank_1721993809.png"
+  },
+  {
+   "nome": "Ançã",
+   "localizacao": "Ançã",
+   "latitude": 40.2697,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6491_imgbank.png"
+  },
+  {
+   "nome": "Belenenses",
+   "localizacao": "Lisboa",
+   "latitude": 38.704033,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3_imgbank_1682589777.png"
+  },
+  {
+   "nome": "Ac. Santarém",
+   "localizacao": "Santarém",
+   "latitude": 39.2345915,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10033_imgbank.png"
+  },
+  {
+   "nome": "Sporting B",
+   "localizacao": "Lisboa",
+   "latitude": 38.7622,
+   "equipaB": true,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/16_imgbank_1783931463.png"
+  },
+  {
+   "nome": "Vasco da Gama Sines",
+   "localizacao": "Sines",
+   "latitude": 37.955258,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3670_imgbank_1759490758.png"
+  },
+  {
+   "nome": "Portimonense",
+   "localizacao": "Portimão",
+   "latitude": 37.137535,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/33_imgbank_1773676628.png"
+  },
+  {
+   "nome": "Louletano",
+   "localizacao": "Loulé",
+   "latitude": 37.137975,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3596_imgbank_1719413637.png"
+  },
+  {
+   "nome": "Juventude Évora",
+   "localizacao": "Évora",
+   "latitude": 38.56104,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3594_imgbank_1758120831.png"
+  },
+  {
+   "nome": "Caldas SC",
+   "localizacao": "Caldas da Rainha",
+   "latitude": 39.406998,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2182_imgbank_1683026695.png"
+  },
+  {
+   "nome": "Despertar SC",
+   "localizacao": "Beja",
+   "latitude": 38.012025,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/8139_imgbank_1789980990.png"
+  },
+  {
+   "nome": "Académico Viseu",
+   "localizacao": "Viseu",
+   "latitude": 40.659449,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2181_imgbank_1762193325.png"
+  },
+  {
+   "nome": "Académica SF",
+   "localizacao": "Coimbra",
+   "latitude": 40.227197,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/19_imgbank_1752061481.png"
+  },
+  {
+   "nome": "Borbense",
+   "localizacao": "Borba",
+   "latitude": 38.804646,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/88/5688_logo_borbense.jpg"
+  },
+  {
+   "nome": "CD Gouveia",
+   "localizacao": "Gouveia",
+   "latitude": 40.4929851,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4344_imgbank.png"
+  },
+  {
+   "nome": "AD Oeiras",
+   "localizacao": "Oeiras",
+   "latitude": 38.69483,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3936_imgbank_1793989132.png"
+  },
+  {
+   "nome": "Arronches e Benfica",
+   "localizacao": "Arronches",
+   "latitude": 39.121134,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/8054_imgbank_1683210257.png"
+  },
+  {
+   "nome": "SL Cartaxo",
+   "localizacao": "Cartaxo",
+   "latitude": 39.161234,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3949_imgbank.png"
+  },
+  {
+   "nome": "AD Almada 2015",
+   "localizacao": "Almada",
+   "latitude": 38.666391,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/75/102975_logo_ad_almada_2015_20231130075911.png"
+  },
+  {
+   "nome": "AD Limianos",
+   "localizacao": "Ponte de Lima",
+   "latitude": 41.755525,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5681_imgbank_1791378733.png"
+  },
+  {
+   "nome": "Diogo Cão",
+   "localizacao": "Vila Real",
+   "latitude": 41.300976,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/69/7969_logo_diogo_cao.png"
+  },
+  {
+   "nome": "Santa Maria FC",
+   "localizacao": "Barcelos",
+   "latitude": 41.558854,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3646_imgbank.png"
+  },
+  {
+   "nome": "Mãe d'Água",
+   "localizacao": "Bragança",
+   "latitude": 41.811186,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/6790_imgbank.png"
+  },
+  {
+   "nome": "AEF Faro",
+   "localizacao": "Faro",
+   "latitude": 37.0194,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/96556_imgbank.png"
+  },
+  {
+   "nome": "AVS",
+   "localizacao": "Santo Tirso",
+   "latitude": 41.36937,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/296012_imgbank_1730118268.png"
+  },
+  {
+   "nome": "Vitória Sernache",
+   "localizacao": "Cernache do Bonjardim",
+   "latitude": 39.806931,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5659_imgbank_1760445960.png"
+  },
+  {
+   "nome": "Marítimo",
+   "localizacao": "Madeira (aeroporto Lisboa)",
+   "latitude": 38.780211,
+   "equipaB": false,
+   "ilhas": true,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/12_imgbank_1682583249.png"
+  },
+  {
+   "nome": "Taboeira",
+   "localizacao": "Aveiro",
+   "latitude": 40.652806,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15911_imgbank.png"
   }
+ ],
+ "fases": {
+  "nota": "Resultados da 1.ª fase a 06/12/2026 (zerozero). 4 equipas B em 1.º lugar: só passam 3, sai a que tem menos pontos (Sporting B) e entra o seguinte da mesma série, como a FPF fez no Sub-15.",
+  "sobem": 3,
+  "apurados": [
+   {
+    "nome": "SC Braga B",
+    "origem": "1.º Série A · 30 pts"
+   },
+   {
+    "nome": "Gil Vicente",
+    "origem": "2.º Série A · 27 pts"
+   },
+   {
+    "nome": "FC Porto B",
+    "origem": "1.º Série B · 31 pts"
+   },
+   {
+    "nome": "CD Tondela",
+    "origem": "2.º Série B · 25 pts"
+   },
+   {
+    "nome": "UD Leiria",
+    "origem": "2.º Série C · 25 pts"
+   },
+   {
+    "nome": "Ac. Santarém",
+    "origem": "3.º Série C · 23 pts · entra pela regra das equipas B"
+   },
+   {
+    "nome": "Benfica B",
+    "origem": "1.º Série D · 30 pts"
+   },
+   {
+    "nome": "Belenenses",
+    "origem": "2.º Série D · 25 pts"
+   }
+  ],
+  "foraDoApuramento": [
+   {
+    "nome": "Sporting B",
+    "origem": "1.º Série C · 29 pts · fica de fora: 4 equipas B em 1.º, só passam 3 e é a que tem menos pontos"
+   }
+  ],
+  "ilhasDiretas": [
+   {
+    "nome": "CF Andorinha",
+    "localizacao": "Funchal (Madeira)",
+    "origem": "Madeira · campeão regional",
+    "ilhas": true,
+    "latitude": null,
+    "logo": "https://cdn-img.staticzz.com/img/logos/equipas/11394_imgbank.png"
+   },
+   {
+    "nome": "Santa Clara",
+    "localizacao": "Ponta Delgada (Açores)",
+    "origem": "Açores · campeão de Ponta Delgada",
+    "ilhas": true,
+    "latitude": null,
+    "logo": "https://cdn-img.staticzz.com/img/logos/equipas/32_imgbank_1720775732.png"
+   }
+  ],
+  "notas": [
+   "Confirmado: os 10 do Apuramento e as 5 séries da manutenção são os oficiais (no zerozero chamam-se Série 1 a 5). Para ver os jogos, carrega em «Calendário» ou toca num clube."
+  ],
+  "calendario": {
+   "prefixo": "sub17-ii",
+   "comHoras": true,
+   "fonte": "zerozero, a 23/12/2026",
+   "grupos": [
+    {
+     "id": "apuramento",
+     "nome": "Apuramento",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "FC Porto B",
+         "Gil Vicente",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "Benfica B",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Braga B",
+         "UD Leiria",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "UD Leiria",
+         "Belenenses",
+         null,
+         "11:00"
+        ],
+        [
+         "Gil Vicente",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "SC Braga B",
+         null,
+         "12:00"
+        ],
+        [
+         "Ac. Santarém",
+         "FC Porto B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "Benfica B",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "FC Porto B",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Leiria",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Braga B",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "Gil Vicente",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Gil Vicente",
+         "SC Braga B",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "UD Leiria",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "Belenenses",
+         null,
+         "12:00"
+        ],
+        [
+         "Ac. Santarém",
+         "CD Tondela",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "SC Braga B",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "FC Porto B",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "CF Andorinha",
+         null,
+         "12:00"
+        ],
+        [
+         "UD Leiria",
+         "Gil Vicente",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Ac. Santarém",
+         "UD Leiria",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "SC Braga B",
+         null,
+         "11:00"
+        ],
+        [
+         "Benfica B",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "Belenenses",
+         null,
+         "11:00"
+        ],
+        [
+         "Gil Vicente",
+         "Santa Clara",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "SC Braga B",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "Gil Vicente",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "Ac. Santarém",
+         null,
+         "12:00"
+        ],
+        [
+         "UD Leiria",
+         "FC Porto B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Benfica B",
+         "UD Leiria",
+         null,
+         "11:00"
+        ],
+        [
+         "Ac. Santarém",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "Gil Vicente",
+         null,
+         "15:00"
+        ],
+        [
+         "CD Tondela",
+         "SC Braga B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Gil Vicente",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Leiria",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "FC Porto B",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "Benfica B",
+         null,
+         "12:00"
+        ],
+        [
+         "SC Braga B",
+         "Belenenses",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Gil Vicente",
+         "FC Porto B",
+         null,
+         "11:00"
+        ],
+        [
+         "Ac. Santarém",
+         "Belenenses",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "CD Tondela",
+         null,
+         "12:00"
+        ],
+        [
+         "UD Leiria",
+         "SC Braga B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Belenenses",
+         "UD Leiria",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Braga B",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "Benfica B",
+         "Gil Vicente",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Gil Vicente",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "Ac. Santarém",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "SC Braga B",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "UD Leiria",
+         null,
+         "12:00"
+        ],
+        [
+         "FC Porto B",
+         "Belenenses",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-01",
+       "jogos": [
+        [
+         "SC Braga B",
+         "Gil Vicente",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "Benfica B",
+         "FC Porto B",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Leiria",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Ac. Santarém",
+         "SC Braga B",
+         "2027-05-09",
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "Benfica B",
+         "Belenenses",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "Gil Vicente",
+         "UD Leiria",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 15,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "UD Leiria",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Braga B",
+         "FC Porto B",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "Benfica B",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "Gil Vicente",
+         null,
+         "12:00"
+        ]
+       ]
+      },
+      {
+       "j": 16,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "Benfica B",
+         "SC Braga B",
+         null,
+         "11:00"
+        ],
+        [
+         "Gil Vicente",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "Ac. Santarém",
+         "Santa Clara",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "UD Leiria",
+         null,
+         "15:00"
+        ],
+        [
+         "CD Tondela",
+         "Belenenses",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 17,
+       "data": "2027-06-06",
+       "jogos": [
+        [
+         "SC Braga B",
+         "CD Tondela",
+         null,
+         "11:00"
+        ],
+        [
+         "CF Andorinha",
+         "Ac. Santarém",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Clara",
+         "FC Porto B",
+         null,
+         "12:00"
+        ],
+        [
+         "Gil Vicente",
+         "Belenenses",
+         null,
+         "15:00"
+        ],
+        [
+         "UD Leiria",
+         "Benfica B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 18,
+       "data": "2027-06-13",
+       "jogos": [
+        [
+         "Ac. Santarém",
+         "Gil Vicente",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Tondela",
+         "UD Leiria",
+         null,
+         "11:00"
+        ],
+        [
+         "Belenenses",
+         "SC Braga B",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Porto B",
+         "CF Andorinha",
+         null,
+         "11:00"
+        ],
+        [
+         "Benfica B",
+         "Santa Clara",
+         null,
+         "11:00"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "nome": "Série 1",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Moreirense",
+         "FC Vizela",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "Vitória SC B",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Limianos",
+         "Santa Maria FC",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "Mãe d'Água",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "FC Vizela",
+         "AD Limianos",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória SC B",
+         "Moreirense",
+         null,
+         "11:00"
+        ],
+        [
+         "Mãe d'Água",
+         "AVS",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Maria FC",
+         "FC Famalicão B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "FC Vizela",
+         "Vitória SC B",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "Santa Maria FC",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Limianos",
+         "FC Famalicão B",
+         null,
+         "11:00"
+        ],
+        [
+         "Moreirense",
+         "Mãe d'Água",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Vitória SC B",
+         "AD Limianos",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Maria FC",
+         "Moreirense",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "AVS",
+         null,
+         "11:00"
+        ],
+        [
+         "Mãe d'Água",
+         "FC Vizela",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "FC Vizela",
+         "Santa Maria FC",
+         null,
+         "11:00"
+        ],
+        [
+         "Moreirense",
+         "FC Famalicão B",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Limianos",
+         "AVS",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória SC B",
+         "Mãe d'Água",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Santa Maria FC",
+         "Vitória SC B",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "FC Vizela",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "Moreirense",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Limianos",
+         "Mãe d'Água",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Vitória SC B",
+         "FC Famalicão B",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Vizela",
+         "AVS",
+         null,
+         "11:00"
+        ],
+        [
+         "Moreirense",
+         "AD Limianos",
+         null,
+         "11:00"
+        ],
+        [
+         "Mãe d'Água",
+         "Santa Maria FC",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "FC Vizela",
+         "Moreirense",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória SC B",
+         "AVS",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Maria FC",
+         "AD Limianos",
+         null,
+         "11:00"
+        ],
+        [
+         "Mãe d'Água",
+         "FC Famalicão B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "AD Limianos",
+         "FC Vizela",
+         null,
+         "11:00"
+        ],
+        [
+         "Moreirense",
+         "Vitória SC B",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "Santa Maria FC",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "Mãe d'Água",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Vitória SC B",
+         "FC Vizela",
+         null,
+         "11:00"
+        ],
+        [
+         "Mãe d'Água",
+         "Moreirense",
+         null,
+         "11:00"
+        ],
+        [
+         "Santa Maria FC",
+         "AVS",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "AD Limianos",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "AD Limianos",
+         "Vitória SC B",
+         null,
+         "11:00"
+        ],
+        [
+         "Moreirense",
+         "Santa Maria FC",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "FC Famalicão B",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Vizela",
+         "Mãe d'Água",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Santa Maria FC",
+         "FC Vizela",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "Moreirense",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "AD Limianos",
+         null,
+         "11:00"
+        ],
+        [
+         "Mãe d'Água",
+         "Vitória SC B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "Mãe d'Água",
+         "AD Limianos",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória SC B",
+         "Santa Maria FC",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Vizela",
+         "FC Famalicão B",
+         null,
+         "11:00"
+        ],
+        [
+         "Moreirense",
+         "AVS",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "Santa Maria FC",
+         "Mãe d'Água",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Famalicão B",
+         "Vitória SC B",
+         null,
+         "11:00"
+        ],
+        [
+         "AVS",
+         "FC Vizela",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Limianos",
+         "Moreirense",
+         null,
+         "11:00"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "nome": "Série 2",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "AD Sanjoanense",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "Boavista FC",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "FC Penafiel",
+         "Boavista FC",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Espinho",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ],
+        [
+         "Diogo Cão",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Oliveirense",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "FC Penafiel",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Sanjoanense",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ],
+        [
+         "Boavista FC",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "SC Espinho",
+         "Boavista FC",
+         null,
+         "11:00"
+        ],
+        [
+         "Diogo Cão",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Oliveirense",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "SC Espinho",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Penafiel",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Sanjoanense",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ],
+        [
+         "Boavista FC",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Boavista FC",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Oliveirense",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Diogo Cão",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Espinho",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Penafiel",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Sanjoanense",
+         "Boavista FC",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "FC Penafiel",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Espinho",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ],
+        [
+         "Diogo Cão",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Oliveirense",
+         "Boavista FC",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Boavista FC",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Sanjoanense",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "SC Espinho",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "Diogo Cão",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Oliveirense",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "Boavista FC",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Boavista FC",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Penafiel",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Sanjoanense",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Diogo Cão",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "UD Oliveirense",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "Boavista FC",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "Diogo Cão",
+         "Boavista FC",
+         null,
+         "11:00"
+        ],
+        [
+         "SC Espinho",
+         "UD Oliveirense",
+         null,
+         "11:00"
+        ],
+        [
+         "FC Penafiel",
+         "Lusitânia de Lourosa",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Sanjoanense",
+         "Rio Ave B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "UD Oliveirense",
+         "Diogo Cão",
+         null,
+         "11:00"
+        ],
+        [
+         "Lusitânia de Lourosa",
+         "SC Espinho",
+         null,
+         "11:00"
+        ],
+        [
+         "Rio Ave B",
+         "FC Penafiel",
+         null,
+         "11:00"
+        ],
+        [
+         "Boavista FC",
+         "AD Sanjoanense",
+         null,
+         "11:00"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "nome": "Série 3",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "CD Gouveia",
+         "Académico Viseu",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória Sernache",
+         "Leiria e Marrazes",
+         null,
+         "11:00"
+        ],
+        [
+         "Académica SF",
+         "CADE",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Académico Viseu",
+         "Académica SF",
+         null,
+         "11:00"
+        ],
+        [
+         "Ançã",
+         "CD Gouveia",
+         null,
+         "11:00"
+        ],
+        [
+         "Leiria e Marrazes",
+         "Taboeira",
+         null,
+         "11:00"
+        ],
+        [
+         "CADE",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "Académico Viseu",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "CADE",
+         null,
+         "11:00"
+        ],
+        [
+         "Académica SF",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Gouveia",
+         "Leiria e Marrazes",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Ançã",
+         "Académica SF",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória Sernache",
+         "Taboeira",
+         null,
+         "11:00"
+        ],
+        [
+         "Leiria e Marrazes",
+         "Académico Viseu",
+         null,
+         "15:00"
+        ],
+        [
+         "CADE",
+         "CD Gouveia",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Ançã",
+         "Leiria e Marrazes",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Gouveia",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ],
+        [
+         "Académica SF",
+         "Taboeira",
+         null,
+         "11:00"
+        ],
+        [
+         "Académico Viseu",
+         "CADE",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Académica SF",
+         "Leiria e Marrazes",
+         null,
+         "11:00"
+        ],
+        [
+         "CADE",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "CD Gouveia",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória Sernache",
+         "Académico Viseu",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Leiria e Marrazes",
+         "CADE",
+         null,
+         "11:00"
+        ],
+        [
+         "Ançã",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ],
+        [
+         "Académico Viseu",
+         "Taboeira",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Gouveia",
+         "Académica SF",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Académico Viseu",
+         "CD Gouveia",
+         null,
+         "11:00"
+        ],
+        [
+         "Ançã",
+         "Taboeira",
+         null,
+         "11:00"
+        ],
+        [
+         "Leiria e Marrazes",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ],
+        [
+         "CADE",
+         "Académica SF",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Académica SF",
+         "Académico Viseu",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Gouveia",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "Leiria e Marrazes",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória Sernache",
+         "CADE",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Ançã",
+         "Académico Viseu",
+         null,
+         "11:00"
+        ],
+        [
+         "CADE",
+         "Taboeira",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória Sernache",
+         "Académica SF",
+         null,
+         "11:00"
+        ],
+        [
+         "Leiria e Marrazes",
+         "CD Gouveia",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Académica SF",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Académico Viseu",
+         "Leiria e Marrazes",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Gouveia",
+         "CADE",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Leiria e Marrazes",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "Académica SF",
+         null,
+         "11:00"
+        ],
+        [
+         "CADE",
+         "Académico Viseu",
+         null,
+         "15:00"
+        ],
+        [
+         "Vitória Sernache",
+         "CD Gouveia",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "Leiria e Marrazes",
+         "Académica SF",
+         null,
+         "11:00"
+        ],
+        [
+         "Ançã",
+         "CADE",
+         null,
+         "11:00"
+        ],
+        [
+         "Académico Viseu",
+         "Vitória Sernache",
+         null,
+         "11:00"
+        ],
+        [
+         "CD Gouveia",
+         "Taboeira",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "CADE",
+         "Leiria e Marrazes",
+         null,
+         "11:00"
+        ],
+        [
+         "Vitória Sernache",
+         "Ançã",
+         null,
+         "11:00"
+        ],
+        [
+         "Taboeira",
+         "Académico Viseu",
+         null,
+         "11:00"
+        ],
+        [
+         "Académica SF",
+         "CD Gouveia",
+         null,
+         "11:00"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "nome": "Série 4",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Est. Amadora",
+         "SL Cartaxo",
+         null,
+         "11:00"
+        ],
+        [
+         "Caldas SC",
+         "AD Oeiras",
+         null,
+         "11:00"
+        ],
+        [
+         "Borbense",
+         "Arronches e Benfica",
+         null,
+         "11:00"
+        ],
+        [
+         "Sporting B",
+         "Marítimo",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "SL Cartaxo",
+         "Sporting B",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Oeiras",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ],
+        [
+         "Marítimo",
+         "Borbense",
+         null,
+         "11:00"
+        ],
+        [
+         "Arronches e Benfica",
+         "Caldas SC",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "SL Cartaxo",
+         "AD Oeiras",
+         null,
+         "11:00"
+        ],
+        [
+         "Caldas SC",
+         "Marítimo",
+         null,
+         "11:00"
+        ],
+        [
+         "Sporting B",
+         "Borbense",
+         null,
+         "11:00"
+        ],
+        [
+         "Est. Amadora",
+         "Arronches e Benfica",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Borbense",
+         "Caldas SC",
+         "2027-02-05",
+         "15:00"
+        ],
+        [
+         "AD Oeiras",
+         "Sporting B",
+         null,
+         "11:00"
+        ],
+        [
+         "Marítimo",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ],
+        [
+         "Arronches e Benfica",
+         "SL Cartaxo",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Est. Amadora",
+         "Borbense",
+         "2027-02-20",
+         "15:00"
+        ],
+        [
+         "SL Cartaxo",
+         "Marítimo",
+         null,
+         "11:00"
+        ],
+        [
+         "Sporting B",
+         "Caldas SC",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Oeiras",
+         "Arronches e Benfica",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Marítimo",
+         "AD Oeiras",
+         null,
+         "11:00"
+        ],
+        [
+         "Caldas SC",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ],
+        [
+         "Sporting B",
+         "Arronches e Benfica",
+         null,
+         "15:00"
+        ],
+        [
+         "Borbense",
+         "SL Cartaxo",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Arronches e Benfica",
+         "Marítimo",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Oeiras",
+         "Borbense",
+         null,
+         "11:00"
+        ],
+        [
+         "SL Cartaxo",
+         "Caldas SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Est. Amadora",
+         "Sporting B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "SL Cartaxo",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Oeiras",
+         "Caldas SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Arronches e Benfica",
+         "Borbense",
+         null,
+         "11:00"
+        ],
+        [
+         "Marítimo",
+         "Sporting B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Sporting B",
+         "SL Cartaxo",
+         null,
+         "11:00"
+        ],
+        [
+         "Est. Amadora",
+         "AD Oeiras",
+         null,
+         "11:00"
+        ],
+        [
+         "Borbense",
+         "Marítimo",
+         null,
+         "11:00"
+        ],
+        [
+         "Caldas SC",
+         "Arronches e Benfica",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "AD Oeiras",
+         "SL Cartaxo",
+         null,
+         "11:00"
+        ],
+        [
+         "Arronches e Benfica",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ],
+        [
+         "Marítimo",
+         "Caldas SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Borbense",
+         "Sporting B",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Caldas SC",
+         "Borbense",
+         "2027-04-24",
+         "15:00"
+        ],
+        [
+         "Sporting B",
+         "AD Oeiras",
+         null,
+         "11:00"
+        ],
+        [
+         "Est. Amadora",
+         "Marítimo",
+         null,
+         "11:00"
+        ],
+        [
+         "SL Cartaxo",
+         "Arronches e Benfica",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Marítimo",
+         "SL Cartaxo",
+         null,
+         "11:00"
+        ],
+        [
+         "Borbense",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ],
+        [
+         "Caldas SC",
+         "Sporting B",
+         null,
+         "11:00"
+        ],
+        [
+         "Arronches e Benfica",
+         "AD Oeiras",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "AD Oeiras",
+         "Marítimo",
+         null,
+         "11:00"
+        ],
+        [
+         "SL Cartaxo",
+         "Borbense",
+         null,
+         "11:00"
+        ],
+        [
+         "Est. Amadora",
+         "Caldas SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Arronches e Benfica",
+         "Sporting B",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "Marítimo",
+         "Arronches e Benfica",
+         null,
+         "11:00"
+        ],
+        [
+         "Borbense",
+         "AD Oeiras",
+         null,
+         "11:00"
+        ],
+        [
+         "Caldas SC",
+         "SL Cartaxo",
+         null,
+         "11:00"
+        ],
+        [
+         "Sporting B",
+         "Est. Amadora",
+         null,
+         "11:00"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "nome": "Série 5",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-10",
+       "jogos": [
+        [
+         "Portimonense",
+         "AEF Faro",
+         null,
+         "11:00"
+        ],
+        [
+         "Farense",
+         "Despertar SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Louletano",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Almada 2015",
+         "Vasco da Gama Sines",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "AEF Faro",
+         "Louletano",
+         null,
+         "11:00"
+        ],
+        [
+         "Despertar SC",
+         "AD Almada 2015",
+         null,
+         "11:00"
+        ],
+        [
+         "Juventude Évora",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "Portimonense",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "AD Almada 2015",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "Louletano",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "AEF Faro",
+         "Vasco da Gama Sines",
+         null,
+         "15:00"
+        ],
+        [
+         "Portimonense",
+         "Despertar SC",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Despertar SC",
+         "AEF Faro",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "Louletano",
+         null,
+         "15:00"
+        ],
+        [
+         "Juventude Évora",
+         "Portimonense",
+         null,
+         "15:00"
+        ],
+        [
+         "Farense",
+         "AD Almada 2015",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "AEF Faro",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "Portimonense",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "Louletano",
+         "AD Almada 2015",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "Despertar SC",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Louletano",
+         "Despertar SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Juventude Évora",
+         "Vasco da Gama Sines",
+         null,
+         "11:00"
+        ],
+        [
+         "Farense",
+         "AEF Faro",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Almada 2015",
+         "Portimonense",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Despertar SC",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "Portimonense",
+         "Louletano",
+         null,
+         "11:00"
+        ],
+        [
+         "AEF Faro",
+         "AD Almada 2015",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "AEF Faro",
+         "Portimonense",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "AD Almada 2015",
+         null,
+         "11:00"
+        ],
+        [
+         "Despertar SC",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "Juventude Évora",
+         "Louletano",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Louletano",
+         "AEF Faro",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Almada 2015",
+         "Despertar SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Farense",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "Portimonense",
+         "Vasco da Gama Sines",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Juventude Évora",
+         "AD Almada 2015",
+         null,
+         "11:00"
+        ],
+        [
+         "Farense",
+         "Louletano",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "AEF Faro",
+         null,
+         "15:00"
+        ],
+        [
+         "Despertar SC",
+         "Portimonense",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-25",
+       "jogos": [
+        [
+         "Portimonense",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Almada 2015",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "Louletano",
+         "Vasco da Gama Sines",
+         null,
+         "15:00"
+        ],
+        [
+         "AEF Faro",
+         "Despertar SC",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-05-16",
+       "jogos": [
+        [
+         "Farense",
+         "Portimonense",
+         null,
+         "11:00"
+        ],
+        [
+         "Despertar SC",
+         "Vasco da Gama Sines",
+         null,
+         "15:00"
+        ],
+        [
+         "Juventude Évora",
+         "AEF Faro",
+         null,
+         "15:00"
+        ],
+        [
+         "AD Almada 2015",
+         "Louletano",
+         null,
+         "15:00"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-23",
+       "jogos": [
+        [
+         "Despertar SC",
+         "Louletano",
+         null,
+         "11:00"
+        ],
+        [
+         "Vasco da Gama Sines",
+         "Juventude Évora",
+         null,
+         "11:00"
+        ],
+        [
+         "AEF Faro",
+         "Farense",
+         null,
+         "11:00"
+        ],
+        [
+         "Portimonense",
+         "AD Almada 2015",
+         null,
+         "11:00"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-30",
+       "jogos": [
+        [
+         "Juventude Évora",
+         "Despertar SC",
+         null,
+         "11:00"
+        ],
+        [
+         "Farense",
+         "Vasco da Gama Sines",
+         null,
+         "11:00"
+        ],
+        [
+         "AD Almada 2015",
+         "AEF Faro",
+         null,
+         "11:00"
+        ],
+        [
+         "Louletano",
+         "Portimonense",
+         null,
+         "11:00"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

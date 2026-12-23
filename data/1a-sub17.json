@@ -1,407 +1,1362 @@
 {
-  "escalao": "Sub-17",
-  "epoca": "2026/27",
-  "equipas": [
-    {
-      "nome": "SC Braga",
-      "localizacao": "Braga",
-      "latitude": 41.562564,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15_imgbank_1795432086.png"
-    },
-    {
-      "nome": "Vitória SC",
-      "localizacao": "Guimarães",
-      "latitude": 41.445429,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/18_imgbank_1691672368.png"
-    },
-    {
-      "nome": "FC Famalicão",
-      "localizacao": "Vila Nova de Famalicão",
-      "latitude": 41.37665638,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2175_imgbank_1682583693.png"
-    },
-    {
-      "nome": "Rio Ave",
-      "localizacao": "Vila do Conde",
-      "latitude": 41.362374,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/31_imgbank_1682584600.png"
-    },
-    {
-      "nome": "Paços de Ferreira",
-      "localizacao": "Paços de Ferreira",
-      "latitude": 41.270886,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/13_imgbank_1682583483.png"
-    },
-    {
-      "nome": "Leixões",
-      "localizacao": "Matosinhos",
-      "latitude": 41.180946,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1727_imgbank_1792424469.png"
-    },
-    {
-      "nome": "FC Porto",
-      "localizacao": "Porto",
-      "latitude": 41.161761,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/9_imgbank_1728921003.png"
-    },
-    {
-      "nome": "Feirense",
-      "localizacao": "Santa Maria da Feira",
-      "latitude": 40.927826,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1728_imgbank_1682588314.png"
-    },
-    {
-      "nome": "Beira-Mar",
-      "localizacao": "Aveiro",
-      "latitude": 40.643399,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2_imgbank_1683209128.png"
-    },
-    {
-      "nome": "Académica OAF",
-      "localizacao": "Coimbra",
-      "latitude": 40.227197,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/19_imgbank_1752061481.png"
-    },
-    {
-      "nome": "Torreense",
-      "localizacao": "Torres Vedras",
-      "latitude": 39.094878,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2178_imgbank_1682588244.png"
-    },
-    {
-      "nome": "FC Alverca",
-      "localizacao": "Alverca do Ribatejo",
-      "latitude": 38.89794075,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1_imgbank_1682589747.png"
-    },
-    {
-      "nome": "Nacional",
-      "localizacao": "Madeira (aeroporto Lisboa)",
-      "latitude": 38.780211,
-      "equipaB": false,
-      "ilhas": true,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/27_imgbank_1682588574.png"
-    },
-    {
-      "nome": "Sporting",
-      "localizacao": "Lisboa",
-      "latitude": 38.7622,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/16_imgbank_1783931463.png"
-    },
-    {
-      "nome": "Real SC",
-      "localizacao": "Queluz",
-      "latitude": 38.7560549,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3632_imgbank_1683023578.png"
-    },
-    {
-      "nome": "Benfica",
-      "localizacao": "Lisboa",
-      "latitude": 38.752736,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4_imgbank_1793643843.png"
-    },
-    {
-      "nome": "Casa Pia AC",
-      "localizacao": "Lisboa",
-      "latitude": 38.737335,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2412_imgbank_1695724045.png"
-    },
-    {
-      "nome": "Estoril Praia",
-      "localizacao": "Estoril",
-      "latitude": 38.7172063,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1734_imgbank_1682584220.png"
-    },
-    {
-      "nome": "Amora FC",
-      "localizacao": "Seixal",
-      "latitude": 38.632993,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2183_imgbank_1683026602.png"
-    },
-    {
-      "nome": "Vitória FC",
-      "localizacao": "Setúbal",
-      "latitude": 38.524589,
-      "equipaB": false,
-      "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/35_imgbank_1683027153.png"
-    }
-  ],
-  "fases": {
-    "notas": [
-      "Classificação final da 1.ª fase (23/12/2026)."
-    ],
-    "apurados": [
-      {
-        "nome": "SC Braga",
-        "origem": "1.º Norte · 43 pts",
-        "certo": true
-      },
-      {
-        "nome": "FC Porto",
-        "origem": "2.º Norte · 41 pts",
-        "certo": true
-      },
-      {
-        "nome": "Vitória SC",
-        "origem": "3.º Norte · 39 pts",
-        "certo": true
-      },
-      {
-        "nome": "Rio Ave",
-        "origem": "4.º Norte · 39 pts",
-        "certo": true
-      },
-      {
-        "nome": "FC Famalicão",
-        "origem": "5.º Norte · 28 pts",
-        "certo": true
-      },
-      {
-        "nome": "Benfica",
-        "origem": "1.º Sul · 44 pts",
-        "certo": true
-      },
-      {
-        "nome": "Casa Pia AC",
-        "origem": "2.º Sul · 37 pts",
-        "certo": true
-      },
-      {
-        "nome": "Sporting",
-        "origem": "3.º Sul · 32 pts",
-        "certo": true
-      },
-      {
-        "nome": "Real SC",
-        "origem": "4.º Sul · 29 pts",
-        "certo": true
-      },
-      {
-        "nome": "Estoril Praia",
-        "origem": "5.º Sul · 28 pts",
-        "certo": true
-      }
-    ],
-    "classificacao": {
-      "SC Braga": {
-        "texto": "1.º Norte · 43 pts",
-        "pts": 43,
-        "ordem": [
-          0,
-          1
-        ],
-        "certo": true
-      },
-      "FC Porto": {
-        "texto": "2.º Norte · 41 pts",
-        "pts": 41,
-        "ordem": [
-          0,
-          2
-        ],
-        "certo": true
-      },
-      "Vitória SC": {
-        "texto": "3.º Norte · 39 pts",
-        "pts": 39,
-        "ordem": [
-          0,
-          3
-        ],
-        "certo": true
-      },
-      "Rio Ave": {
-        "texto": "4.º Norte · 39 pts",
-        "pts": 39,
-        "ordem": [
-          0,
-          4
-        ],
-        "certo": true
-      },
-      "FC Famalicão": {
-        "texto": "5.º Norte · 28 pts",
-        "pts": 28,
-        "ordem": [
-          0,
-          5
-        ],
-        "certo": true
-      },
-      "Académica OAF": {
-        "texto": "6.º Norte · 16 pts",
-        "pts": 16,
-        "ordem": [
-          0,
-          6
-        ],
-        "certo": true
-      },
-      "Paços de Ferreira": {
-        "texto": "7.º Norte · 15 pts",
-        "pts": 15,
-        "ordem": [
-          0,
-          7
-        ],
-        "certo": true
-      },
-      "Feirense": {
-        "texto": "8.º Norte · 14 pts",
-        "pts": 14,
-        "ordem": [
-          0,
-          8
-        ],
-        "certo": true
-      },
-      "Beira-Mar": {
-        "texto": "9.º Norte · 13 pts",
-        "pts": 13,
-        "ordem": [
-          0,
-          9
-        ],
-        "certo": true
-      },
-      "Leixões": {
-        "texto": "10.º Norte · 11 pts",
-        "pts": 11,
-        "ordem": [
-          0,
-          10
-        ],
-        "certo": true
-      },
-      "Benfica": {
-        "texto": "1.º Sul · 44 pts",
-        "pts": 44,
-        "ordem": [
-          1,
-          1
-        ],
-        "certo": true
-      },
-      "Casa Pia AC": {
-        "texto": "2.º Sul · 37 pts",
-        "pts": 37,
-        "ordem": [
-          1,
-          2
-        ],
-        "certo": true
-      },
-      "Sporting": {
-        "texto": "3.º Sul · 32 pts",
-        "pts": 32,
-        "ordem": [
-          1,
-          3
-        ],
-        "certo": true
-      },
-      "Real SC": {
-        "texto": "4.º Sul · 29 pts",
-        "pts": 29,
-        "ordem": [
-          1,
-          4
-        ],
-        "certo": true
-      },
-      "Estoril Praia": {
-        "texto": "5.º Sul · 28 pts",
-        "pts": 28,
-        "ordem": [
-          1,
-          5
-        ],
-        "certo": true
-      },
-      "Torreense": {
-        "texto": "6.º Sul · 25 pts",
-        "pts": 25,
-        "ordem": [
-          1,
-          6
-        ],
-        "certo": true
-      },
-      "Vitória FC": {
-        "texto": "7.º Sul · 22 pts",
-        "pts": 22,
-        "ordem": [
-          1,
-          7
-        ],
-        "certo": true
-      },
-      "FC Alverca": {
-        "texto": "8.º Sul · 19 pts",
-        "pts": 19,
-        "ordem": [
-          1,
-          8
-        ],
-        "certo": true
-      },
-      "Amora FC": {
-        "texto": "9.º Sul · 14 pts",
-        "pts": 14,
-        "ordem": [
-          1,
-          9
-        ],
-        "certo": true
-      },
-      "Nacional": {
-        "texto": "10.º Sul · 6 pts",
-        "pts": 6,
-        "ordem": [
-          1,
-          10
-        ],
-        "certo": true
-      }
-    },
-    "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 5 primeiros do Norte e os 5 primeiros do Sul. Todos asseguram a manutenção; o 1.º é campeão.",
-    "textoManutencao": "<strong>10 clubes</strong> numa só série, a duas voltas: do 6.º ao 10.º de cada série. <strong>Descem os 3 últimos</strong> à II Divisão."
+ "escalao": "Sub-17",
+ "epoca": "2026/27",
+ "equipas": [
+  {
+   "nome": "SC Braga",
+   "localizacao": "Braga",
+   "latitude": 41.562564,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/15_imgbank_1795432086.png"
+  },
+  {
+   "nome": "Vitória SC",
+   "localizacao": "Guimarães",
+   "latitude": 41.445429,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/18_imgbank_1691672368.png"
+  },
+  {
+   "nome": "FC Famalicão",
+   "localizacao": "Vila Nova de Famalicão",
+   "latitude": 41.37665638,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2175_imgbank_1682583693.png"
+  },
+  {
+   "nome": "Rio Ave",
+   "localizacao": "Vila do Conde",
+   "latitude": 41.362374,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/31_imgbank_1682584600.png"
+  },
+  {
+   "nome": "Paços de Ferreira",
+   "localizacao": "Paços de Ferreira",
+   "latitude": 41.270886,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/13_imgbank_1682583483.png"
+  },
+  {
+   "nome": "Leixões",
+   "localizacao": "Matosinhos",
+   "latitude": 41.180946,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1727_imgbank_1792424469.png"
+  },
+  {
+   "nome": "FC Porto",
+   "localizacao": "Porto",
+   "latitude": 41.161761,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/9_imgbank_1728921003.png"
+  },
+  {
+   "nome": "Feirense",
+   "localizacao": "Santa Maria da Feira",
+   "latitude": 40.927826,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1728_imgbank_1682588314.png"
+  },
+  {
+   "nome": "Beira-Mar",
+   "localizacao": "Aveiro",
+   "latitude": 40.643399,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2_imgbank_1683209128.png"
+  },
+  {
+   "nome": "Académica OAF",
+   "localizacao": "Coimbra",
+   "latitude": 40.227197,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/19_imgbank_1752061481.png"
+  },
+  {
+   "nome": "Torreense",
+   "localizacao": "Torres Vedras",
+   "latitude": 39.094878,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2178_imgbank_1682588244.png"
+  },
+  {
+   "nome": "FC Alverca",
+   "localizacao": "Alverca do Ribatejo",
+   "latitude": 38.89794075,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1_imgbank_1682589747.png"
+  },
+  {
+   "nome": "Nacional",
+   "localizacao": "Madeira (aeroporto Lisboa)",
+   "latitude": 38.780211,
+   "equipaB": false,
+   "ilhas": true,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/27_imgbank_1682588574.png"
+  },
+  {
+   "nome": "Sporting",
+   "localizacao": "Lisboa",
+   "latitude": 38.7622,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/16_imgbank_1783931463.png"
+  },
+  {
+   "nome": "Real SC",
+   "localizacao": "Queluz",
+   "latitude": 38.7560549,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/3632_imgbank_1683023578.png"
+  },
+  {
+   "nome": "Benfica",
+   "localizacao": "Lisboa",
+   "latitude": 38.752736,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/4_imgbank_1793643843.png"
+  },
+  {
+   "nome": "Casa Pia AC",
+   "localizacao": "Lisboa",
+   "latitude": 38.737335,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2412_imgbank_1695724045.png"
+  },
+  {
+   "nome": "Estoril Praia",
+   "localizacao": "Estoril",
+   "latitude": 38.7172063,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/1734_imgbank_1682584220.png"
+  },
+  {
+   "nome": "Amora FC",
+   "localizacao": "Seixal",
+   "latitude": 38.632993,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/2183_imgbank_1683026602.png"
+  },
+  {
+   "nome": "Vitória FC",
+   "localizacao": "Setúbal",
+   "latitude": 38.524589,
+   "equipaB": false,
+   "ilhas": false,
+   "logo": "https://cdn-img.staticzz.com/img/logos/equipas/35_imgbank_1683027153.png"
   }
+ ],
+ "fases": {
+  "notas": [
+   "Classificação final da 1.ª fase (23/12/2026)."
+  ],
+  "apurados": [
+   {
+    "nome": "SC Braga",
+    "origem": "1.º Norte · 43 pts",
+    "certo": true
+   },
+   {
+    "nome": "FC Porto",
+    "origem": "2.º Norte · 41 pts",
+    "certo": true
+   },
+   {
+    "nome": "Vitória SC",
+    "origem": "3.º Norte · 39 pts",
+    "certo": true
+   },
+   {
+    "nome": "Rio Ave",
+    "origem": "4.º Norte · 39 pts",
+    "certo": true
+   },
+   {
+    "nome": "FC Famalicão",
+    "origem": "5.º Norte · 28 pts",
+    "certo": true
+   },
+   {
+    "nome": "Benfica",
+    "origem": "1.º Sul · 44 pts",
+    "certo": true
+   },
+   {
+    "nome": "Casa Pia AC",
+    "origem": "2.º Sul · 37 pts",
+    "certo": true
+   },
+   {
+    "nome": "Sporting",
+    "origem": "3.º Sul · 32 pts",
+    "certo": true
+   },
+   {
+    "nome": "Real SC",
+    "origem": "4.º Sul · 29 pts",
+    "certo": true
+   },
+   {
+    "nome": "Estoril Praia",
+    "origem": "5.º Sul · 28 pts",
+    "certo": true
+   }
+  ],
+  "classificacao": {
+   "SC Braga": {
+    "texto": "1.º Norte · 43 pts",
+    "pts": 43,
+    "ordem": [
+     0,
+     1
+    ],
+    "certo": true
+   },
+   "FC Porto": {
+    "texto": "2.º Norte · 41 pts",
+    "pts": 41,
+    "ordem": [
+     0,
+     2
+    ],
+    "certo": true
+   },
+   "Vitória SC": {
+    "texto": "3.º Norte · 39 pts",
+    "pts": 39,
+    "ordem": [
+     0,
+     3
+    ],
+    "certo": true
+   },
+   "Rio Ave": {
+    "texto": "4.º Norte · 39 pts",
+    "pts": 39,
+    "ordem": [
+     0,
+     4
+    ],
+    "certo": true
+   },
+   "FC Famalicão": {
+    "texto": "5.º Norte · 28 pts",
+    "pts": 28,
+    "ordem": [
+     0,
+     5
+    ],
+    "certo": true
+   },
+   "Académica OAF": {
+    "texto": "6.º Norte · 16 pts",
+    "pts": 16,
+    "ordem": [
+     0,
+     6
+    ],
+    "certo": true
+   },
+   "Paços de Ferreira": {
+    "texto": "7.º Norte · 15 pts",
+    "pts": 15,
+    "ordem": [
+     0,
+     7
+    ],
+    "certo": true
+   },
+   "Feirense": {
+    "texto": "8.º Norte · 14 pts",
+    "pts": 14,
+    "ordem": [
+     0,
+     8
+    ],
+    "certo": true
+   },
+   "Beira-Mar": {
+    "texto": "9.º Norte · 13 pts",
+    "pts": 13,
+    "ordem": [
+     0,
+     9
+    ],
+    "certo": true
+   },
+   "Leixões": {
+    "texto": "10.º Norte · 11 pts",
+    "pts": 11,
+    "ordem": [
+     0,
+     10
+    ],
+    "certo": true
+   },
+   "Benfica": {
+    "texto": "1.º Sul · 44 pts",
+    "pts": 44,
+    "ordem": [
+     1,
+     1
+    ],
+    "certo": true
+   },
+   "Casa Pia AC": {
+    "texto": "2.º Sul · 37 pts",
+    "pts": 37,
+    "ordem": [
+     1,
+     2
+    ],
+    "certo": true
+   },
+   "Sporting": {
+    "texto": "3.º Sul · 32 pts",
+    "pts": 32,
+    "ordem": [
+     1,
+     3
+    ],
+    "certo": true
+   },
+   "Real SC": {
+    "texto": "4.º Sul · 29 pts",
+    "pts": 29,
+    "ordem": [
+     1,
+     4
+    ],
+    "certo": true
+   },
+   "Estoril Praia": {
+    "texto": "5.º Sul · 28 pts",
+    "pts": 28,
+    "ordem": [
+     1,
+     5
+    ],
+    "certo": true
+   },
+   "Torreense": {
+    "texto": "6.º Sul · 25 pts",
+    "pts": 25,
+    "ordem": [
+     1,
+     6
+    ],
+    "certo": true
+   },
+   "Vitória FC": {
+    "texto": "7.º Sul · 22 pts",
+    "pts": 22,
+    "ordem": [
+     1,
+     7
+    ],
+    "certo": true
+   },
+   "FC Alverca": {
+    "texto": "8.º Sul · 19 pts",
+    "pts": 19,
+    "ordem": [
+     1,
+     8
+    ],
+    "certo": true
+   },
+   "Amora FC": {
+    "texto": "9.º Sul · 14 pts",
+    "pts": 14,
+    "ordem": [
+     1,
+     9
+    ],
+    "certo": true
+   },
+   "Nacional": {
+    "texto": "10.º Sul · 6 pts",
+    "pts": 6,
+    "ordem": [
+     1,
+     10
+    ],
+    "certo": true
+   }
+  },
+  "textoApuramento": "<strong>10 clubes</strong> numa só série, a duas voltas: os 5 primeiros do Norte e os 5 primeiros do Sul. Todos asseguram a manutenção; o 1.º é campeão.",
+  "textoManutencao": "<strong>10 clubes</strong> numa só série, a duas voltas: do 6.º ao 10.º de cada série. <strong>Descem os 3 últimos</strong> à II Divisão.",
+  "calendario": {
+   "prefixo": "sub17-i",
+   "comHoras": false,
+   "fonte": "zerozero, a 23/12/2026",
+   "grupos": [
+    {
+     "id": "apuramento",
+     "nome": "Apuramento",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-09",
+       "jogos": [
+        [
+         "Sporting",
+         "FC Famalicão"
+        ],
+        [
+         "Rio Ave",
+         "Real SC"
+        ],
+        [
+         "FC Porto",
+         "Casa Pia AC"
+        ],
+        [
+         "Benfica",
+         "Estoril Praia"
+        ],
+        [
+         "Vitória SC",
+         "SC Braga"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "FC Famalicão",
+         "Vitória SC"
+        ],
+        [
+         "Real SC",
+         "Sporting"
+        ],
+        [
+         "Casa Pia AC",
+         "Rio Ave"
+        ],
+        [
+         "Estoril Praia",
+         "FC Porto"
+        ],
+        [
+         "SC Braga",
+         "Benfica"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "FC Famalicão",
+         "Real SC"
+        ],
+        [
+         "Sporting",
+         "Casa Pia AC"
+        ],
+        [
+         "Rio Ave",
+         "Estoril Praia"
+        ],
+        [
+         "FC Porto",
+         "SC Braga"
+        ],
+        [
+         "Vitória SC",
+         "Benfica"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "Real SC",
+         "Vitória SC"
+        ],
+        [
+         "Casa Pia AC",
+         "FC Famalicão"
+        ],
+        [
+         "Estoril Praia",
+         "Sporting"
+        ],
+        [
+         "SC Braga",
+         "Rio Ave"
+        ],
+        [
+         "Benfica",
+         "FC Porto"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Real SC",
+         "Casa Pia AC"
+        ],
+        [
+         "FC Famalicão",
+         "Estoril Praia"
+        ],
+        [
+         "Sporting",
+         "SC Braga"
+        ],
+        [
+         "Rio Ave",
+         "Benfica"
+        ],
+        [
+         "Vitória SC",
+         "FC Porto"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Casa Pia AC",
+         "Vitória SC"
+        ],
+        [
+         "Estoril Praia",
+         "Real SC"
+        ],
+        [
+         "SC Braga",
+         "FC Famalicão"
+        ],
+        [
+         "Benfica",
+         "Sporting"
+        ],
+        [
+         "FC Porto",
+         "Rio Ave"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Casa Pia AC",
+         "Estoril Praia"
+        ],
+        [
+         "Real SC",
+         "SC Braga"
+        ],
+        [
+         "FC Famalicão",
+         "Benfica"
+        ],
+        [
+         "Sporting",
+         "FC Porto"
+        ],
+        [
+         "Vitória SC",
+         "Rio Ave"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Vitória SC",
+         "Estoril Praia"
+        ],
+        [
+         "SC Braga",
+         "Casa Pia AC"
+        ],
+        [
+         "Benfica",
+         "Real SC"
+        ],
+        [
+         "FC Porto",
+         "FC Famalicão"
+        ],
+        [
+         "Rio Ave",
+         "Sporting"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Estoril Praia",
+         "SC Braga"
+        ],
+        [
+         "Casa Pia AC",
+         "Benfica"
+        ],
+        [
+         "Real SC",
+         "FC Porto"
+        ],
+        [
+         "FC Famalicão",
+         "Rio Ave"
+        ],
+        [
+         "Sporting",
+         "Vitória SC"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "FC Famalicão",
+         "Sporting"
+        ],
+        [
+         "Real SC",
+         "Rio Ave"
+        ],
+        [
+         "Casa Pia AC",
+         "FC Porto"
+        ],
+        [
+         "Estoril Praia",
+         "Benfica"
+        ],
+        [
+         "SC Braga",
+         "Vitória SC"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Vitória SC",
+         "FC Famalicão"
+        ],
+        [
+         "Sporting",
+         "Real SC"
+        ],
+        [
+         "Rio Ave",
+         "Casa Pia AC"
+        ],
+        [
+         "FC Porto",
+         "Estoril Praia"
+        ],
+        [
+         "Benfica",
+         "SC Braga"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Real SC",
+         "FC Famalicão"
+        ],
+        [
+         "Casa Pia AC",
+         "Sporting"
+        ],
+        [
+         "Estoril Praia",
+         "Rio Ave"
+        ],
+        [
+         "SC Braga",
+         "FC Porto"
+        ],
+        [
+         "Benfica",
+         "Vitória SC"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-01",
+       "jogos": [
+        [
+         "Vitória SC",
+         "Real SC"
+        ],
+        [
+         "FC Famalicão",
+         "Casa Pia AC"
+        ],
+        [
+         "Sporting",
+         "Estoril Praia"
+        ],
+        [
+         "Rio Ave",
+         "SC Braga"
+        ],
+        [
+         "FC Porto",
+         "Benfica"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-09",
+       "jogos": [
+        [
+         "Casa Pia AC",
+         "Real SC"
+        ],
+        [
+         "Estoril Praia",
+         "FC Famalicão"
+        ],
+        [
+         "SC Braga",
+         "Sporting"
+        ],
+        [
+         "Benfica",
+         "Rio Ave"
+        ],
+        [
+         "FC Porto",
+         "Vitória SC"
+        ]
+       ]
+      },
+      {
+       "j": 15,
+       "data": "2027-05-15",
+       "jogos": [
+        [
+         "Vitória SC",
+         "Casa Pia AC"
+        ],
+        [
+         "Real SC",
+         "Estoril Praia"
+        ],
+        [
+         "FC Famalicão",
+         "SC Braga"
+        ],
+        [
+         "Sporting",
+         "Benfica"
+        ],
+        [
+         "Rio Ave",
+         "FC Porto"
+        ]
+       ]
+      },
+      {
+       "j": 16,
+       "data": "2027-06-10",
+       "jogos": [
+        [
+         "Estoril Praia",
+         "Casa Pia AC"
+        ],
+        [
+         "SC Braga",
+         "Real SC"
+        ],
+        [
+         "Benfica",
+         "FC Famalicão"
+        ],
+        [
+         "FC Porto",
+         "Sporting"
+        ],
+        [
+         "Rio Ave",
+         "Vitória SC"
+        ]
+       ]
+      },
+      {
+       "j": 17,
+       "data": "2027-06-13",
+       "jogos": [
+        [
+         "Estoril Praia",
+         "Vitória SC"
+        ],
+        [
+         "Casa Pia AC",
+         "SC Braga"
+        ],
+        [
+         "Real SC",
+         "Benfica"
+        ],
+        [
+         "FC Famalicão",
+         "FC Porto"
+        ],
+        [
+         "Sporting",
+         "Rio Ave"
+        ]
+       ]
+      },
+      {
+       "j": 18,
+       "data": "2027-06-20",
+       "jogos": [
+        [
+         "SC Braga",
+         "Estoril Praia"
+        ],
+        [
+         "Benfica",
+         "Casa Pia AC"
+        ],
+        [
+         "FC Porto",
+         "Real SC"
+        ],
+        [
+         "Rio Ave",
+         "FC Famalicão"
+        ],
+        [
+         "Vitória SC",
+         "Sporting"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "manutencao",
+     "nome": "Manutenção",
+     "jornadas": [
+      {
+       "j": 1,
+       "data": "2027-01-09",
+       "jogos": [
+        [
+         "Nacional",
+         "Feirense"
+        ],
+        [
+         "Torreense",
+         "Beira-Mar"
+        ],
+        [
+         "FC Alverca",
+         "Vitória FC"
+        ],
+        [
+         "Amora FC",
+         "Leixões"
+        ],
+        [
+         "Académica OAF",
+         "Paços de Ferreira"
+        ]
+       ]
+      },
+      {
+       "j": 2,
+       "data": "2027-01-17",
+       "jogos": [
+        [
+         "Feirense",
+         "Académica OAF"
+        ],
+        [
+         "Beira-Mar",
+         "Nacional"
+        ],
+        [
+         "Vitória FC",
+         "Torreense"
+        ],
+        [
+         "Leixões",
+         "FC Alverca"
+        ],
+        [
+         "Paços de Ferreira",
+         "Amora FC"
+        ]
+       ]
+      },
+      {
+       "j": 3,
+       "data": "2027-01-24",
+       "jogos": [
+        [
+         "Feirense",
+         "Beira-Mar"
+        ],
+        [
+         "Nacional",
+         "Vitória FC"
+        ],
+        [
+         "Torreense",
+         "Leixões"
+        ],
+        [
+         "FC Alverca",
+         "Paços de Ferreira"
+        ],
+        [
+         "Académica OAF",
+         "Amora FC"
+        ]
+       ]
+      },
+      {
+       "j": 4,
+       "data": "2027-01-31",
+       "jogos": [
+        [
+         "Beira-Mar",
+         "Académica OAF"
+        ],
+        [
+         "Vitória FC",
+         "Feirense"
+        ],
+        [
+         "Leixões",
+         "Nacional"
+        ],
+        [
+         "Paços de Ferreira",
+         "Torreense"
+        ],
+        [
+         "Amora FC",
+         "FC Alverca"
+        ]
+       ]
+      },
+      {
+       "j": 5,
+       "data": "2027-02-06",
+       "jogos": [
+        [
+         "Beira-Mar",
+         "Vitória FC"
+        ],
+        [
+         "Feirense",
+         "Leixões"
+        ],
+        [
+         "Nacional",
+         "Paços de Ferreira"
+        ],
+        [
+         "Torreense",
+         "Amora FC"
+        ],
+        [
+         "Académica OAF",
+         "FC Alverca"
+        ]
+       ]
+      },
+      {
+       "j": 6,
+       "data": "2027-02-21",
+       "jogos": [
+        [
+         "Vitória FC",
+         "Académica OAF"
+        ],
+        [
+         "Leixões",
+         "Beira-Mar"
+        ],
+        [
+         "Paços de Ferreira",
+         "Feirense"
+        ],
+        [
+         "Amora FC",
+         "Nacional"
+        ],
+        [
+         "FC Alverca",
+         "Torreense"
+        ]
+       ]
+      },
+      {
+       "j": 7,
+       "data": "2027-02-28",
+       "jogos": [
+        [
+         "Vitória FC",
+         "Leixões"
+        ],
+        [
+         "Beira-Mar",
+         "Paços de Ferreira"
+        ],
+        [
+         "Feirense",
+         "Amora FC"
+        ],
+        [
+         "Nacional",
+         "FC Alverca"
+        ],
+        [
+         "Académica OAF",
+         "Torreense"
+        ]
+       ]
+      },
+      {
+       "j": 8,
+       "data": "2027-03-07",
+       "jogos": [
+        [
+         "Académica OAF",
+         "Leixões"
+        ],
+        [
+         "Paços de Ferreira",
+         "Vitória FC"
+        ],
+        [
+         "Amora FC",
+         "Beira-Mar"
+        ],
+        [
+         "FC Alverca",
+         "Feirense"
+        ],
+        [
+         "Torreense",
+         "Nacional"
+        ]
+       ]
+      },
+      {
+       "j": 9,
+       "data": "2027-03-14",
+       "jogos": [
+        [
+         "Leixões",
+         "Paços de Ferreira"
+        ],
+        [
+         "Vitória FC",
+         "Amora FC"
+        ],
+        [
+         "Beira-Mar",
+         "FC Alverca"
+        ],
+        [
+         "Feirense",
+         "Torreense"
+        ],
+        [
+         "Nacional",
+         "Académica OAF"
+        ]
+       ]
+      },
+      {
+       "j": 10,
+       "data": "2027-04-04",
+       "jogos": [
+        [
+         "Feirense",
+         "Nacional"
+        ],
+        [
+         "Beira-Mar",
+         "Torreense"
+        ],
+        [
+         "Vitória FC",
+         "FC Alverca"
+        ],
+        [
+         "Leixões",
+         "Amora FC"
+        ],
+        [
+         "Paços de Ferreira",
+         "Académica OAF"
+        ]
+       ]
+      },
+      {
+       "j": 11,
+       "data": "2027-04-11",
+       "jogos": [
+        [
+         "Académica OAF",
+         "Feirense"
+        ],
+        [
+         "Nacional",
+         "Beira-Mar"
+        ],
+        [
+         "Torreense",
+         "Vitória FC"
+        ],
+        [
+         "FC Alverca",
+         "Leixões"
+        ],
+        [
+         "Amora FC",
+         "Paços de Ferreira"
+        ]
+       ]
+      },
+      {
+       "j": 12,
+       "data": "2027-04-18",
+       "jogos": [
+        [
+         "Beira-Mar",
+         "Feirense"
+        ],
+        [
+         "Vitória FC",
+         "Nacional"
+        ],
+        [
+         "Leixões",
+         "Torreense"
+        ],
+        [
+         "Paços de Ferreira",
+         "FC Alverca"
+        ],
+        [
+         "Amora FC",
+         "Académica OAF"
+        ]
+       ]
+      },
+      {
+       "j": 13,
+       "data": "2027-05-01",
+       "jogos": [
+        [
+         "Académica OAF",
+         "Beira-Mar"
+        ],
+        [
+         "Feirense",
+         "Vitória FC"
+        ],
+        [
+         "Nacional",
+         "Leixões"
+        ],
+        [
+         "Torreense",
+         "Paços de Ferreira"
+        ],
+        [
+         "FC Alverca",
+         "Amora FC"
+        ]
+       ]
+      },
+      {
+       "j": 14,
+       "data": "2027-05-09",
+       "jogos": [
+        [
+         "Vitória FC",
+         "Beira-Mar"
+        ],
+        [
+         "Leixões",
+         "Feirense"
+        ],
+        [
+         "Paços de Ferreira",
+         "Nacional"
+        ],
+        [
+         "Amora FC",
+         "Torreense"
+        ],
+        [
+         "FC Alverca",
+         "Académica OAF"
+        ]
+       ]
+      },
+      {
+       "j": 15,
+       "data": "2027-05-15",
+       "jogos": [
+        [
+         "Académica OAF",
+         "Vitória FC"
+        ],
+        [
+         "Beira-Mar",
+         "Leixões"
+        ],
+        [
+         "Feirense",
+         "Paços de Ferreira"
+        ],
+        [
+         "Nacional",
+         "Amora FC"
+        ],
+        [
+         "Torreense",
+         "FC Alverca"
+        ]
+       ]
+      },
+      {
+       "j": 16,
+       "data": "2027-06-10",
+       "jogos": [
+        [
+         "Leixões",
+         "Vitória FC"
+        ],
+        [
+         "Paços de Ferreira",
+         "Beira-Mar"
+        ],
+        [
+         "Amora FC",
+         "Feirense"
+        ],
+        [
+         "FC Alverca",
+         "Nacional"
+        ],
+        [
+         "Torreense",
+         "Académica OAF"
+        ]
+       ]
+      },
+      {
+       "j": 17,
+       "data": "2027-06-13",
+       "jogos": [
+        [
+         "Leixões",
+         "Académica OAF"
+        ],
+        [
+         "Vitória FC",
+         "Paços de Ferreira"
+        ],
+        [
+         "Beira-Mar",
+         "Amora FC"
+        ],
+        [
+         "Feirense",
+         "FC Alverca"
+        ],
+        [
+         "Nacional",
+         "Torreense"
+        ]
+       ]
+      },
+      {
+       "j": 18,
+       "data": "2027-06-20",
+       "jogos": [
+        [
+         "Paços de Ferreira",
+         "Leixões"
+        ],
+        [
+         "Amora FC",
+         "Vitória FC"
+        ],
+        [
+         "FC Alverca",
+         "Beira-Mar"
+        ],
+        [
+         "Torreense",
+         "Feirense"
+        ],
+        [
+         "Académica OAF",
+         "Nacional"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
 }

@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CD Tondela · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j1-cd-tondela-santa-clara@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:CD Tondela – Santa Clara (J1 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j2-cf-andorinha-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:CF Andorinha – CD Tondela (J2 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j3-cd-tondela-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T150000
+DTEND:20270131T170000
+SUMMARY:CD Tondela – Gil Vicente (J3 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j4-ac-santarem-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T150000
+DTEND:20270206T170000
+SUMMARY:Ac. Santarém – CD Tondela (J4 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j5-cd-tondela-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T110000
+DTEND:20270221T130000
+SUMMARY:CD Tondela – FC Porto B (J5 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j6-benfica-b-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Benfica B – CD Tondela (J6 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j7-belenenses-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:Belenenses – CD Tondela (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j8-cd-tondela-sc-braga-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T150000
+DTEND:20270314T170000
+SUMMARY:CD Tondela – SC Braga B (J8 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j9-ud-leiria-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:UD Leiria – CD Tondela (J9 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j10-santa-clara-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270411T120000
+DTEND:20270411T140000
+SUMMARY:Santa Clara – CD Tondela (J10 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j11-cd-tondela-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T110000
+DTEND:20270418T130000
+SUMMARY:CD Tondela – CF Andorinha (J11 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j12-gil-vicente-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T110000
+DTEND:20270425T130000
+SUMMARY:Gil Vicente – CD Tondela (J12 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j13-cd-tondela-ac-santarem@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270501T110000
+DTEND:20270501T130000
+SUMMARY:CD Tondela – Ac. Santarém (J13 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j14-fc-porto-b-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T110000
+DTEND:20270516T130000
+SUMMARY:FC Porto B – CD Tondela (J14 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j15-cd-tondela-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:CD Tondela – Benfica B (J15 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j16-cd-tondela-belenenses@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T150000
+DTEND:20270530T170000
+SUMMARY:CD Tondela – Belenenses (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j17-sc-braga-b-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270606T110000
+DTEND:20270606T130000
+SUMMARY:SC Braga B – CD Tondela (J17 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j18-cd-tondela-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270613T110000
+DTEND:20270613T130000
+SUMMARY:CD Tondela – UD Leiria (J18 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

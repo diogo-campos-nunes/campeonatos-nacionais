@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CF Andorinha · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j1-benfica-b-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:Benfica B – CF Andorinha (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j2-cf-andorinha-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:CF Andorinha – CD Tondela (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j3-sc-braga-b-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T110000
+DTEND:20270131T130000
+SUMMARY:SC Braga B – CF Andorinha (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j4-cf-andorinha-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T110000
+DTEND:20270206T130000
+SUMMARY:CF Andorinha – UD Leiria (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j5-santa-clara-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T120000
+DTEND:20270221T140000
+SUMMARY:Santa Clara – CF Andorinha (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j6-cf-andorinha-belenenses@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:CF Andorinha – Belenenses (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j7-cf-andorinha-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:CF Andorinha – Gil Vicente (J7 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j8-ac-santarem-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T110000
+DTEND:20270314T130000
+SUMMARY:Ac. Santarém – CF Andorinha (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j9-cf-andorinha-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:CF Andorinha – FC Porto B (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j10-cf-andorinha-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270411T110000
+DTEND:20270411T130000
+SUMMARY:CF Andorinha – Benfica B (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j11-cd-tondela-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T110000
+DTEND:20270418T130000
+SUMMARY:CD Tondela – CF Andorinha (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j12-cf-andorinha-sc-braga-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T110000
+DTEND:20270425T130000
+SUMMARY:CF Andorinha – SC Braga B (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j13-ud-leiria-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270501T110000
+DTEND:20270501T130000
+SUMMARY:UD Leiria – CF Andorinha (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j14-cf-andorinha-santa-clara@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T110000
+DTEND:20270516T130000
+SUMMARY:CF Andorinha – Santa Clara (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j15-belenenses-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T110000
+DTEND:20270523T130000
+SUMMARY:Belenenses – CF Andorinha (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j16-gil-vicente-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Gil Vicente – CF Andorinha (J16 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j17-cf-andorinha-ac-santarem@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270606T110000
+DTEND:20270606T130000
+SUMMARY:CF Andorinha – Ac. Santarém (J17 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j18-fc-porto-b-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270613T110000
+DTEND:20270613T130000
+SUMMARY:FC Porto B – CF Andorinha (J18 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

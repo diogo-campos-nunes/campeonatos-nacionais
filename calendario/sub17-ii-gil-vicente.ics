@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//campeonatosnacionais.pt//Calendario//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gil Vicente · Sub-17 II Divisão
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j1-fc-porto-b-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270110T110000
+DTEND:20270110T130000
+SUMMARY:FC Porto B – Gil Vicente (J1 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j2-gil-vicente-benfica-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270124T110000
+DTEND:20270124T130000
+SUMMARY:Gil Vicente – Benfica B (J2 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j3-cd-tondela-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270131T150000
+DTEND:20270131T170000
+SUMMARY:CD Tondela – Gil Vicente (J3 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j4-gil-vicente-sc-braga-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270206T110000
+DTEND:20270206T130000
+SUMMARY:Gil Vicente – SC Braga B (J4 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j5-ud-leiria-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270221T150000
+DTEND:20270221T170000
+SUMMARY:UD Leiria – Gil Vicente (J5 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j6-gil-vicente-santa-clara@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270228T110000
+DTEND:20270228T130000
+SUMMARY:Gil Vicente – Santa Clara (J6 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j7-cf-andorinha-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270307T110000
+DTEND:20270307T130000
+SUMMARY:CF Andorinha – Gil Vicente (J7 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j8-belenenses-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270314T150000
+DTEND:20270314T170000
+SUMMARY:Belenenses – Gil Vicente (J8 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j9-gil-vicente-ac-santarem@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270404T110000
+DTEND:20270404T130000
+SUMMARY:Gil Vicente – Ac. Santarém (J9 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j10-gil-vicente-fc-porto-b@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270411T110000
+DTEND:20270411T130000
+SUMMARY:Gil Vicente – FC Porto B (J10 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j11-benfica-b-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270418T150000
+DTEND:20270418T170000
+SUMMARY:Benfica B – Gil Vicente (J11 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j12-gil-vicente-cd-tondela@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270425T110000
+DTEND:20270425T130000
+SUMMARY:Gil Vicente – CD Tondela (J12 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j13-sc-braga-b-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270501T110000
+DTEND:20270501T130000
+SUMMARY:SC Braga B – Gil Vicente (J13 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j14-gil-vicente-ud-leiria@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270516T150000
+DTEND:20270516T170000
+SUMMARY:Gil Vicente – UD Leiria (J14 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j15-santa-clara-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270523T120000
+DTEND:20270523T140000
+SUMMARY:Santa Clara – Gil Vicente (J15 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j16-gil-vicente-cf-andorinha@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270530T110000
+DTEND:20270530T130000
+SUMMARY:Gil Vicente – CF Andorinha (J16 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j17-gil-vicente-belenenses@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270606T150000
+DTEND:20270606T170000
+SUMMARY:Gil Vicente – Belenenses (J17 · casa)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sub17-ii-2627-apuramento-j18-ac-santarem-gil-vicente@campeonatosnacionais.pt
+DTSTAMP:20261223T120000Z
+DTSTART:20270613T110000
+DTEND:20270613T130000
+SUMMARY:Ac. Santarém – Gil Vicente (J18 · fora)
+DESCRIPTION:Campeonato Nacional Sub-17 II Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
