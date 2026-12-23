@@ -70,7 +70,7 @@ body {
 
 /* ----------------- GRELHA DE SÉRIES (cabe 2×2 no ecrã) ----------------- */
 .grelha-series { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
-@media (max-width: 720px) { .grelha-series { grid-template-columns: 1fr; } }
+@media (max-width: 720px) { .grelha-series { grid-template-columns: minmax(0, 1fr); } }
 
 .serie { border-radius: 10px; overflow: hidden; }
 .serie > h2 {
@@ -82,7 +82,7 @@ body {
    Sem numeração — as séries são sorteadas, não são classificação.
    1ª coluna = símbolo do clube (crest), com monograma de fallback. */
 .linha {
-  display: grid; grid-template-columns: 30px minmax(0, 1fr) auto;
+  display: grid; grid-template-columns: 30px minmax(min(8.5em, 50%), 1fr) minmax(0, max-content);
   align-items: center; gap: 10px; padding: 5px 14px; min-height: 40px;
 }
 .crest { position: relative; width: 28px; height: 28px; flex: none; }
@@ -101,7 +101,7 @@ body {
   flex: none; display: inline-block; font-size: .62rem; font-weight: 700; padding: 1px 6px;
   border-radius: 999px; margin-left: 5px; vertical-align: middle; white-space: nowrap;
 }
-.meta { white-space: nowrap; font-size: .73rem; }
+.meta { font-size: .73rem; text-align: right; min-width: 0; }   /* no telemóvel parte em 2 linhas em vez de esconder o nome */
 .lat { font-variant-numeric: tabular-nums; font-weight: 600; }
 
 /* ----------------------------- EDITOR ---------------------------------- */
@@ -225,3 +225,6 @@ body {
 .cal-outro-dia { grid-column: 1 / -1; text-align: center; font-size: .68rem; color: #b45f06; margin-top: -2px; }
 .cal-data small { display: block; font-size: .72rem; color: #8a8178; }
 .cal-data { width: 76px; }
+.cal-linha > * { min-width: 0; }
+.cal-adv { flex: 1 1 auto; }
+.cal-wrap, .cal-meu, .cal-acoes { min-width: 0; max-width: 100%; }

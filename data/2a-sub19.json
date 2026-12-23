@@ -323,12 +323,12 @@
       "logo": "https://cdn-img.staticzz.com/img/logos/equipas/253884_imgbank_1755880629.png"
     },
     {
-      "nome": "Algés",
-      "localizacao": "Algés (Oeiras)",
-      "latitude": 38.706431,
+      "nome": "Boavista FC",
+      "localizacao": "Porto · desistiu antes de começar",
+      "latitude": 41.162385,
       "equipaB": false,
       "ilhas": false,
-      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/10876_imgbank.png"
+      "logo": "https://cdn-img.staticzz.com/img/logos/equipas/5_imgbank_1683106885.png"
     },
     {
       "nome": "Leixões",
@@ -634,7 +634,7 @@
         "certo": true
       },
       "GD Trancoso": {
-        "texto": "11.º Série B · 1 pts",
+        "texto": "11.º Série B · 1 pt",
         "pts": 1,
         "ordem": [
           1,

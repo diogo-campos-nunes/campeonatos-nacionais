@@ -124,17 +124,33 @@
   function contar(tentativa = 0) {
     const c = comp(); if (!c) return;
     const fase = c.fases && state.fase !== "regular" ? state.fase : "regular";
-    const caminho = `/${c.id}/${fase}` + (state.verCal && fase !== "regular" ? "/calendario" + (state.clube ? "/" + slug(state.clube) : "") : "");
+    const cal = temCalendario();
+    const caminho = `/${c.id}/${fase}` + (cal ? "/calendario" + (state.clube ? "/" + slug(state.clube) : "") : "");
     if (caminho === state.ultimaVisita) return;
     const gc = window.goatcounter;
     if (!gc || !gc.count) { if (tentativa < 20) setTimeout(() => contar(tentativa + 1), 500); return; }
     state.ultimaVisita = caminho;
     const nomeF = (FASES.find((f) => f.id === fase) || {}).nome || fase;
-    gc.count({ path: caminho, title: `${c.escalao} ${c.divisao} · ${nomeF}${state.verCal && fase !== "regular" ? " · Calendário" + (state.clube ? " · " + state.clube : "") : ""}` });
+    gc.count({ path: caminho, title: `${c.escalao} ${c.divisao} · ${nomeF}${cal ? " · Calendário" + (state.clube ? " · " + state.clube : "") : ""}` });
+  }
+
+  // há calendário a mostrar? (prova com calendário, no Apuramento ou na Manutenção, com o botão ligado)
+  function temCalendario() {
+    const c = comp(), d = state.dados[state.compId];
+    return !!(state.verCal && c && c.fases && c.fases.calendario && d && d.fases && d.fases.calendario && (state.fase === "apuramento" || state.fase === "manutencao"));
+  }
+  // o endereço acompanha sempre o que se está a ver (para recarregar ou partilhar)
+  function atualizarUrl() {
+    const c = comp(); if (!c) return;
+    const q = new URLSearchParams(); q.set("comp", c.id);
+    if (c.fases && state.fase !== "regular") q.set("fase", state.fase);
+    if (temCalendario()) { q.set("ver", "calendario"); if (state.clube) q.set("clube", state.clube); }
+    const novo = "?" + q.toString();
+    if (location.search !== novo) history.replaceState(null, "", novo);
   }
 
   function renderVista() {
-    setTimeout(contar, 0);
+    setTimeout(() => { atualizarUrl(); contar(); }, 0);
     const c = comp();
     const d = state.dados[state.compId];
     const vista = $("#vista");
@@ -279,7 +295,7 @@
         <span>Se a 1.ª fase acabasse hoje. Classificação de ${escapar(F.provisorio)}. Muda a cada jornada.</span>
         <span class="legenda-certo">${state.fase === "apuramento"
           ? `«Já apurados»: já não saem, aconteça o que acontecer. «Ainda em jogo»: estão lá hoje, mas ainda podem perder o lugar.`
-          : `<i class="sinal sinal-luta"></i> ainda na luta pelo apuramento &nbsp;·&nbsp; <i class="sinal sinal-serie">⇄</i> pode mudar de série. Os outros já estão certos aqui.`}</span></div>`;
+          : `<i class="sinal sinal-luta"></i> ainda na luta pelo apuramento${Object.values(F.classificacao || {}).some((k) => k && k.podeMudarSerie) ? ` &nbsp;·&nbsp; <i class="sinal sinal-serie">⇄</i> pode mudar de série` : ""}. Os outros já estão certos aqui.`}</span></div>`;
     }
     const cl = F.classificacao || {};
     // selo "✓ Certo" / "Em aberto" nas fases provisórias
@@ -345,8 +361,8 @@
     const { out, nomes } = calcularSeries(pool, f);
     const tamanhos = nomes.map((n) => out[n].length).join(" + ");
     exp.innerHTML = F.textoManutencao || `Os <strong>${pool.length} clubes</strong> que não foram ao apuramento são ordenados de <strong>Norte para Sul</strong>
-      pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}). Se faltarem clubes, a série com 7 ou 6 é a mais a sul.
-      ${temPlayoff ? "Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais." : ""}
+      pela latitude e divididos em <strong>${f.numSeries} séries</strong> (${tamanhos}).${new Set(nomes.map((n) => out[n].length)).size > 1 ? " A série mais pequena é a mais a sul." : ""}
+      ${temPlayoff && !poFinal ? "Os do continente que não passam no play-off também vêm para aqui; as ilhas que não passam descem aos regionais." : ""}
       Jogam a duas voltas. <strong>Descem 18 clubes:</strong> os 3 últimos de cada série e os 3 piores 5.º classificados.`;
     if (!F.textoManutencao) {
       avisos.innerHTML += `<div class="aviso info">Por cada clube das ilhas que suba à I Divisão no Apuramento, desce mais um
@@ -407,7 +423,6 @@
     vista.prepend(barra);
     barra.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
       state.verCal = b.dataset.v === "1"; state.clube = null;
-      if (!state.verCal) { const q = new URLSearchParams(location.search); q.delete("ver"); q.delete("clube"); q.set("fase", state.fase); history.replaceState(null, "", "?" + q.toString()); }
       renderVista();
     }));
     if (!state.verCal) vista.querySelectorAll(".linha[data-nome]").forEach((l) => {
@@ -434,9 +449,6 @@
     const dataTxt = (iso) => { const [a, m, d] = iso.split("-").map(Number); return `${DIAS[new Date(a, m - 1, d).getDay()]} ${String(d).padStart(2, "0")}/${String(m).padStart(2, "0")}`; };
     const mini = (n) => crestHTML(juntar({ nome: n }));
     const curto = (n) => escapar(n.replace(/ B$/, " B"));
-    const url = () => { const q = new URLSearchParams(location.search); q.set("comp", state.compId); q.set("fase", state.fase); q.set("ver", "calendario");
-      state.clube ? q.set("clube", state.clube) : q.delete("clube"); history.replaceState(null, "", "?" + q.toString()); };
-    url();
     const tituloG = grupo.id === "apuramento" ? "Apuramento de Campeão" : "Manutenção e Descida" + (grupo.id === "manutencao" ? "" : " · " + grupo.nome);
     exp.innerHTML = `<strong>Calendário da fase final · ${tituloG}</strong>: ${J.length} jornadas, de ${dataTxt(J[0].data)}/2027 a ${dataTxt(J[J.length - 1].data)}/2027.
       São só os jogos que começam em janeiro (a 1.ª fase já acabou). ${CAL.comHoras ? "Datas e horas do zerozero: podem mudar até ao dia do jogo." : /zerozero/.test(CAL.fonte) ? "Datas do zerozero; a hora e o campo saem mais perto do jogo." : "A FPF marca a data de cada jornada; a hora e o campo saem mais perto do jogo."}`;
@@ -459,7 +471,7 @@
           return pausa + `<div class="cal-linha"><span class="cal-j">J${m.j}</span><span class="cal-data">${dataTxt(m.data)}${m.hora ? `<small>${escapar(m.hora)}</small>` : ""}</span>
             <span class="cal-lado ${m.casa ? "casa" : "fora"}">${m.casa ? "casa" : "fora"}</span>${mini(m.adv)}<span class="cal-adv">${escapar(m.adv)}</span></div>`;
         }).join("") + `</section>
-        <div class="cal-acoes"><a class="cal-botao" href="calendario/${CAL.prefixo || "sub15-ii"}-${slug(n)}.ics" download>📅 Pôr os ${meus.length} jogos no meu calendário</a>
+        <div class="cal-acoes"><a class="cal-botao" href="calendario/${CAL.prefixo || "sub15-ii"}-${slug(n)}.ics">📅 Pôr os ${meus.length} jogos no meu calendário</a>
         <span class="cal-ajuda">Funciona no iPhone, Android e computador. ${CAL.comHoras ? "Ficam com o dia e a hora de hoje; se mudarem, carrega outra vez aqui." : "Ficam como jogos de dia inteiro; a hora acrescenta-se quando sair."}</span></div>`;
     }
     vista.innerHTML = `<div class="cal-wrap">${chips}${corpo}<p class="cal-fonte">Fonte: ${escapar(CAL.fonte)}.</p></div>`;
@@ -500,6 +512,7 @@
   }
 
   function crestHTML(e) {
+    if (!e.logo && /^Representante /.test(e.nome)) return `<span class="crest"><span class="crest-mono">${escapar(iniciais(e.nome))}</span></span>`;
     const src = e.logo || ("logos/" + slug(e.nome) + ".png");
     return `<span class="crest"><span class="crest-mono">${escapar(iniciais(e.nome))}</span>` +
       `<img src="${escapar(src)}" alt="" loading="lazy" onerror="this.remove()"></span>`;

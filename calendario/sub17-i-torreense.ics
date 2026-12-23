@@ -10,7 +10,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Torreense – Beira-Mar (J1 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 1.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -19,7 +19,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Vitória FC – Torreense (J2 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 2.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -28,7 +28,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Torreense – Leixões (J3 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 3.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37,7 +37,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Paços de Ferreira – Torreense (J4 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 4.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46,7 +46,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Torreense – Amora FC (J5 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 5.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -55,7 +55,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:FC Alverca – Torreense (J6 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 6.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +64,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Académica OAF – Torreense (J7 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 7.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -73,7 +73,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Torreense – Nacional (J8 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 8.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -82,7 +82,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Feirense – Torreense (J9 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 9.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -91,7 +91,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Beira-Mar – Torreense (J10 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 10.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -100,7 +100,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Torreense – Vitória FC (J11 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 11.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -109,7 +109,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Leixões – Torreense (J12 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 12.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -118,7 +118,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Torreense – Paços de Ferreira (J13 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 13.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -127,7 +127,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Amora FC – Torreense (J14 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 14.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -136,7 +136,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Torreense – FC Alverca (J15 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 15.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -145,7 +145,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Torreense – Académica OAF (J16 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 16.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -154,7 +154,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Nacional – Torreense (J17 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 17.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -163,7 +163,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Torreense – Feirense (J18 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Manutenção e Descida · 18.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

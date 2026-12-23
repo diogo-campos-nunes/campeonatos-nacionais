@@ -10,7 +10,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Benfica – Estoril Praia (J1 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 1.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 1.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -19,7 +19,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Estoril Praia – FC Porto (J2 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 2.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 2.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -28,7 +28,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Rio Ave – Estoril Praia (J3 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 3.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 3.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37,7 +37,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Estoril Praia – Sporting (J4 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 4.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 4.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -46,7 +46,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:FC Famalicão – Estoril Praia (J5 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 5.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 5.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -55,7 +55,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Estoril Praia – Real SC (J6 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 6.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 6.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +64,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Casa Pia AC – Estoril Praia (J7 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 7.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 7.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -73,7 +73,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Vitória SC – Estoril Praia (J8 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 8.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 8.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -82,7 +82,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Estoril Praia – SC Braga (J9 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 9.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 9.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -91,7 +91,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:Estoril Praia – Benfica (J10 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 10.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 10.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -100,7 +100,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:FC Porto – Estoril Praia (J11 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 11.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 11.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -109,7 +109,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:Estoril Praia – Rio Ave (J12 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 12.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 12.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -118,7 +118,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Sporting – Estoril Praia (J13 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 13.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 13.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -127,7 +127,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Estoril Praia – FC Famalicão (J14 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 14.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 14.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -136,7 +136,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:Real SC – Estoril Praia (J15 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 15.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 15.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -145,7 +145,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Estoril Praia – Casa Pia AC (J16 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 16.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 16.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -154,7 +154,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Estoril Praia – Vitória SC (J17 · casa)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 17.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 17.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -163,7 +163,7 @@ DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:SC Braga – Estoril Praia (J18 · fora)
-DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 18.ª jornada. Data e hora do zerozero (23/12/2026)\; podem mudar. campeonatosnacionais.pt
+DESCRIPTION:Campeonato Nacional Sub-17 I Divisão · Apuramento de Campeão · 18.ª jornada. Data do zerozero (23/12/2026)\; pode mudar. campeonatosnacionais.pt
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
