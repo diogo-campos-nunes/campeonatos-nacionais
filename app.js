@@ -204,6 +204,8 @@
     const vista = $("#vista"), exp = $("#explicacao"), avisos = $("#avisos");
     const porNome = {};
     d.equipas.forEach((e) => { porNome[e.nome] = e; });
+    // clubes das ilhas só existem nas fases (não na 1.ª fase): também têm emblema no calendário
+    ["ilhasDiretas", "playoffIlhas", "playoffContinente"].forEach((k) => (F[k] || []).forEach((x) => { if (x && x.nome && !porNome[x.nome]) porNome[x.nome] = x; }));
     const juntar = (x) => Object.assign({}, porNome[x.nome] || {}, x);
 
     if (state.verCal && F.calendario && (state.fase === "apuramento" || state.fase === "manutencao")) { renderCalendario(F.calendario, juntar); return; }
